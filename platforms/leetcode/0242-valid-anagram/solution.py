@@ -1,10 +1,8 @@
+from collections import Counter
+
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        if len(s) != len(t):
-            return False
-        counts = [0] * 26
-        for a, b in zip(s, t):
-            counts[ord(a) - 97] += 1
-            counts[ord(b) - 97] -= 1
-        return all(count == 0 for count in counts)
+        # Two strings are anagrams if they have the same characters with the same frequencies.
+        # Counter creates a hash map of character counts.
+        return Counter(s) == Counter(t)
 
