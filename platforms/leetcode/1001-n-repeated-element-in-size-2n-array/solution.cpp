@@ -1,11 +1,17 @@
 class Solution {
 public:
-    int repeatedNTimes(vector<int>& nums) {
-        bitset<10001> seen=0;
-        for(int x: nums){
-            if (seen[x]) return x;
-            seen[x]=1;
-        }
-        return -1;
+    int repeatedNTimes(vector<int>& a) {
+        int n = (int)a.size();
+        for (int i = 0; i + 1 < n; ++i)
+            if (a[i] == a[i + 1]) return a[i];
+
+        for (int i = 0; i + 2 < n; ++i)
+            if (a[i] == a[i + 2]) return a[i];
+
+        for (int i = 0; i + 3 < n; ++i)
+            if (a[i] == a[i + 3]) return a[i];
+
+        return a[0]; // fallback (thực tế không bao giờ cần)
     }
 };
+
