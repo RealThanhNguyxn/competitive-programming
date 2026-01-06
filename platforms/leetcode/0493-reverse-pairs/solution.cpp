@@ -1,37 +1,49 @@
 class Solution {
-public:
-    int reversePairs(vector<int>& nums) {
-        return mergeSort(nums, 0, nums.size() - 1);
-    }
-
-private:
-    int mergeSort(vector<int>& a, int l, int r) {
-        if (l >= r) return 0;
-        int mid = (l + r) / 2;
-        int cnt = mergeSort(a, l, mid) + mergeSort(a, mid + 1, r);
-
-        int j = mid + 1;
-        for (int i = l; i <= mid; ++i) {
-            while (j <= r && (long long)a[i] > 2LL * a[j]) {
+private: 
+    void merge(vector<int>& nums, int low, int mid, int high, int& reversePairsCount){
+        int j = mid+1;
+        for(int i=low; i<=mid; i++){
+            while(j<=high && nums[i] > 2*(long long)nums[j]){
                 j++;
             }
-            cnt += (j - (mid + 1));
+            reversePairsCount += j-(mid+1);
         }
+        int size = high-low+1;
+        vector<int> temp(size, 0);
+        int left = low, right = mid+1, k=0;
+        while(left<=mid && right<=high){
+            if(nums[left] < nums[right]){
+                temp[k++] = nums[left++];
+            }
+            else{
+                temp[k++] = nums[right++];
+            }
+        }
+        while(left<=mid){
+            temp[k++] = nums[left++]; 
+        }
+        while(right<=high){
+            temp[k++] = nums[right++]; 
+        }
+        int m=0;
+        for(int i=low; i<=high; i++){
+            nums[i] = temp[m++];
+        }
+    }
 
-        vector<int> temp;
-        int i = l, k = mid + 1;
-        while (i <= mid && k <= r) {
-            if (a[i] <= a[k])
-                temp.push_back(a[i++]);
-            else
-                temp.push_back(a[k++]);
+    void mergeSort(vector<int>& nums, int low, int high, int& reversePairsCount){
+        if(low >= high){
+            return;
         }
-        while (i <= mid) temp.push_back(a[i++]);
-        while (k <= r) temp.push_back(a[k++]);
-
-        for (int p = l; p <= r; ++p) {
-            a[p] = temp[p - l];
-        }
-        return cnt;
+        int mid = (low + high) >> 1;
+        mergeSort(nums, low, mid, reversePairsCount);
+        mergeSort(nums, mid+1, high, reversePairsCount);
+        merge(nums, low, mid, high, reversePairsCount);
+    }
+public:
+    int reversePairs(vector<int>& nums) {
+        int reversePairsCount = 0;
+        mergeSort(nums, 0, nums.size()-1, reversePairsCount);
+        return reversePairsCount;
     }
 };
