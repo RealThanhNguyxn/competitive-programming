@@ -1,22 +1,21 @@
 class Solution {
 public:
-    vector<vector<int>> minimumAbsDifference(vector<int>& arr) {
-        sort(arr.begin(), arr.end());
-        int n = arr.size();
+    vector<vector<int>> minimumAbsDifference(vector<int>& A) {
+        sort(A.begin(), A.end());
         int minDiff = INT_MAX;
-        
-        // Find minimum difference
-        for(int i = 1; i < n; i++){
-            minDiff = min(minDiff, arr[i] - arr[i-1]);
+        vector<vector<int>> res;
+
+        for (int i = 1; i < A.size(); i++) {
+            int diff = A[i] - A[i - 1];
+            if (diff < minDiff) {
+                minDiff = diff;
+                res.clear();
+                res.push_back({A[i - 1], A[i]});
+            } else if (diff == minDiff)
+                res.push_back({A[i - 1], A[i]});
         }
-        
-        vector<vector<int>> result;
-        // Collect pairs with min difference
-        for(int i = 1; i < n; i++){
-            if(arr[i] - arr[i-1] == minDiff){
-                result.push_back({arr[i-1], arr[i]});
-            }
-        }
-        return result;
+
+        return res;
     }
 };
+
