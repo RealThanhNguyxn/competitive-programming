@@ -1,54 +1,39 @@
-// with packing data into uint64
-using u16=unsigned short;
-using u64=unsigned long long;
-using info=pair<unsigned, u16>; // (distance, vertex)
-
-const int N=50000;
-vector<u64> adj[N];
-unsigned dist[N];
-
 class Solution {
 public:
-    static inline u64 pack(int w, int v){ return ((u64)w<<16)|v; }
-    static inline void build_adj(int n, vector<vector<int>>& edges) {
-        for (int i=0; i<n; i++) adj[i].clear();
-
-        for (const auto& e : edges) {
-            int w=e[2], u=e[0], v=e[1];
-            adj[u].push_back(pack(w, v));     // normal edge
-            adj[v].push_back(pack(2*w, u));   // reversed edge
-        }
-    }
-
-    static int minCost(int n, vector<vector<int>>& edges) {
-        build_adj(n, edges);
-
-        priority_queue<u64, vector<u64>, greater<>> pq;
-
-        memset(dist, 255, sizeof(unsigned)*n);// fill with UINT_MAX
-
-        dist[0]=0;
-        pq.emplace(0);
-
-        while (!pq.empty()) {
-            u64 data=pq.top();
-            int d=data>>16, u=data&USHRT_MAX;
-            pq.pop();
-
-            if (d>dist[u]) continue;
-            if (u==n-1) return d;
-
-            for (auto& wv : adj[u]) {
-                int w=wv>>16, v=wv&USHRT_MAX;
-                unsigned d2=d+w;
-
-                if (d2<dist[v]) {
-                    dist[v]=d2;
-                    pq.push(pack(d2, v));
+    vector<vector<pair<int,int> > > G;
+    
+    int dijkstra(int n){
+        vector<bool> vis(n, false);
+        vector<int> dist(n, 1e9);
+        
+        priority_queue<pair<int,int> > Q;
+        Q.push({0, 0});
+        dist[0] = 0;
+        while(!Q.empty()){
+            int u = Q.top().second;
+            Q.pop();
+            if(vis[u]) continue;
+            vis[u] = true;
+            for(auto [v, w] : G[u]){
+                if(dist[u] + w < dist[v]){
+                    dist[v] = dist[u] + w;
+                    Q.push({-dist[v], v});
                 }
             }
         }
-        return -1;
+        if(dist[n - 1] == 1e9) return -1;
+        return dist[n - 1];
+    }
+    
+    int minCost(int n, vector<vector<int>>& edges) {
+        G.resize(n);
+        for(auto edge : edges){
+            int u = edge[0];
+            int v = edge[1];
+            int w = edge[2];
+            G[u].push_back({v, w});
+            G[v].push_back({u, 2 * w});
+        }
+        return dijkstra(n);
     }
 };
-
