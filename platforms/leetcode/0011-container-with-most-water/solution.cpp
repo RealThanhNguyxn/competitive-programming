@@ -1,21 +1,18 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
-        int left = 0, right = height.size() - 1;
-        int maxArea = 0;
-        
-        while (left < right) {
-            int h = min(height[left], height[right]);
-            int width = right - left;
-            maxArea = max(maxArea, h * width);
-            
-            // Move the pointer at the shorter line
-            if (height[left] < height[right])
-                left++;
-            else
-                right--;
+        int water=0;
+        int i=0;
+        int j=height.size()-1;
+        while(i<j){
+            water=max(water,min(height[i],height[j])*abs(i-j));
+            if(height[i]<height[j]){
+                i++;
+            }
+            else{
+                j--;
+            }
         }
-        
-        return maxArea;
+        return water;
     }
 };
