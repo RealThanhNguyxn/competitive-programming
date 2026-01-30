@@ -1,40 +1,56 @@
 class Bank {
-private:
-    vector<long long> balance;
-    
-    // Check if account index is valid
-    bool isValid(int account) {
-        return account >= 1 && account <= (int)balance.size();
+public:
+    vector<long long> bal; // Stores balance for each account (1-indexed)
+
+    // Inline check to verify if an account number is valid
+    inline bool valid(int acc) const {
+        return acc >= 1 && acc <= (int)bal.size();
     }
 
-public:
-    Bank(vector<long long>& balance) {
-        this->balance = balance;
-    }
-    
-    bool transfer(int account1, int account2, long long money) {
-        if (!isValid(account1) || !isValid(account2))
-            return false;
-        if (balance[account1 - 1] < money)
-            return false;
-        balance[account1 - 1] -= money;
-        balance[account2 - 1] += money;
+    // Constructor initializes the bank with given balances
+    Bank(vector<long long>& balance) : bal(balance) {}
+
+    // Transfer 'money' from account 'from' to account 'to'
+    bool transfer(int from, int to, long long money) {
+        // Validate both accounts first
+        if (!valid(from) || !valid(to)) return false;
+
+        // Use references to avoid repeated vector indexing
+        long long &src = bal[from - 1];
+        long long &dst = bal[to - 1];
+
+        // Check sufficient balance before transfer
+        if (src < money) return false;
+
+        // Perform transfer
+        src -= money;
+        dst += money;
         return true;
     }
-    
-    bool deposit(int account, long long money) {
-        if (!isValid(account))
-            return false;
-        balance[account - 1] += money;
+
+    // Deposit 'money' into given account
+    bool deposit(int acc, long long money) {
+        if (!valid(acc)) return false;
+        bal[acc - 1] += money;
         return true;
     }
-    
-    bool withdraw(int account, long long money) {
-        if (!isValid(account))
-            return false;
-        if (balance[account - 1] < money)
-            return false;
-        balance[account - 1] -= money;
+
+    // Withdraw 'money' from given account (if sufficient funds)
+    bool withdraw(int acc, long long money) {
+        if (!valid(acc)) return false;
+
+        long long &cur = bal[acc - 1];
+        if (cur < money) return false;
+
+        cur -= money;
         return true;
     }
 };
+
+/**
+ * Your Bank object will be instantiated and called as such:
+ * Bank* obj = new Bank(balance);
+ * bool param_1 = obj->transfer(account1,account2,money);
+ * bool param_2 = obj->deposit(account,money);
+ * bool param_3 = obj->withdraw(account,money);
+ */
