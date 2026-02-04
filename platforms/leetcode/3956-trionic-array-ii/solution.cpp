@@ -1,30 +1,55 @@
 class Solution {
 public:
-    long long maxSumTrionic(vector<int>& nums) {
-        int n = nums.size();
-        long long res = -2e18;
-        for (int i = 1; i < n - 2; ) {
-            int a = i, b = i;
-            long long net = nums[a];
-            while (b + 1 < n && nums[b + 1] < nums[b]) {
-                net += nums[++b];
+    static long long maxSumTrionic(vector<int>& nums) {
+        const int n=nums.size();
+        //guaranteed that at least one trionic subarray exists.
+        //if (n==4) return accumulate(nums.begin(), nums.end(), 0LL);
+
+        long long ans=-1e15;
+        for (int i=0, l=0, p=0, q=0, r=0; i<n-1; i+=i==l) {
+            // Find start of first uphill
+            while (i<n-1 && nums[i]>=nums[i+1]) i++;
+            l=i;
+
+            long long Sum=0;
+            //Leg 1: Uphill
+            while (i<n-1 && nums[i]<nums[i+1]) {
+                Sum+=(nums[i]>0)?nums[i]:0;
+                i++;
             }
-            if (b == a) { i++; continue; }
-            int c = b;
-            long long left = 0, right = 0, lx = -2e18, rx = -2e18;
-            while (a - 1 >= 0 && nums[a - 1] < nums[a]) {
-                left += nums[--a];
-                lx = max(lx, left);
+            p=i;
+            if (p==l||(p+1<n && nums[p]==nums[p+1])) 
+                continue; 
+            
+            // nums[p-1] must be added to Sum
+            Sum+=(nums[p-1]<0)?nums[p-1]:0;
+
+            // Leg 2: Downhill
+            while (i<n-1 && nums[i]>nums[i+1]) {
+                Sum+=nums[i];// each one must be added to Sum
+                i++;
             }
-            if (a == i) { i++; continue; }
-            while (b + 1 < n && nums[b + 1] > nums[b]) {
-                right += nums[++b];
-                rx = max(rx, right);
+            q=i; 
+            if (p==q||(q+1<n && nums[q]==nums[q+1])) 
+                continue;
+
+            // Leg 3: 2nd Uphill
+            Sum+=nums[q]; // Valley is mandatory
+            long long incr=0, maxIncr=INT_MIN;
+            
+            while (i<n-1 && nums[i]<nums[i+1]) {
+                incr+=nums[i+1];
+                maxIncr=max(maxIncr, incr);
+                i++;
             }
-            if (b == c) { i++; continue; }
-            res = max(res, lx + rx + net);
-            i = b;
+            r=i;
+            
+            if (r>q) {
+                ans=max(ans, Sum+maxIncr);
+                // Backtrack to q, q=l
+                i=q; 
+            }
         }
-        return res;
+        return ans;
     }
 };
