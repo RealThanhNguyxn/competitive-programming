@@ -1,3 +1,4 @@
+//UnionFind modified from my old code https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/solutions/3930534/c-kruskal-s-algorithm-beats-95-26-math/
 class UnionFind {    
     vector<int> root, rank;
 public:
