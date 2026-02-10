@@ -1,41 +1,49 @@
 class Solution {
 public:
-    int minSubarray(vector<int>& nums, int p) {
-        long long totalSum = 0;
-        for (int x : nums) {
-            totalSum += x;
+    static int array_method(int n, int modP, vector<int>& nums, int p){
+        int pos[100000];
+        fill(pos, pos+p, INT_MAX);
+        pos[0]=-1;
+        int len=n, sumP=0;
+        for(int i=0; i<n; i++){
+            sumP=(sumP+nums[i])%p;
+            int y=(sumP-modP+p)%p;
+            if (pos[y]!=INT_MAX)
+                len=min(len, i-pos[y]);
+            pos[sumP]=i;
         }
+        return (len==n)?-1:len;
+    }
+    static int minSubarray(vector<int>& nums, int p) {
+        const int n=nums.size();
+        long long modP=accumulate(nums.begin(), nums.end(), 0LL)%p;
 
-        // If total sum is already divisible by p, no need to remove anything
-        int remainder = totalSum % p;
-        if (remainder == 0) {
-            return 0;
+    //    cout<<modP<<endl;
+        if (modP==0) return 0;
+        int sz=min(n, p);
+
+        // hashmap version just comment the following line
+        if (p<=n) return array_method(n, modP, nums, p);
+
+        unordered_map<int, int> pos={{0, -1}};
+        pos.reserve(sz);
+
+        int len=n, sumP=0;
+        for(int i=0; i<n; i++){
+            sumP=(sumP+nums[i])%p;
+            int y=(sumP-modP+p)%p;
+            if (pos.count(y))
+                len=min(len, i-pos[y]);
+            pos[sumP]=i;
         }
-
-        // Map of prefix_sum_mod -> last index where this mod was seen
-        unordered_map<int, int> modIndex;
-        modIndex[0] = -1;  // important base case
-
-        int prefixMod = 0;
-        int result = nums.size();
-
-        for (int i = 0; i < nums.size(); ++i) {
-            prefixMod = (prefixMod + nums[i]) % p;
-
-            // Calculate which mod we would need
-            int target = (prefixMod - remainder + p) % p;
-
-            // If we've seen the target mod before,
-            // update the length of the subarray that can be removed
-            if (modIndex.find(target) != modIndex.end()) {
-                result = min(result, i - modIndex[target]);
-            }
-
-            // Record (or update) the current prefix mod
-            modIndex[prefixMod] = i;
-        }
-
-        // If result is not updated (equal to n), it's impossible
-        return (result == nums.size() ? -1 : result);
+        return (len==n)?-1:len;
     }
 };
+
+
+auto init = []() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    cout.tie(nullptr);
+    return 'c';
+}();
