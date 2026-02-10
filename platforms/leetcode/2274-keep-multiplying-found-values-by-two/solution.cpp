@@ -1,14 +1,15 @@
 class Solution {
 public:
-    int findFinalValue(vector<int>& nums, int original) {
-        bitset<1001> seen=0;
-        for(int x: nums)
-            seen[x]=1;
-        int x=original;
-        while(x<=1000){
-            if (seen[x]) x*=2;
-            else break; 
+    int findFinalValue(vector<int>& nums, int k) {
+        int bits = 0;
+        for (auto& n : nums) {
+            if (n % k != 0) continue;
+            n /= k;
+            if ((n & (n - 1)) == 0)
+                bits |= n;
         }
-        return x;
+
+        return k * (++bits & -bits);
     }
 };
+
