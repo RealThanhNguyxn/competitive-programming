@@ -1,11 +1,14 @@
 class Solution {
 public:
     int furthestDistanceFromOrigin(string moves) {
-        int x=0, r=0;
-        for(char c: moves){
-            x+=(c=='R')-(c=='L');
-            r+=c=='_';
-        }
-        return abs(x)+r;
+        int x = 0;      
+        int count = 0; 
+        
+        for (char ch : moves) {
+            if (ch == 'L') x++;
+            else if (ch == 'R') x--;
+            else count++;   
+            }
+        return max(abs(x + count), abs(x - count));  
     }
 };
