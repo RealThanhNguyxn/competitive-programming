@@ -1,57 +1,87 @@
-// modified C-array version
-using int2=pair<int , int>; 
-int2 mp[100001];// taskID->(prioity, userId)
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+
+using namespace std;
+
 class TaskManager {
-    int maxI=-1;
-    priority_queue<int2> pq; //(priority, taskID)
+private:
+    struct Task {
+        int userId, taskId, priority;
+
+        // Default constructor
+        Task() : userId(0), taskId(0), priority(0) {}
+
+        // Parameterized constructor
+        Task(int userId, int taskId, int priority)
+            : userId(userId), taskId(taskId), priority(priority) {}
+
+        // Define the comparison operator to maintain the correct order in the sorted container
+        bool operator<(const Task& other) const {
+            if (priority != other.priority) {
+                return priority > other.priority; // Higher priority comes first
+            }
+            return taskId > other.taskId; // If priority is the same, higher taskId comes first
+        }
+
+        // Define the copy constructor
+        Task(const Task& other) = default;
+        // Define the move constructor
+        Task(Task&& other) noexcept = default;
+
+        // Define the copy assignment operator
+        Task& operator=(const Task& other) = default;
+
+        // Define the move assignment operator
+        Task& operator=(Task&& other) noexcept = default;
+    };
+
+    map<Task, int> sortedTasks;
+    unordered_map<int, Task> taskMap;
+
 public:
     TaskManager(vector<vector<int>>& tasks) {
-     //   fill(mp, mp+100001, make_pair(-1, -1));
-        for(auto& t: tasks){
-            int  u=t[0], i=t[1], p=t[2];
-            maxI=max(maxI, i);
-            mp[i]={p, u};
-            pq.emplace(p, i);
+        for (auto& task : tasks) {
+            int userId = task[0], taskId = task[1], priority = task[2];
+            add(userId, taskId, priority);
         }
     }
-    ~TaskManager(){
-        memset(mp, -1, 8*(maxI+1));
-    }
+
     void add(int userId, int taskId, int priority) {
-        mp[taskId]={priority, userId};
-        pq.emplace(priority, taskId);
+        Task task(userId, taskId, priority);
+        sortedTasks[task] = userId;
+        taskMap[taskId] = task;
     }
-    
+
     void edit(int taskId, int newPriority) {
-        mp[taskId].first=newPriority;
-        pq.emplace(newPriority, taskId);
-    }
-    
-    void rmv(int taskId) {
-        mp[taskId].first=-1;
-    }
-    
-    int execTop() {
-        while (!pq.empty()) {
-            auto [p, i] = pq.top();
-            if (mp[i].first==p) {
-                pq.pop();
-                int u=mp[i].second;
-                mp[i]={-1, -1}; // Remove task after execution
-                return u;
-            }
-            pq.pop(); // Remove
+        auto taskIt = taskMap.find(taskId);
+        if (taskIt != taskMap.end()) {
+            Task task = taskIt->second;
+            sortedTasks.erase(task);
+            task.priority = newPriority;
+            sortedTasks[task] = task.userId;
+            taskMap[taskId] = task;
         }
-        return -1; // No valid tasks to execute
-        
+    }
+
+    void rmv(int taskId) {
+        auto taskIt = taskMap.find(taskId);
+        if (taskIt != taskMap.end()) {
+            Task task = taskIt->second;
+            sortedTasks.erase(task);
+            taskMap.erase(taskId);
+        }
+    }
+
+    int execTop() {
+        if (sortedTasks.empty()) {
+            return -1;
+        }
+        auto topTask = sortedTasks.begin();
+        Task top = topTask->first;
+        sortedTasks.erase(topTask);
+        taskMap.erase(top.taskId);
+        return top.userId;
     }
 };
-
-/**
- * Your TaskManager object will be instantiated and called as such:
- * TaskManager* obj = new TaskManager(tasks);
- * obj->add(userId,taskId,priority);
- * obj->edit(taskId,newPriority);
- * obj->rmv(taskId);
- * int param_4 = obj->execTop();
- */
