@@ -1,24 +1,23 @@
 class Solution {
 public:
     int characterReplacement(string s, int k) {
-        vector<int> freq(26, 0);
-        int left = 0, maxFreq = 0, result = 0;
+        int l = 0, r = 0, n = s.size(), ans = 1, max_freq = 1;
+        vector<int> v(26, 0);
+    
+        while (r < n) {
+            int window_size = r-l+1;
+            v[s[r] - 'A']++;
+            max_freq = max(max_freq, v[s[r] - 'A']);
 
-        for (int right = 0; right < s.size(); right++) {
-            // Increase the count for this character
-            freq[s[right] - 'A']++;
-            // Track the most frequent char in window
-            maxFreq = max(maxFreq, freq[s[right] - 'A']);
-
-            // If replacements needed > k, shrink from left
-            while ((right - left + 1) - maxFreq > k) {
-                freq[s[left] - 'A']--;
-                left++;
+            if (window_size - max_freq > k) {
+                v[s[l] - 'A']--;
+                l++;
             }
 
-            // Update longest valid window
-            result = max(result, right - left + 1);
+            ans = max(r-l+1, ans);
+            r++;
         }
-        return result;
+
+        return ans;
     }
 };
