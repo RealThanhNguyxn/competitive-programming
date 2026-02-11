@@ -1,109 +1,66 @@
-#pragma GCC optimize("O3,unroll-loops")
-#pragma GCC target("avx2,bmi,bmi2,lzcnt,popcnt")
-
-#include <vector>
-#include <numeric>
-#include <cstring>
-#include <algorithm>
-
-using namespace std;
-
-constexpr int MAX_NODES = 100005;
-constexpr int MAX_WEIGHT = 100005;
-
-int Rt[MAX_NODES], Rk[MAX_NODES];
-int head[MAX_WEIGHT], next_e[MAX_NODES * 2]; // Assumes edges <= 2*10^5
-
-class UnionFind {
-    int component;
-public:
-    UnionFind(int n) : component(n) {
-        memset(Rk, 0, n * sizeof(int));
-        iota(Rt, Rt + n, 0);
-    }
-    
-    inline int Find(int x) {
-        int root = x;
-        while (root != Rt[root]) root = Rt[root];
-        int curr = x;
-        while (curr != root) {
-            int nxt = Rt[curr];
-            Rt[curr] = root;
-            curr = nxt;
-        }
-        return root;
-    }
-
-    inline bool Union(int x, int y) {
-        x = Find(x);
-        y = Find(y);
-        if (x == y) return false;
-        if (Rk[x] > Rk[y]) {
-            Rt[y] = x;
-        } else {
-            Rt[x] = y;
-            if (Rk[x] == Rk[y]) Rk[y]++;
-        }
-        component--;
-        return true;
-    }
-    
-    inline int getComponents() const { return component; }
-};
-
 class Solution {
+    struct DSU{
+        int totalNode;
+        vector<int> parent;
+        vector<int> size;
+        DSU(int n){
+            totalNode = n;
+            size.resize(n,1);
+            parent.resize(n);
+            for(int i=0; i<n; ++i)
+                parent[i] = i;
+        }
+        int find(int ind){
+            if(parent[ind] != ind)
+                parent[ind] = find(parent[ind]);
+            return parent[ind];
+        }
+        bool merge(int n1, int n2){
+            int G1 = find(n1);
+            int G2 = find(n2);
+            if(G1 == G2) return false;
+            if(size[G2] > size[G1]) swap(G1, G2);
+            parent[G2] = G1;
+            size[G1] += size[G2];
+            --totalNode;
+            return true;
+        }
+    };
 public:
     int maxStability(int n, vector<vector<int>>& edges, int k) {
-        ios_base::sync_with_stdio(false);
-        cin.tie(NULL);
-        
-        UnionFind G(n);
-        int sMax = 0, sMin = MAX_WEIGHT;
-        int score = 2e9; 
-        const int E = edges.size();
-
-        memset(head, -1, sizeof(head));
-
-        for (int i = 0; i < E; ++i) {
-            int u = edges[i][0], v = edges[i][1], s = edges[i][2], must = edges[i][3];
-            if (must) {
-                if (!G.Union(u, v)) return -1;
-                if (s < score) score = s;
+        // Use Kruskal’s but choose the biggest
+        DSU dsu(n);
+        int minStrength = INT_MAX;
+        vector<int> candEdge; // record candidate index
+        // 1. Pick the must edge first
+        for(int ind = 0; ind < edges.size(); ++ind){
+            vector<int>& edge = edges[ind];
+            if(edge[3] == 0){
+                candEdge.push_back(ind);
             } else {
-                if (s > sMax) sMax = s;
-                if (s < sMin) sMin = s;
-                next_e[i] = head[s];
-                head[s] = i;
+                minStrength = min(minStrength, edge[2]);
+                if(dsu.merge(edge[0], edge[1]) == false)
+                    return -1; // have cycle
             }
         }
-
-        if (G.getComponents() == 1) return score > MAX_WEIGHT ? -1 : score;
-
-        int used = 0, needed = G.getComponents() - 1;
-        int minX2 = 2e9, minX1 = 2e9;
-
-        for (int s = sMax; s >= sMin; --s) {
-            for (int i = head[s]; i != -1; i = next_e[i]) {
-                if (!G.Union(edges[i][0], edges[i][1])) continue;   
-                
-                used++;
-                if (used == needed - k) minX1 = s;
-                if (used == needed) {
-                    minX2 = s * 2;
-                    break;
-                }
+        sort(candEdge.begin(), candEdge.end(), [&](int a, int b){
+            return edges[a][2] > edges[b][2];
+        });
+        // 2. Pick the biggest edge in candidate first
+        vector<int> pickStrength;
+        for(auto index : candEdge){
+            int u = edges[index][0];
+            int v = edges[index][1];
+            if(dsu.merge(u, v)){
+                pickStrength.push_back(edges[index][2]);
+                if(dsu.totalNode == 1) break;
             }
-            if (used == needed) break;
         }
-
-        if (G.getComponents() > 1) return -1;
-
-        int opt_score = minX2;
-        if (needed > k && minX1 < opt_score) {
-            opt_score = minX1;
-        }
-
-        int ans = min(score, opt_score);
-        return ans > MAX_WEIGHT * 2 ? -1 : ans;
+        // 3. Upgrade the k weakest selected edges to double their strength.
+        if(k && !pickStrength.empty())
+            minStrength = min(minStrength, pickStrength.back()*2);
+        if(pickStrength.size() > k)
+            minStrength = min(minStrength, pickStrength[pickStrength.size() - 1 - k]);
+        return dsu.totalNode == 1 ? minStrength : -1;
     }
 };
