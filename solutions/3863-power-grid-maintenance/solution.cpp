@@ -1,26 +1,23 @@
-// global C-array version UnionFind Class
-constexpr int N=1e5+1;
-int root[N], Rank[N];
-class UnionFind {
+class UnionFind { // usual UnionFind class
+    vector<int> root, rank;
 public:
-    UnionFind(int n){
-        fill(Rank, Rank+(n+1), 1);
-        iota(root, root+(n+1), 0);
+    UnionFind(int N) : root(N+1), rank(N+1, 1){// for 1-indexed 
+        iota(root.begin(), root.end(), 0);
     }
 
-    int Find(int x) { // Path compression
-        return (x==root[x])?x:root[x]=Find(root[x]);
+    int Find(int x) {//Path compression
+        return (x == root[x])?x:root[x] = Find(root[x]);
     }
 
-    bool Union(int x, int y) { // Union by rank
-        x=Find(x), y=Find(y);
-        if (x == y)
+    bool Union(int x, int y) {//Union by rank
+        x= Find(x), y= Find(y);
+        if (x==y)
             return 0;
-        if (Rank[x] > Rank[y])
+        if (rank[x] > rank[y])
             swap(x, y);
-        root[x]=y;
-        if (Rank[x]==Rank[y])
-            Rank[y]++;
+        root[x] = y;
+        if (rank[x] == rank[y])
+            rank[y]++;
         return 1;
     }
 };
@@ -29,42 +26,25 @@ class Solution {
 public:
     static vector<int> processQueries(int c, vector<vector<int>>& connections, vector<vector<int>>& queries) {
         UnionFind G(c);
-        for (auto& e : connections) 
+        for(auto& e: connections){
             G.Union(e[0], e[1]);
-
-        vector<int> cntOff(c+1, 0), minOn(c+1, -1);
-        int sz=0;
-
-        for (auto& q : queries) {
-            const int t=q[0], x=q[1];
-            if (t==2) cntOff[x]++;
-            else sz++;
         }
-
-        vector<int> ans(sz);
-
-        // compute initial minOn per component
-        for (int i=1; i<=c; i++) {
-            if (cntOff[i]==0) {
-                int rx=G.Find(i);
-                if (minOn[rx]==-1 || minOn[rx]>i)
-                    minOn[rx]=i;
-            }
+        vector<set<int>> comp(c+1);
+        for(int i=1; i<=c; i++){
+            comp[G.Find(i)].insert(i);
         }
-
-        for (int i=queries.size()-1, j=sz-1; i>=0; i--) {
-            const int t=queries[i][0], x=queries[i][1], rx=G.Find(x);
-            int minS=minOn[rx];
-
-            if (t==1) 
-                ans[j--]=(cntOff[x]==0 ? x : minS);
-            else {
-                cntOff[x]--;
-                if (cntOff[x]==0) {
-                    if (minOn[rx]==-1 || minOn[rx]>x)
-                        minOn[rx]=x;
-                }
+        vector<int> ans;
+        for(auto& q: queries){
+            const int t=q[0], x=q[1], rx=G.Find(x);
+            auto& C=comp[rx];
+            if (t==2)
+                C.erase(x);
+            else{
+                if (C.empty()) ans.push_back(-1);
+                else if (C.count(x)) ans.push_back(x);
+                else ans.push_back(*C.begin());
             }
+
         }
         return ans;
     }
