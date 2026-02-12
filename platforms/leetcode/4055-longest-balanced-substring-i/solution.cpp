@@ -9,10 +9,11 @@ public:
             for(int r=l; r<n; r++){
                 int f=++freq[s[r]-'a'];
                 uniq+=(f==1);
-                if (f>maxF){ maxF=f; cntMax=1; }
-                else if (f==maxF) cntMax++;
-                if (uniq==cntMax) 
-                    cnt=max(cnt, r-l+1);
+                const bool gr=f>maxF, eq=f==maxF, less=!(gr|eq);
+                maxF=(-gr & f)+(-!gr &maxF);
+                cntMax=(-gr & 1)+(-eq & (cntMax+1))+(-less & cntMax);
+                const bool need=(uniq==cntMax & cnt<r-l+1);
+                cnt=(-need & (r-l+1))+( -!need & cnt);
             }
         }
         return cnt;
