@@ -1,0 +1,3 @@
+
+
+    a.between?(b, c)
