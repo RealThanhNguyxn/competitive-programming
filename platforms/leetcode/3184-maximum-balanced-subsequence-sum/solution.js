@@ -1,0 +1,2 @@
+/**************************😎**************************/
+const maxBalancedSubsequenceSum=t=>{const e=t.length,n=new Array(e);for(let l=0;l<e;l++)n[l]=t[l]-l;const l=[],o=[];for(let c=0;c<e;c++){const e=n[c],s=r(l,e);let a;a=-1==s?t[c]:Math.max(t[c],t[c]+o[s]);let f=0;for(let t=s+1;t<l.length&&o[t]<=a;t++)f++;l.splice(s+1,f,e),o.splice(s+1,f,a)}return o[o.length-1];function r(t,e){let n=0,l=t.length-1;for(;n<=l;){const o=Math.floor((n+l)/2);t[o]<=e?n=o+1:l=o-1}return l}};
