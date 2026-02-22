@@ -1,0 +1,1 @@
+const findSecretWord=(e,r)=>{const t=e[Math.floor(Math.random()*e.length)],n=r.guess(t);if(console.log("response",n),6!=n){const o=e.filter((e=>isThereSimilerChars(e,t,n)));return findSecretWord(o,r)}};function isThereSimilerChars(e,r,t){if(e==r)return!1;let n=0;for(let t=0;t<e.length;t++)e[t]==r[t]&&n++;return 0==n&&0==t||!!n&&((0!=t||!n)&&n>=t)}
