@@ -1,0 +1,2 @@
+/**************************😎**************************/
+function maximizeXorAndXor(t){const o=t.length;let n=0;for(const o of t)n^=o;let e=0;const f=1<<o;for(let l=0;l<f;++l){let f=-1,r=0,c=!1;for(let n=0;n<o;++n)l&1<<n&&(r^=t[n],c?f&=t[n]:(f=t[n],c=!0));c||(f=0);const s=n^r,a=~s,h=[];for(let n=0;n<o;++n)if(!(l&1<<n)){let o=t[n]&a;for(const t of h)o=Math.min(o,o^t);if(o){h.push(o);let t=h.length-1;for(;t>0&&h[t]>h[t-1];)[h[t],h[t-1]]=[h[t-1],h[t]],--t}}let i=0;for(const t of h)i=Math.max(i,i^t);const m=f+s+2*i;e=Math.max(e,m)}return e}
