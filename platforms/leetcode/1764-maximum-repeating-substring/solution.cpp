@@ -1,18 +1,24 @@
 class Solution {
 public:
     int maxRepeating(string sequence, string word) {
-        int ans = 0;
-        string temp = "";
-        
-        // Keep appending word until too long
-        while (temp.size() + word.size() <= sequence.size()) {
-            temp += word;
-            if (sequence.find(temp) != string::npos) {
-                ans++;
-            } else {
-                break;
+        int n=sequence.size();
+        int m=word.size();
+        int maxi=0;
+        for(int i=0;i<n;i++){
+            int k=i;
+            int count=0;
+            while(k<n){
+                string s=sequence.substr(k,m);
+                if(s==word){
+                    count++;
+                    k+=m;
+                }else{
+                    k++;
+                    break;
+                } 
             }
+            maxi=max(maxi,count);
         }
-        return ans;
+        return maxi;
     }
 };
