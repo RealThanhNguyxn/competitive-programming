@@ -1,29 +1,25 @@
+#include <stack>
+#include <string>
+
 class Solution {
 public:
-    string reverseParentheses(auto& s) {
-        int n = s.size();
-        vector<int> link(n), stk;
+    string reverseParentheses(string s) {
+        stack<string> st;
+        string ans;
 
-        for (int i = 0; i < n; i++) {
-            if (s[i] == '(')
-                stk.push_back(i);
-            else if (s[i] == ')') {
-                link[i] = stk.back();
-                link[link[i]] = i;
-                stk.pop_back();
+        for (char ch : s) {
+            if (ch == '(') {
+                st.push(ans);
+                ans = "";
+            } else if (ch == ')') {
+                reverse(ans.begin(), ans.end());
+                ans = st.top() + ans;
+                st.pop();
+            } else {
+                ans += ch;
             }
         }
 
-        string res;
-        for (int i = 0, dir = 1; i < n; i += dir) {
-            if (s[i] >= 'a')
-                res += s[i];
-            else {
-                i = link[i];
-                dir = -dir;
-            }
-        }
-
-        return res;
+        return ans;
     }
 };
