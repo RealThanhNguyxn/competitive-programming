@@ -1,20 +1,12 @@
 class Solution {
-    public static int helper(TreeNode root,int curr){
-        curr=curr*2+root.val;
-        if(root.left==null&&root.right==null){
-            return curr;
-        }
-        int ans=0;
-        if(root.left!=null){
-            ans+=helper(root.left,curr);
-        }
-        if(root.right!=null){
-            ans+=helper(root.right,curr);
-        }  
-        return ans; 
-    }
     public int sumRootToLeaf(TreeNode root) {
-        
-        return helper(root,0);
+        return dfs(root, 0);
+    }
+    
+    private int dfs(TreeNode node, int curr) {
+        if (node == null) return 0;
+        curr = (curr << 1) | node.val;
+        if (node.left == null && node.right == null) return curr;
+        return dfs(node.left, curr) + dfs(node.right, curr);
     }
 }
