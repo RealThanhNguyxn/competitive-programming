@@ -1,0 +1,2 @@
+/**************************😎**************************/
+const canSplitArray=(t,n)=>{const r=new Array(t.length+1).fill(0);let e=0;for(let n=0;n<t.length;++n)e+=t[n],r[n+1]=e;const l={},o=t.length,c=(t,e)=>{if(t>=e)return!0;const f=t*o+e;if(f in l)return l[f];for(let o=t;o<e;++o){const i=r[o+1]-r[t],s=r[e+1]-r[o+1],u=o==t||i>=n&&c(t,o),g=e==o+1||s>=n&&c(o+1,e);if(u&&g)return l[f]=!0,!0}return l[f]=!1,!1};return c(0,t.length-1)};
