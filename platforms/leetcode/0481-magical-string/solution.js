@@ -1,0 +1,1 @@
+const magicalString=e=>{const t=["1","2","2"];let l=0,n=1;for(;t.length<e;){let s=l%2==0?"1":"2",h="1"===s;if("1"===t[l+2])t.push(s),h&&n++;else{if(t.push(s),h&&n++,t.length>=e)break;t.push(s),h&&n++}l++}return n};
