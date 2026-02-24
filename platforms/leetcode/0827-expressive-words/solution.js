@@ -1,0 +1,1 @@
+const expressiveWords=(t,e)=>{const n=t=>{const e=[];for(const n of t)e.length>0&&e[e.length-1][0]===n?e[e.length-1][1]++:e.push([n,1]);return e},r=n(t);return e.reduce(((t,e)=>{const o=n(e);if(o.length!==r.length)return t;for(let e=0;e<o.length;e++){const[n,s]=o[e],[u,c]=r[e];if(n!==u)return t;if(s<c&&c<3)return t;if(s>c)return t}return t+1}),0)};
