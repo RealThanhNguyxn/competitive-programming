@@ -1,0 +1,1 @@
+const decodeAtIndex=(t,n)=>{let e=BigInt(0);for(let n=0;n<t.length;n++){const i=t[n];e=isNaN(i)?e+BigInt(1):e*BigInt(i)}for(let i=t.length-1;i>=0;i--){const g=t[i],I=!isNaN(g);if(0n===(n=BigInt(n)%e)&&!I)return g;e=I?e/BigInt(g):e-BigInt(1)}return""};
