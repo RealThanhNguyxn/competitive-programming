@@ -1,52 +1,38 @@
 class MyQueue {
-public:
-    stack<int>in,out;
-    MyQueue() {
-        
+private:
+    stack<int> in, out;
+    
+    void moveInToOut() {
+        while (!in.empty()) {
+            out.push(in.top());
+            in.pop();
+        }
     }
+
+public:
+    MyQueue() { }
     
     void push(int x) {
         in.push(x);
     }
     
     int pop() {
-        if(!out.empty()) {
-            int temp=out.top();
-            out.pop();
-            return temp;
+        if (out.empty()) {
+            moveInToOut();
         }
-        else{
-        while(!in.empty()){
-            int temp=in.top(); in.pop();
-            out.push(temp);
-        }
-        int temp= out.top();
+        int frontVal = out.top();
         out.pop();
-        return temp;
-        }
+        return frontVal;
     }
     
     int peek() {
-        if(!out.empty()) return out.top();
-        else{
-        while(!in.empty()){
-            int temp=in.top(); in.pop();
-            out.push(temp);
+        if (out.empty()) {
+            moveInToOut();
         }
-        }
-      return out.top();
+        return out.top();
     }
     
     bool empty() {
         return in.empty() && out.empty();
     }
 };
-
-/**
- * Your MyQueue object will be instantiated and called as such:
- * MyQueue* obj = new MyQueue();
- * obj->push(x);
- * int param_2 = obj->pop();
- * int param_3 = obj->peek();
- * bool param_4 = obj->empty();
- */
