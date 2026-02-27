@@ -1,0 +1,1 @@
+const minMutation=(t,n,e)=>{const s=new Set(e);if(!s.has(n))return-1;const o=["A","C","G","T"],c=new Set,i=[[t,0]];for(;i.length;){const[t,e]=i.shift();if(t===n)return e;for(let n=0;n<t.length;n++)for(const r of o){if(r===t[n])continue;const o=t.slice(0,n)+r+t.slice(n+1);s.has(o)&&!c.has(o)&&(c.add(o),i.push([o,e+1]))}}return-1};
