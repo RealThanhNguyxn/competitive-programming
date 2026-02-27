@@ -1,18 +1,27 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        unordered_map<int, int> m;
+        int result = 0;
         
-        for(auto x: nums){
-            m[x]++;
-        }
-
-        for(auto x: m){
-            if(x.second == 1){
-                return x.first;
+        for (int bit = 0; bit < 32; bit++) {
+            int sum = 0;
+            int mask = 1 << bit;
+            
+            for (int x : nums) {
+                if (x & mask) {
+                    sum++;
+                }
+            }
+            
+            // Add the bit if it's not divisible by 3
+            if (sum % 3 != 0) {
+                result |= mask;
             }
         }
         
-        return -1;
+        return result;
     }
 };
