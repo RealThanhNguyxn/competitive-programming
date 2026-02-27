@@ -42,8 +42,7 @@ public:
         result.reserve(requests.size());
 
         for (auto &req : requests) {
-            int u = req[0];
-            int v = req[1];
+            int u = req[0], v = req[1];
             int pu = uf.find(u);
             int pv = uf.find(v);
 
@@ -75,4 +74,3 @@ public:
         return result;
     }
 };
-
