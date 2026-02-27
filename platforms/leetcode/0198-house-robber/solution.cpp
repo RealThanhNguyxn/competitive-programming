@@ -1,31 +1,19 @@
-#include <vector>
-#include <algorithm>
-
-using namespace std;
-
 class Solution {
 public:
     int rob(vector<int>& nums) {
-        // Edge case: empty input
-        if (nums.empty()) {
-            return 0;
-        }
+        int n = nums.size();
+        if (n == 0) return 0;
+        if (n == 1) return nums[0];
         
-        // prev2 tracks the max money robbed up to house i-2
-        // prev1 tracks the max money robbed up to house i-1
-        int prev2 = 0;
-        int prev1 = 0;
+        int prev2 = nums[0];                    // dp[i-2]
+        int prev1 = max(nums[0], nums[1]);      // dp[i-1]
         
-        for (int current_house_value : nums) {
-            // Calculate the max money if we are at the current house
-            int current_max = max(prev1, prev2 + current_house_value);
-            
-            // Shift the variables for the next iteration
+        for (int i = 2; i < n; ++i) {
+            int curr = max(prev1, prev2 + nums[i]);
             prev2 = prev1;
-            prev1 = current_max;
+            prev1 = curr;
         }
         
-        // prev1 holds the max money robbed for the entire street
         return prev1;
     }
 };
