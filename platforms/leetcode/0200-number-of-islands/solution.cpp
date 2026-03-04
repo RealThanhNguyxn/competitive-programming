@@ -1,41 +1,49 @@
 #include <vector>
+
 using namespace std;
 
 class Solution {
+private:
+    void dfs(vector<vector<char>>& grid, int row, int col) {
+        int num_rows = grid.size();
+        int num_cols = grid[0].size();
+        
+        // Base cases: check out-of-bounds or if the current cell is water ('0')
+        if (row < 0 || row >= num_rows || col < 0 || col >= num_cols || grid[row][col] == '0') {
+            return;
+        }
+        
+        // Mark the current land as visited by sinking it (turning it into water)
+        grid[row][col] = '0';
+        
+        // Explore all 4 adjacent directions (up, down, left, right)
+        dfs(grid, row - 1, col); // Up
+        dfs(grid, row + 1, col); // Down
+        dfs(grid, row, col - 1); // Left
+        dfs(grid, row, col + 1); // Right
+    }
+
 public:
     int numIslands(vector<vector<char>>& grid) {
-        if (grid.empty()) return 0;
+        if (grid.empty() || grid[0].empty()) {
+            return 0;
+        }
         
-        int m = grid.size();
-        int n = grid[0].size();
-        int count = 0;
+        int island_count = 0;
+        int num_rows = grid.size();
+        int num_cols = grid[0].size();
         
-        for (int i = 0; i < m; ++i) {
-            for (int j = 0; j < n; ++j) {
-                if (grid[i][j] == '1') {
-                    count++;
-                    dfs(grid, i, j, m, n);
+        for (int r = 0; r < num_rows; ++r) {
+            for (int c = 0; c < num_cols; ++c) {
+                // If we find an unvisited land cell
+                if (grid[r][c] == '1') {
+                    island_count++;
+                    // Trigger DFS to find all connected land and mark them as visited
+                    dfs(grid, r, c);
                 }
             }
         }
         
-        return count;
-    }
-    
-private:
-    void dfs(vector<vector<char>>& grid, int i, int j, int m, int n) {
-        if (i < 0 || i >= m || j < 0 || j >= n || grid[i][j] != '1') {
-            return;
-        }
-        
-        // Mark as visited
-        grid[i][j] = '0';
-        
-        // Visit neighbors
-        dfs(grid, i + 1, j, m, n);
-        dfs(grid, i - 1, j, m, n);
-        dfs(grid, i, j + 1, m, n);
-        dfs(grid, i, j - 1, m, n);
+        return island_count;
     }
 };
-
