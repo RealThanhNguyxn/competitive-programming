@@ -1,42 +1,42 @@
 #include <vector>
 #include <queue>
-using namespace std;
 
 class Solution {
 public:
-    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        vector<vector<int>> adj(numCourses);
-        vector<int> inDegree(numCourses, 0);
+    bool canFinish(int numCourses, std::vector<std::vector<int>>& prerequisites) {
+        std::vector<std::vector<int>> graph(numCourses);
+        std::vector<int> indegree(numCourses, 0);
         
-        // Build graph and in-degrees
+        // Build the graph and calculate indegrees
         for (const auto& pre : prerequisites) {
-            adj[pre[1]].push_back(pre[0]);
-            inDegree[pre[0]]++;
+            graph[pre[1]].push_back(pre[0]);
+            indegree[pre[0]]++;
         }
         
-        // Kahn's Algorithm (BFS)
-        queue<int> q;
-        for (int i = 0; i < numCourses; ++i) {
-            if (inDegree[i] == 0) {
+        std::queue<int> q;
+        // Push courses with 0 prerequisites into the queue
+        for (int i = 0; i < numCourses; i++) {
+            if (indegree[i] == 0) {
                 q.push(i);
             }
         }
         
-        int count = 0;
+        int visitedCount = 0;
+        
+        // Process courses
         while (!q.empty()) {
-            int u = q.front();
+            int current = q.front();
             q.pop();
-            count++;
+            visitedCount++;
             
-            for (int v : adj[u]) {
-                inDegree[v]--;
-                if (inDegree[v] == 0) {
-                    q.push(v);
+            for (int neighbor : graph[current]) {
+                indegree[neighbor]--;
+                if (indegree[neighbor] == 0) {
+                    q.push(neighbor);
                 }
             }
         }
         
-        return count == numCourses;
+        return visitedCount == numCourses;
     }
 };
-
