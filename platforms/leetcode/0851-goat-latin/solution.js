@@ -1,0 +1,1 @@
+const toGoatLatin=t=>{const o=t.split(" ");for(let t=0;t<o.length;t++){let e=o[t];const n=e[0];"aeiouAEIOU".includes(n)||(e=e.slice(1)+n),e+="ma";for(let o=-1;o<t;o++)e+="a";o[t]=e}return o.join(" ")};
