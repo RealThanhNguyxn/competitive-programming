@@ -1,0 +1,1 @@
+const serialize=e=>{const r=[],t=e=>{e?(r.push(e.val),t(e.left),t(e.right)):r.push(null)};return t(e),r},deserialize=e=>{let r=0;const t=()=>{if(null===e[r])return r++,null;const l=new TreeNode(e[r++]);return l.left=t(),l.right=t(),l};return t()};
