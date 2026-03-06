@@ -227,6 +227,21 @@
           "1245202927"
         ],
         "submitted_at": "2026-03-06T06:41:20+00:00"
+      },
+      "[\"LCPPAS10\"]": {
+        "id": "1245203311",
+        "judge": "codechef",
+        "path": "platforms/codechef/lcppas10-print-learn-coding-on-codechef/solution.cpp",
+        "problem_id": "lcppas10",
+        "rank": [
+          -1,
+          -0.0,
+          -3.3,
+          1772779317.0,
+          1245203311,
+          "1245203311"
+        ],
+        "submitted_at": "2026-03-06T06:41:57+00:00"
       }
     },
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"all-accepted\"]": {
