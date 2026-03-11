@@ -1,11 +1,10 @@
 class Solution {
- public:
-  int bitwiseComplement(int N) {
-    int mask = 1;
-
-    while (mask < N)
-      mask = (mask << 1) + 1;
-
-    return mask ^ N;
-  }
+public:
+    int bitwiseComplement(int n) {
+        if (n == 0) return 1;
+        int mask = n;
+        for (int i = 1; i <= 1 << 4; i <<= 1)
+            mask |= mask >> i;
+        return ~n & mask;
+    }
 };
