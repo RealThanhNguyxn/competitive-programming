@@ -1,90 +1,109 @@
-constexpr int N=1e5;
-int Rt[N], Rk[N];
-// arrays for bucket sort (linked list)
-int head[N+1], next_e[N+1];
+#pragma GCC optimize("O3,unroll-loops")
+#pragma GCC target("avx2,bmi,bmi2,lzcnt,popcnt")
 
-class UnionFind { // UnionFind class with rank, component
-    int* root, *rank;
+#include <vector>
+#include <numeric>
+#include <cstring>
+#include <algorithm>
+
+using namespace std;
+
+constexpr int MAX_NODES = 100005;
+constexpr int MAX_WEIGHT = 100005;
+
+int Rt[MAX_NODES], Rk[MAX_NODES];
+int head[MAX_WEIGHT], next_e[MAX_NODES * 2]; // Assumes edges <= 2*10^5
+
+class UnionFind {
+    int component;
 public:
-    int component; // make it public 
     UnionFind(int n) : component(n) {
-        root=Rt;
-        rank=Rk;
-        memset(rank, 0, n*sizeof(int));
-        iota(root, root+n, 0);
+        memset(Rk, 0, n * sizeof(int));
+        iota(Rt, Rt + n, 0);
+    }
+    
+    inline int Find(int x) {
+        int root = x;
+        while (root != Rt[root]) root = Rt[root];
+        int curr = x;
+        while (curr != root) {
+            int nxt = Rt[curr];
+            Rt[curr] = root;
+            curr = nxt;
+        }
+        return root;
     }
 
-    int Find(int x) {
-        return (x==root[x])?x:root[x]=Find(root[x]);
-    }
-
-    bool Union(int x, int y) {
-        x=Find(x), y=Find(y);
-        if (x == y) return 0;
-        if (rank[x]>rank[y]) swap(x, y);
-        root[x]=y;
-        if (rank[x]==rank[y]) rank[y]++;
+    inline bool Union(int x, int y) {
+        x = Find(x);
+        y = Find(y);
+        if (x == y) return false;
+        if (Rk[x] > Rk[y]) {
+            Rt[y] = x;
+        } else {
+            Rt[x] = y;
+            if (Rk[x] == Rk[y]) Rk[y]++;
+        }
         component--;
-        return 1;
+        return true;
     }
+    
+    inline int getComponents() const { return component; }
 };
 
 class Solution {
 public:
-    static int maxStability(int n, vector<vector<int>>& edges, int k) {
+    int maxStability(int n, vector<vector<int>>& edges, int k) {
+        ios_base::sync_with_stdio(false);
+        cin.tie(NULL);
+        
         UnionFind G(n);
-        int sMax=0, sMin=N+1;
-        int score=2e5;
-        const int E=edges.size();
+        int sMax = 0, sMin = MAX_WEIGHT;
+        int score = 2e9; 
+        const int E = edges.size();
 
-        // Initialize buckets (linked list)
         memset(head, -1, sizeof(head));
 
-        for (int i=0; i<E; i++) {
-            const auto& e=edges[i];
-            const int u=e[0], v=e[1], s=e[2], must=e[3];
+        for (int i = 0; i < E; ++i) {
+            int u = edges[i][0], v = edges[i][1], s = edges[i][2], must = edges[i][3];
             if (must) {
-                if (!G.Union(u, v)) // cycle detect
-                    return -1;
-                score=min(score, s);
-            } 
-            else {
-                sMax=max(sMax, s);
-                sMin=min(sMin, s);
-                // Insert index i at head of list for bucket s
-                next_e[i]=head[s];
-                head[s]=i;
+                if (!G.Union(u, v)) return -1;
+                if (s < score) score = s;
+            } else {
+                if (s > sMax) sMax = s;
+                if (s < sMin) sMin = s;
+                next_e[i] = head[s];
+                head[s] = i;
             }
         }
-        if (G.component==1) return score>N ? -1 : score;
 
-        int used=0, needed=G.component-1;
-        int minX2=N*2;
-        int minX1=N*2;
+        if (G.getComponents() == 1) return score > MAX_WEIGHT ? -1 : score;
 
-        // Kruskal's via Buckets (descending)
-        for (int s=sMax; s>=sMin; s--) {
+        int used = 0, needed = G.getComponents() - 1;
+        int minX2 = 2e9, minX1 = 2e9;
+
+        for (int s = sMax; s >= sMin; --s) {
             for (int i = head[s]; i != -1; i = next_e[i]) {
                 if (!G.Union(edges[i][0], edges[i][1])) continue;   
-                used++;
-                // The very min which is x2
-                if (used==needed) minX2=s*2;
                 
-                // The min score for edges not upgrading
-                // (needed-k)-th edge which is x1
-                if (used==needed-k) minX1=s;
-                if (G.component==1) break;
+                used++;
+                if (used == needed - k) minX1 = s;
+                if (used == needed) {
+                    minX2 = s * 2;
+                    break;
+                }
             }
-            if (G.component==1) break;
+            if (used == needed) break;
         }
 
-        if (G.component>1) return -1;
+        if (G.getComponents() > 1) return -1;
 
-        int opt_score=minX2;
-        if (needed>k) 
-            opt_score=min(opt_score, minX1);
+        int opt_score = minX2;
+        if (needed > k && minX1 < opt_score) {
+            opt_score = minX1;
+        }
 
-        int ans=min(score, opt_score);
-        return ans>N*2?-1:ans;
+        int ans = min(score, opt_score);
+        return ans > MAX_WEIGHT * 2 ? -1 : ans;
     }
 };
