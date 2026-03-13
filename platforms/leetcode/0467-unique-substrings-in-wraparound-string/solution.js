@@ -1,0 +1,1 @@
+const findSubstringInWraproundString=r=>{const t=new Array(26).fill(0);let e=0;for(let a=0;a<r.length;a++){a>0&&(r.charCodeAt(a)-r.charCodeAt(a-1)==1||r.charCodeAt(a-1)-r.charCodeAt(a)==25)?e++:e=1;const n=r.charCodeAt(a)-"a".charCodeAt(0);t[n]=Math.max(t[n],e)}return t.reduce(((r,t)=>r+t),0)};
