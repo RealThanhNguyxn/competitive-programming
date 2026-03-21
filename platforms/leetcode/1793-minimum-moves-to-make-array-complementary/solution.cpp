@@ -1,24 +1,21 @@
-const int M=2e5+2;
-int sweep[M];
 class Solution {
 public:
-    static int minMoves(vector<int>& nums, int limit) {
-        const int lim2=limit*2, n=nums.size(), h=n/2;
-        memset(sweep+2, 0, lim2*sizeof(int));// reset
-        int y_lim=0;
-        for(int i=0; i<h; i++){
-            auto [x, y]=minmax(nums[i], nums[n-1-i]);
-            const int s=x+y;
-            sweep[2]+=2;
-            sweep[x+1]--;
-            sweep[s]--;
-            sweep[s+1]++;
-            sweep[y+limit+1]++;
-            y_lim=max(y_lim, y+limit);
-        }
-        int ans=n, cnt=0;
-        for(int s=2; s<=y_lim; s++)
-            ans=min(ans, cnt+=sweep[s]);
-        return ans;
+int minMoves(vector<int>& nums, int limit) {
+    int N = nums.size();
+    vector<int> memo(limit*2 + 2, 0);
+    for (int i = 0; i < N/2; ++i) {
+        int l = nums[i], r = nums[N-1-i];
+        --memo[min(l, r) + 1];
+        --memo[l + r];
+        ++memo[l + r + 1];
+        ++memo[max(l, r) + limit + 1];
     }
+    int ans = N, curr = N;
+    for (int i = 2; i <= limit*2; ++i) {
+        curr += memo[i];
+        ans = min(ans, curr);
+    }
+    return ans;
+}
+    
 };
