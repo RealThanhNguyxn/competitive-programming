@@ -1,21 +1,21 @@
+#pragma GCC optimize("O3", "unroll-loops")
 class Solution {
 public:
-    static int getCommon(vector<int>& nums1, vector<int>& nums2) {
+    int getCommon(vector<int>& nums1, vector<int>& nums2) {
         int n1=nums1.size(), n2=nums2.size();
-        int p1=0, p2=0;
-        for( ; p1<n1 && p2<n2; ){
-            int x=nums1[p1], y=nums2[p2];
-            if (x==y) return x;
-            else if (x>y) p2++;
-            else p1++;
+        if (n1>n2){
+            swap(nums1, nums2);
+            swap(n1, n2);
+        }
+        int prev=0;
+        for(int i=0; i<n1; i++){
+            int x=nums1[i];
+            int j=lower_bound(nums2.begin()+prev, nums2.end(), x)-nums2.begin();
+            if (j==n2) return -1;
+            else if (x==nums2[j]) return x;
+            else// x<nums2[j]
+                prev=j;
         }
         return -1;
     }
 };
-
-auto init = []() {
-    ios::sync_with_stdio(0);
-    cin.tie(0);
-    cout.tie(0);
-    return 'c';
-}();
