@@ -1,23 +1,30 @@
 class Solution {
 public:
-    static int earliestFinishTime(vector<int>& landStartTime, vector<int>& landDuration, vector<int>& waterStartTime, vector<int>& waterDuration) {
-        const int n=landStartTime.size(), m=waterStartTime.size();
-        int minLandEnd=1e6, minWaterEnd=1e6;
-        for(int i=0; i<n; i++) 
-            minLandEnd=min(minLandEnd, landStartTime[i]+landDuration[i]);
-        for(int i=0; i<m; i++) 
-            minWaterEnd=min(minWaterEnd, waterStartTime[i]+waterDuration[i]);
-        int ans=1e9;
-        for(int i=0; i<m; i++){
-            if (waterStartTime[i]<minLandEnd) 
-                ans=min(ans, minLandEnd+waterDuration[i]);
-            else ans=min(ans,  waterStartTime[i]+waterDuration[i]);
+    int earliestFinishTime(vector<int>& a, vector<int>& b, vector<int>& c, vector<int>& d) {
+        int ans = INT_MAX;
+        // take land first
+
+        int n = a.size();
+        int minEnd = INT_MAX;
+        for (int i = 0; i < n; i++) {
+            minEnd = min(minEnd, a[i] + b[i]);
         }
-        for(int i=0; i<n; i++){
-            if (landStartTime[i]<minWaterEnd)
-                ans=min(ans, minWaterEnd+landDuration[i]);
-            else ans=min(ans,  landStartTime[i]+landDuration[i]);
+        int m = c.size();
+
+        for (int i = 0; i < m; i++) {
+            ans = min(ans, d[i] + max(minEnd, c[i]));
         }
+
+        // take water first;
+        minEnd = INT_MAX;
+        for (int i = 0; i < m; i++) {
+            minEnd = min(minEnd, c[i] + d[i]);
+        }
+
+        for (int i = 0; i < n; i++) {
+            ans = min(ans, b[i] + max(minEnd, a[i]));
+        }
+
         return ans;
     }
 };
