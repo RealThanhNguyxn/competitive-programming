@@ -1,25 +1,28 @@
+/*
+// global static array option
+const int N=1e5;
+int prefMax[N], sufMin[N];
+*/
 class Solution {
 public:
-    vector<int> maxValue(vector<int>& a) {
-        int n = a.size();
-        vector<int> pre(n), suff(n), res(n);
+    static vector<int> maxValue(vector<int>& nums) {
+        const int n=nums.size();
+        vector<int> prefMax(n), sufMin(n);// vector option
+        prefMax[0]=nums[0];
+        sufMin[n-1]=nums[n-1];
 
-        pre[0] = a[0], suff[n - 1] = a[n - 1];
-        for (int i = 1; i < n; i++) {
-            pre[i] = max(a[i], pre[i - 1]);
+        for(int i=1; i<n; i++){
+            const int x=nums[i], y=nums[n-1-i];
+            prefMax[i]=max(prefMax[i-1], x);
+            sufMin[n-1-i]=min(sufMin[n-i], y);
         }
-
-        for (int i = n - 2; i >= 0; i--) {
-            suff[i] = min(a[i], suff[i + 1]);
+        vector<int> ans(n);
+        ans[n-1]=prefMax[n-1];
+        for(int i=n-2; i>=0; i--){
+            if (prefMax[i]>sufMin[i+1]) 
+                ans[i]=ans[i+1];
+            else ans[i]=prefMax[i];
         }
-
-        res[n - 1] = pre[n - 1];
-        for (int i = n - 2; i >= 0; i--) {
-            res[i] = pre[i];
-            if (pre[i] > suff[i + 1]) {
-                res[i] = res[i + 1];
-            }
-        }
-        return res;
+        return ans;
     }
 };
