@@ -1,59 +1,64 @@
-class Solution {
-public:
-    // jo number hoga uske length return karne ke liye
-    // dekho pehle niche wala pado...bichch ke chakkar me uper
-    // se chla jaeyga...samjhe....
-    int length(int n){
-        string ans=to_string(n); 
-        
-        return ans.size();
+struct TrieNode {
+    TrieNode* next[10]; // '0'-'9'
+    bool isEnd=0;
+};
+static constexpr int N=9e5;  
+static TrieNode pool[N];
+static int ptr=0;   // node counter
+struct Trie {
+    TrieNode* newNode() {
+        TrieNode* node=&pool[ptr++];
+        memset(node->next, 0, sizeof(node->next));
+        node->isEnd=0;
+        return node;
     }
-    int longestCommonPrefix(vector<int>& arr1, vector<int>& arr2) {
-        unordered_set<int> unst;
-        //  dekho agr mujhe common prefix pta hia lo longest ho
-        // simple n
-        // to kyu n mai pehle array ka sab 
-        // prefix daal du
-        // aur second ka nikalte time check kr lu..
-        // kya bolte ho...samjha me aaya kya 🫠🫠
-        for(auto it:arr1){
-            while(it>0){
-                // dekho agr num 123 hai to prefix kya hoga
-                // 1 12 123 
-                // bas ye loop vhi kaam kr rha hai...👍👍👍
-                unst.insert(it);
-                it/=10;
-            }
+public:
+    TrieNode* root;
+    Trie(){
+        ptr=0; // reset the counter
+        root=newNode();
+    }
+    void insert(string&& word) {
+        TrieNode* Node=root;
+        for(char c: word){
+            int i=c-'0';
+            if(Node->next[i]==NULL)
+                Node->next[i]=newNode();
+            Node=Node->next[i];
         }
-        int maxi=0;
-        for(auto it:arr2){
-            while(it>0){
-                // bas same kaam dusre array ke liye lekin
-                // check krenge kya vo kisi array 1 ke 
-                // prefix se match kar rha...
-                if(unst.find(it)!=unst.end()){
-
-                    // ye kya abhi bhai, abhi to tumne bola tha
-                    // common pta kro aur ye kya
-                    // arey bhai hame number ka 
-                    // lemgth chaiye n
-                    // esiloiye ek function bnaya hai
-                    // uske liye...smjhe
-                    maxi=max(maxi,length(it));
-
-                    // break kyu kiya????
-                    // dekho...bhai agr 
-                    // 1234 match kr gya...aur hme 
-                    // length maximum chaiye....to kya ham use chhote
-                    // portion ko check krenge nhi n..
-                    // bas esiliye break kiya hai...
-                    break;
-                }
-                it/=10;
-            }
+        Node->isEnd=1;
+    }
+    
+    int commonPrefix(string&& s) {
+        TrieNode* Node =root;
+        int len=0;
+        for(char c : s){
+            int i = c - '0';
+            if(Node->next[i]==NULL) return len;
+            Node = Node->next[i];
+            len++;
         }
-        // length jo maximum prefix match huaa...
-        // machate rho....❤️😊✅
-        return maxi;
+        return len;
+        
     }
 };
+
+class Solution {
+public:
+    int longestCommonPrefix(vector<int>& arr1, vector<int>& arr2) {
+        Trie trie=Trie();
+        for (int x: arr2)
+            trie.insert(to_string(x));
+        int maxLen=0;
+        for (int x: arr1)
+            maxLen=max(maxLen, trie.commonPrefix(to_string(x)));
+        return maxLen;
+    }
+};
+
+auto init = []() {
+    ios::sync_with_stdio(0);
+    cin.tie(0);
+    cout.tie(0);
+    return 'c';
+}();
