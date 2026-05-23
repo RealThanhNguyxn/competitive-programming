@@ -1,29 +1,29 @@
 class Solution {
 public:
     int search(vector<int>& nums, int target) {
-        int l = 0, r = nums.size() - 1;
-        
-        while (l <= r) {
-            int mid = l + (r - l) / 2;
-            
-            if (nums[mid] == target) return mid;
-            
-            // Nếu nửa trái sorted
-            if (nums[l] <= nums[mid]) {
-                if (nums[l] <= target && target < nums[mid])
-                    r = mid - 1;
-                else
-                    l = mid + 1;
-            } 
-            // Ngược lại nửa phải sorted
-            else {
-                if (nums[mid] < target && target <= nums[r])
-                    l = mid + 1;
-                else
-                    r = mid - 1;
-            }
+        int n = nums.size();
+        int lo = 0, hi = n - 1;
+
+        while (lo < hi) {
+            int mid = lo + (hi - lo) / 2;
+            if (nums[mid] > nums.back()) lo = mid + 1;
+            else hi = mid;
         }
-        
+
+        int rot = lo;
+        lo = 0, hi = n - 1;
+
+        while (lo <= hi) {
+            int mid = lo + (hi - lo) / 2;
+            int real = (mid + rot) % n;
+
+            if (nums[real] == target)
+                return real;
+
+            if (nums[real] < target) lo = mid + 1;
+            else hi = mid - 1;
+        }
+
         return -1;
     }
 };
