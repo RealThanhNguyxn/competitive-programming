@@ -1,16 +1,25 @@
 class Solution {
 public:
     bool canReach(string s, int minJ, int maxJ) {
-        int n = s.size(), pre = 0;
-        vector<bool> dp(n, false);
-        dp[0] = true;
-        for (int i = 1; i < n; ++i) {
-            if (i >= minJ)
-                pre += dp[i - minJ];
-            if (i > maxJ)
-                pre -= dp[i - maxJ - 1];
-            dp[i] = pre > 0 && s[i] == '0';
+        int n = s.length();
+
+        if (s.back() & 1) return false;
+
+        s[0] = 'v';
+        int reach = 0, maxR = maxJ;
+
+        for (int i = minJ; i < n; i++) {
+            if (i > maxR) return false;
+
+            reach += s[i - minJ] == 'v';
+            reach -= (i > maxJ) && s[i - maxJ - 1] == 'v';
+
+            if (reach && (~s[i] & 1)) {
+                s[i] = 'v';
+                maxR = i + maxJ;
+            }
         }
-        return dp[n - 1];
+
+        return reach;
     }
 };
