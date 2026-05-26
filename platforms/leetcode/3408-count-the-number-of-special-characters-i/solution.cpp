@@ -1,20 +1,11 @@
 class Solution {
 public:
-    int numberOfSpecialChars(string word) {
-        int or_lower = 0, or_upper = 0;
-        for(char ch : word){
-            if(islower(ch)){
-                or_lower |= (1<< (ch-'a'));
-            }else{
-                or_upper |= (1<< (ch-'A'));
-            }
+    static int numberOfSpecialChars(string& word) {
+        bitset<27> A[2];
+        for(char c: word){
+            bool isLower=c&32;
+            A[isLower][31&c]=1;
         }
-        
-        int ans=0;
-        for(int i=0;i<26;i++){
-            if(or_lower & (1<<i) && or_upper & (1<<i)) ans++;
-        }
-        
-        return ans;
+        return (A[0]&A[1]).count();
     }
 };
