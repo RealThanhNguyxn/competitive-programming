@@ -6,45 +6,53 @@
  *     TreeNode *right;
  *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
  *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right)
+ *         : val(x), left(left), right(right) {}
  * };
  */
-
 class Solution {
 public:
     TreeNode* createBinaryTree(vector<vector<int>>& descriptions) {
-        unordered_map<int, TreeNode*> nodes;   // value -> TreeNode*
-        unordered_set<int> children;          // values that are children
+        unordered_map<int, TreeNode*> mp;
+        unordered_map<int, int> root;
 
-        // Build nodes and link children
-        for (auto &d : descriptions) {
-            int parentVal = d[0];
-            int childVal = d[1];
-            bool isLeft = (d[2] == 1);
+        for (int i = 0; i < descriptions.size(); i++) {
 
-            if (!nodes.count(parentVal)) {
-                nodes[parentVal] = new TreeNode(parentVal);
-            }
-            if (!nodes.count(childVal)) {
-                nodes[childVal] = new TreeNode(childVal);
+            // Create nodes if they do not exist
+            if (mp[descriptions[i][0]] == 0) {
+                TreeNode* temp = new TreeNode(descriptions[i][0]);
+                mp[descriptions[i][0]] = temp;
             }
 
-            if (isLeft) {
-                nodes[parentVal]->left = nodes[childVal];
+            if (mp[descriptions[i][1]] == 0) {
+                TreeNode* temp = new TreeNode(descriptions[i][1]);
+                mp[descriptions[i][1]] = temp;
+            }
+
+            // Connect parent and child
+            if (descriptions[i][2] == 1) {
+                mp[descriptions[i][0]]->left = mp[descriptions[i][1]];
             } else {
-                nodes[parentVal]->right = nodes[childVal];
+                mp[descriptions[i][0]]->right = mp[descriptions[i][1]];
             }
 
-            children.insert(childVal);
+            // Track root candidates
+            if (root[descriptions[i][0]] != -1) {
+                root[descriptions[i][0]] = 1;
+            }
+
+            root[descriptions[i][1]] = -1;
         }
 
-        // The root is the node that never appears as a child
-        for (auto &p : nodes) {
-            if (!children.count(p.first)) {
-                return p.second;
+        int value = 0;
+
+        for (auto &it : root) {
+            if (it.second == 1) {
+                value = it.first;
+                break;
             }
         }
 
-        return nullptr; // Should not happen because input forms a valid tree
+        return mp[value];
     }
 };
