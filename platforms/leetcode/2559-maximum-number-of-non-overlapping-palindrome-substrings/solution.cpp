@@ -1,28 +1,19 @@
 class Solution {
 public:
-int maxPalindromes(string s, int k) {
-    int n = s.size(), last = INT_MIN, ans = 0;
-    vector<vector<int>> intervals;
-    for (int center = 0; center < 2 * n; center++) {
-        int left = center / 2;
-        int right = left + center % 2;
-        while (left >= 0 && right < n && s[left] == s[right]) {
-            if (right + 1 - left >= k) {
-                intervals.push_back({left, right + 1});
-                break;
-            }
-            left--; right++;
-        }
+    inline static bool isPal(int l, int r, string& s){
+        for( ;l<r; l++, r--)
+            if(s[l]!=s[r]) return 0;
+        return 1;
     }
-    for (vector<int>& v: intervals) {
-        if (v[0] >= last) {
-            last = v[1];
-            ans++;
+    static int maxPalindromes(string& s, int k) {
+        const int n=s.size();
+        int cnt=0, l0=0;
+        for(int r=k-1; r<n; r++){
+            int l=r-k+1;
+            bool add=(l>=l0 && isPal(l, r, s))||(l>l0 && isPal(l-1, r, s));
+            cnt+=add;
+            l0+=(-add & r+1-l0);
         }
-        else
-            if (v[1] < last)
-                last = v[1];
+        return cnt;
     }
-    return ans;
-}
 };
