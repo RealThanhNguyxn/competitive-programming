@@ -1,35 +1,34 @@
-#include <stack>
-#include <string>
-#include <unordered_map>
-
-using namespace std;
-
+char st[10000];
+int top=-1;
 class Solution {
 public:
-    bool isValid(string s) {
-        stack<char> st;
-        unordered_map<char, char> brackets = {
-            {')', '('},
-            {'}', '{'},
-            {']', '['}
-        };
-        
-        for (char c : s) {
-            // If it's a closing bracket
-            if (brackets.count(c)) {
-                // Check if stack is empty or top doesn't match
-                if (st.empty() || st.top() != brackets[c]) {
-                    return false;
-                }
-                st.pop();
-            } else {
-                // It's an opening bracket, push to stack
-                st.push(c);
+    inline static char bracket_open(char c){
+        switch (c){
+            case ')': return '(';
+            case '}': return '{';
+            case ']': return '[';
+        }
+        return 0;// never reach
+    }
+    static bool isValid(string& s) { 
+        top=-1;// reset the st 
+        if (s.size()&1) return 0;
+        for (char c: s){
+            switch(c){
+                case '(':
+                case '{':
+                case '[':
+                    st[++top]=c;
+                    break;
+                case ')': 
+                case '}':
+                case ']':
+                    if (top==-1 || st[top]!=bracket_open(c))
+                        return 0;
+                    else st[top--];
+                    break;
             }
         }
-        
-        // Valid only if stack is empty at the end
-        return st.empty();
+        return top==-1;
     }
 };
-
