@@ -1,10 +1,16 @@
 class Solution {
 public:
-    string maxSumOfSquares(int n, int s) {
-        if (s > n * 9) return "";
-        string res(s / 9, '9');
-        if (s % 9)
-            res += to_string(s % 9);
-        return res + string(n - res.size(), '0');
+    string maxSumOfSquares(int num, int sum) {
+        if (sum > 9LL * num) return "";
+        
+        int q = sum / 9;
+        int r = sum % 9;
+        
+        string res(num, '0');
+        fill_n(res.begin(), q, '9');
+        if (r > 0) {
+            res[q] = '0' + r;
+        }
+        return res;
     }
 };
