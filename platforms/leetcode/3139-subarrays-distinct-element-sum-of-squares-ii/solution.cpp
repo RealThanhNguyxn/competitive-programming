@@ -1,68 +1,50 @@
-typedef long long int ll;
-const int MOD = 1e9+7;
-
-struct SegmentTree {    
-    vector<ll> lzy;
-    vector<ll> sum;
-    vector<ll> sqr;
-    int n;
-
-    SegmentTree (int _n) : n(_n) {
-        lzy.resize(4*n, 0);
-        sum.resize(4*n, 0);
-        sqr.resize(4*n, 0);
-    }
-    
-    void update_lzy(int l, int r, int i) {
-        if (l != r) {
-            lzy[i*2+1] += lzy[i];
-            lzy[i*2+2] += lzy[i];
-        }
-        ll gap = r-l+1;
-        ll new_sum = sum[i] + lzy[i]*gap;
-        ll new_sqr = sqr[i] + lzy[i]*sum[i]*2 + lzy[i]*lzy[i]*gap;
-        
-        sum[i] = new_sum % MOD;
-        sqr[i] = new_sqr % MOD;
-        lzy[i] = 0;
-    }
-    
-    void AddOne (int x, int y, int l = 0, int r = -1, int i = 0) {
-        if (r == -1) r += n;
-        update_lzy(l, r, i);
-        
-        if (r < x || l > y) return;
-        if (l >= x && r <= y) {
-            lzy[i] = 1;
-            return update_lzy(l, r, i);
-        }
-        
-        int m = (l+r) >> 1;
-        AddOne (x, y, l, m, i*2+1);
-        AddOne (x, y, m+1, r, i*2+2);
-        
-        sum[i] = (sum[i*2+1] + sum[i*2+2]) % MOD;
-        sqr[i] = (sqr[i*2+1] + sqr[i*2+2]) % MOD;
-    }    
-};
-
 class Solution {
 public:
     int sumCounts(vector<int>& nums) {
+        const long long MOD = 1e9 + 7;
         int n = nums.size();
-        vector<int> last_pos(100001, -1);
         
-        SegmentTree tree(n);
-        int ans = 0;
+        int last[100001] = {0};
+        int bit_cnt[100001] = {0};
+        long long bit_sum[100001] = {0};
         
-        for (int j = 0; j < n; j ++) {            
-            int st = last_pos[nums[j]] + 1, ed = j;
-            tree.AddOne(st, ed);
+        long long ans = 0;
+        long long cur_sq = 0;
+        long long cur_sum = 0;
+        long long c1 = 0;
+        
+        for (int j = 1; j <= n; ++j) {
+            int x = nums[j - 1];
+            int p = last[x];
+            last[x] = j;
             
-            ans = (ans + tree.sqr[0]) % MOD;
+            if (p == 0) {
+                cur_sq = (cur_sq + 2 * cur_sum + j) % MOD;
+                cur_sum += j;
+                c1++;
+            } else {
+                long long cnt = 0, sum_m = 0;
+                for (int idx = p - 1; idx > 0; idx -= idx & -idx) {
+                    cnt += bit_cnt[idx];
+                    sum_m += bit_sum[idx];
+                }
+                
+                long long prefix_D = p * c1 - 1LL * p * (p - 1) / 2 + p * cnt - sum_m;
+                long long sub_sum = cur_sum - prefix_D;
+                
+                int len = j - p;
+                cur_sq = (cur_sq + 2 * sub_sum + len) % MOD;
+                cur_sum += len;
+                
+                for (int idx = p; idx <= n; idx += idx & -idx) {
+                    bit_cnt[idx] += 1;
+                    bit_sum[idx] += p;
+                }
+            }
             
-            last_pos[nums[j]] = j;
+            ans = (ans + cur_sq) % MOD;
         }
+        
         return ans;
     }
 };
