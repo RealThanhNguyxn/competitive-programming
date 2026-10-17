@@ -16,6 +16,21 @@
         ],
         "submitted_at": "2026-10-17T05:57:18+00:00"
       },
+      "[\"arc232_b\"]": {
+        "id": "80093237",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/arc232-b-two-flips/solution.cpp",
+        "problem_id": "arc232-b",
+        "rank": [
+          -1,
+          -29.0,
+          -1e+100,
+          1792216931.0,
+          80093237,
+          "80093237"
+        ],
+        "submitted_at": "2026-10-17T06:02:11+00:00"
+      },
       "[\"arc232_c\"]": {
         "id": "80093231",
         "judge": "atcoder",
