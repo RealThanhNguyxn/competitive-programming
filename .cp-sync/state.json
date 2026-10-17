@@ -46,6 +46,21 @@
         ],
         "submitted_at": "2026-10-17T06:01:55+00:00"
       },
+      "[\"arc232_d\"]": {
+        "id": "80093355",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/arc232-d-delete-different/solution.cpp",
+        "problem_id": "arc232-d",
+        "rank": [
+          -1,
+          -4.0,
+          -1e+100,
+          1792217218.0,
+          80093355,
+          "80093355"
+        ],
+        "submitted_at": "2026-10-17T06:06:58+00:00"
+      },
       "[\"arc232_e\"]": {
         "id": "80093290",
         "judge": "atcoder",
