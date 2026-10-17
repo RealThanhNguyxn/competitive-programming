@@ -75,6 +75,21 @@
           "80093290"
         ],
         "submitted_at": "2026-10-17T06:04:16+00:00"
+      },
+      "[\"cf17_final_i\"]": {
+        "id": "80093804",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/cf17-final-i-full-tournament/solution.cpp",
+        "problem_id": "cf17-final-i",
+        "rank": [
+          -1,
+          -113.0,
+          -1e+100,
+          1792218375.0,
+          80093804,
+          "80093804"
+        ],
+        "submitted_at": "2026-10-17T06:26:15+00:00"
       }
     },
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"all-accepted\"]": {
