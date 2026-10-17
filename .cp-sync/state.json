@@ -1,5 +1,22 @@
 {
   "archives": {
+    "[\"atcoder\", \"https://atcoder.jp\", \"thanhnguyxn\", \"best\"]": {
+      "[\"arc232_a\"]": {
+        "id": "80093127",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/arc232-a-two-in-the-range/solution.cpp",
+        "problem_id": "arc232-a",
+        "rank": [
+          -1,
+          -114.0,
+          -1e+100,
+          1792216638.0,
+          80093127,
+          "80093127"
+        ],
+        "submitted_at": "2026-10-17T05:57:18+00:00"
+      }
+    },
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"all-accepted\"]": {
       "360116092": {
         "id": "360116092",
