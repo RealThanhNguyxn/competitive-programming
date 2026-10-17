@@ -45,6 +45,21 @@
           "80093231"
         ],
         "submitted_at": "2026-10-17T06:01:55+00:00"
+      },
+      "[\"arc232_e\"]": {
+        "id": "80093290",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/arc232-e-doubling/solution.cpp",
+        "problem_id": "arc232-e",
+        "rank": [
+          -1,
+          -117.0,
+          -1e+100,
+          1792217056.0,
+          80093290,
+          "80093290"
+        ],
+        "submitted_at": "2026-10-17T06:04:16+00:00"
       }
     },
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"all-accepted\"]": {
