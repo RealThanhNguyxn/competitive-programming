@@ -48532,6 +48532,23 @@
         ],
         "submitted_at": "2026-12-05T15:57:45+00:00"
       }
+    },
+    "[\"vnoj\", \"https://oj.vnoi.info\", \"thanhnguyxn\", \"best\"]": {
+      "[\"post\"]": {
+        "id": "13727940",
+        "judge": "vnoj",
+        "path": "platforms/vnoj/post-a-cong-b/solution.cpp",
+        "problem_id": "post",
+        "rank": [
+          -1,
+          -0.009705872,
+          -1e+100,
+          1792831191.43372,
+          13727940,
+          "13727940"
+        ],
+        "submitted_at": "2026-10-24T08:39:51.433720+00:00"
+      }
     }
   },
   "hackerrank_outcomes": {
