@@ -48534,6 +48534,21 @@
       }
     },
     "[\"vnoj\", \"https://oj.vnoi.info\", \"thanhnguyxn\", \"best\"]": {
+      "[\"liq\"]": {
+        "id": "13728520",
+        "judge": "vnoj",
+        "path": "platforms/vnoj/liq-day-con-tang-dai-nhat-ban-de/solution.cpp",
+        "problem_id": "liq",
+        "rank": [
+          -1,
+          -0.015214458,
+          -1e+100,
+          1792832611.078876,
+          13728520,
+          "13728520"
+        ],
+        "submitted_at": "2026-10-24T09:03:31.078876+00:00"
+      },
       "[\"post\"]": {
         "id": "13727940",
         "judge": "vnoj",
