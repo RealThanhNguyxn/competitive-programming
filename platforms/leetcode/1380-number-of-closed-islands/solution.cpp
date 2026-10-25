@@ -1,38 +1,32 @@
 class Solution {
 public:
-    bool vis[105][105];
-    vector<pair<int, int>> moves = {{-1, 0}, {1, 0}, {0, 1}, {0, -1}};
-    int n, m;
-    bool flag;
-    bool valid(int i, int j) {
-        if (i < 0 || i >= n || j < 0 || j >= m)
-            return false;
-        return true;
-    }
-    void dfs(int si, int sj, vector<vector<int>>& grid) {
-        vis[si][sj] = true;
-        for (int i = 0; i < 4; i++) {
-            int ci = si + moves[i].first;
-            int cj = sj + moves[i].second;
-            if (!valid(ci, cj))
-                flag = false;
-            if (valid(ci, cj) && !vis[ci][cj] && grid[ci][cj] == 0)
-                dfs(ci, cj, grid);
-        }
-    }
     int closedIsland(vector<vector<int>>& grid) {
-        n = grid.size();
-        m = grid[0].size();
-        int cnt = 0;
-        memset(vis, false, sizeof(vis));
-        for (int i = 0; i < n; i++)
-            for (int j = 0; j < m; j++)
-                if (!vis[i][j] && grid[i][j] == 0) {
-                    flag = true;
-                    dfs(i, j, grid);
-                    if (flag)
-                        cnt++;
+        int m = grid.size(), n = grid[0].size();
+        auto dfs = [&](auto&& self, int i, int j) -> void {
+            if (i < 0 || i >= m || j < 0 || j >= n || grid[i][j] == 1) return;
+            grid[i][j] = 1;
+            self(self, i + 1, j);
+            self(self, i - 1, j);
+            self(self, i, j + 1);
+            self(self, i, j - 1);
+        };
+        for (int i = 0; i < m; ++i) {
+            if (grid[i][0] == 0) dfs(dfs, i, 0);
+            if (grid[i][n - 1] == 0) dfs(dfs, i, n - 1);
+        }
+        for (int j = 0; j < n; ++j) {
+            if (grid[0][j] == 0) dfs(dfs, 0, j);
+            if (grid[m - 1][j] == 0) dfs(dfs, m - 1, j);
+        }
+        int ans = 0;
+        for (int i = 1; i < m - 1; ++i) {
+            for (int j = 1; j < n - 1; ++j) {
+                if (grid[i][j] == 0) {
+                    ++ans;
+                    dfs(dfs, i, j);
                 }
-        return cnt;
+            }
+        }
+        return ans;
     }
 };
