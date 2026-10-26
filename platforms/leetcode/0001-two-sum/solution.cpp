@@ -1,21 +1,13 @@
-#pragma GCC optimize("O3", "unroll-loops")
-
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        unordered_map<int, int> mp;
-        mp.reserve(nums.size());
-        mp.max_load_factor(0.7);
-
-        for (int i = 0; i < nums.size(); ++i) {
-            int need = target - nums[i];
-            auto it = mp.find(need);
-            if (it != mp.end()) {
-                return {it->second, i};
+        for(int i = 0; i < nums.size(); i++){
+            for(int j = i+1; j < nums.size(); j++){
+                if ( nums[j] == target - nums[i]){
+                    return {i, j};
+                }
             }
-            mp[nums[i]] = i;
         }
-
         return {};
     }
 };
