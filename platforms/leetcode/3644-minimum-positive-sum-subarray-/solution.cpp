@@ -1,32 +1,14 @@
 class Solution {
 public:
     int minimumSumSubarray(vector<int>& nums, int l, int r) {
-        
-        int minSum = INT_MAX;
-        for(int i = l; i <= r; i++) {
-            int currSum = 0;
-
-            for(int j = 0; j < i; j++) {
-                currSum += nums[j];
+        int n = nums.size(), best = INT_MAX;
+        vector<int> pre(n + 1);  // pre[i] = sum(nums[:i])
+        partial_sum(nums.begin(), nums.end(), pre.begin() + 1);
+        for (int k = l; k <= r; ++k)
+            for (int i = 0; i + k <= n; ++i) {
+                int s = pre[i + k] - pre[i];
+                if (s > 0) best = min(best, s);
             }
-            if(currSum > 0) {
-                minSum = min(minSum, currSum);
-            }
-
-            int low = 0, high = i;
-
-            while(high < nums.size()) {
-                currSum -= nums[low];
-                currSum += nums[high];
-
-                low ++, high++;
-
-                if(currSum > 0) {
-                    minSum = min(minSum, currSum);
-                }
-            }
-        }
-        if(minSum == INT_MAX) return -1;
-        return minSum;
+        return best == INT_MAX ? -1 : best;
     }
 };
