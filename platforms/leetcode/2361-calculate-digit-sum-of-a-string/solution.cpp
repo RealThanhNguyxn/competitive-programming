@@ -1,27 +1,17 @@
 class Solution {
 public:
     string digitSum(string s, int k) {
-        
-        if(s.length()<=k)
-            return s;
-        
-        string ans="";
-        int sum=0,temp=k;
-        int len = s.length();
-        for(int i=0;i<len;i++){
-            sum += (s[i] -'0');
-            temp--;
-            if(temp==0){
-                ans+= to_string(sum);
-                temp=k;
-                sum=0;
+        while (s.length() > k) {
+            string next = "";
+            for (int i = 0; i < s.length(); i += k) {
+                int sum = 0;
+                for (int j = i; j < s.length() && j < i + k; j++) {
+                    sum += s[j] - '0';
+                }
+                next += to_string(sum);
             }
+            s = next;
         }
-        if(temp!=k){
-        ans+= to_string(sum);
-        }
-        if(ans.length()>k)
-            ans = digitSum(ans,k);
-        return ans;
+        return s;
     }
 };
