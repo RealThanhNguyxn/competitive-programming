@@ -1,11 +1,38 @@
 class Solution {
 public:
     int minimizeSum(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-        int size = nums.size();
-        int removeTwoSmallest = nums[size - 1] - nums[2];
-        int removeTwoLargest = nums[size - 3] - nums[0];
-        int removeOneFromEachEnd = nums[size - 2] - nums[1];
-        return min({removeTwoSmallest, removeTwoLargest, removeOneFromEachEnd});
+        int smallest[3] = {INT_MAX, INT_MAX, INT_MAX};
+        int largest[3] = {INT_MIN, INT_MIN, INT_MIN};
+
+        for (int value : nums) {
+            if (value <= smallest[0]) {
+                smallest[2] = smallest[1];
+                smallest[1] = smallest[0];
+                smallest[0] = value;
+            } else if (value <= smallest[1]) {
+                smallest[2] = smallest[1];
+                smallest[1] = value;
+            } else if (value <= smallest[2]) {
+                smallest[2] = value;
+            }
+
+            if (value >= largest[0]) {
+                largest[2] = largest[1];
+                largest[1] = largest[0];
+                largest[0] = value;
+            } else if (value >= largest[1]) {
+                largest[2] = largest[1];
+                largest[1] = value;
+            } else if (value >= largest[2]) {
+                largest[2] = value;
+            }
+        }
+
+        int removeTwoSmallest = largest[0] - smallest[2];
+        int removeTwoLargest = largest[2] - smallest[0];
+        int removeOneFromEachEnd = largest[1] - smallest[1];
+
+        return min(removeTwoSmallest, min(removeTwoLargest, removeOneFromEachEnd));
     }
 };
+
