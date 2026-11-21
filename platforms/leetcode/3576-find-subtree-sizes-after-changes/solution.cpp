@@ -1,30 +1,75 @@
 class Solution {
 public:
     vector<int> findSubtreeSizes(vector<int>& parent, string s) {
-        vector<vector<int>> m(parent.size());
-        for(int i = 0;i<parent.size();i++) {
-            if(parent[i] != -1)
-                m[parent[i]].push_back(i);
-        }
-        vector<int> res(parent.size(), 1);
-        vector<int> recentAncestor(26, -1);
-        dfs(parent, 0, m, s, recentAncestor,res);
-        return res;
-    }
+        int nodeCount = parent.size();
 
-    void dfs(vector<int>& parent, int v, vector<vector<int>>& m, string& s, vector<int>& recentAncestor, vector<int>& res) {
-        for(int i = 0;i<m[v].size();i++) {
-            int k = recentAncestor[s[v]-97];
-            recentAncestor[s[v]-97] = v;
-            dfs(parent, m[v][i], m, s, recentAncestor, res);
-            recentAncestor[s[v]-97] = k;
+        vector<int> firstChild(nodeCount, -1);
+        vector<int> nextSibling(nodeCount, -1);
+
+        for (int node = 1; node < nodeCount; ++node) {
+            int parentNode = parent[node];
+            nextSibling[node] = firstChild[parentNode];
+            firstChild[parentNode] = node;
         }
-        if(recentAncestor[s[v]-97] != -1) {
-            parent[v] = recentAncestor[s[v] - 97];
-            res[recentAncestor[s[v]-97]] += res[v];
-        } else {
-            if(parent[v] != -1)
-                res[parent[v]] += res[v];
+
+        vector<int> newParent(nodeCount, -1);
+        vector<int> preorder;
+        preorder.reserve(nodeCount);
+
+        vector<int> lastSeen(26, -1);
+
+        // A negative stack value is the exit marker ~node for that node.
+        vector<int> stack;
+        stack.reserve(nodeCount);
+        stack.push_back(0);
+
+        while (!stack.empty()) {
+            int encoded = stack.back();
+            stack.pop_back();
+
+            if (encoded < 0) {
+                int node = ~encoded;
+                int character = s[node] - 'a';
+                int restoredParent = newParent[node];
+
+                if (restoredParent == -1 || s[restoredParent] != s[node]) {
+                    lastSeen[character] = -1;
+                } else {
+                    lastSeen[character] = restoredParent;
+                }
+
+                continue;
+            }
+
+            int node = encoded;
+            int character = s[node] - 'a';
+
+            if (node != 0) {
+                if (lastSeen[character] != -1) {
+                    newParent[node] = lastSeen[character];
+                } else {
+                    newParent[node] = parent[node];
+                }
+            }
+
+            preorder.push_back(node);
+
+            stack.push_back(~node);
+            lastSeen[character] = node;
+
+            for (int child = firstChild[node]; child != -1; child = nextSibling[child]) {
+                stack.push_back(child);
+            }
         }
+
+        vector<int> answer(nodeCount, 1);
+
+        for (int index = nodeCount - 1; index > 0; --index) {
+            int node = preorder[index];
+            answer[newParent[node]] += answer[node];
+        }
+
+        return answer;
     }
 };
+
