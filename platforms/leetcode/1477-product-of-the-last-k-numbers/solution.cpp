@@ -1,22 +1,29 @@
 class ProductOfNumbers {
 public:
-     vector<int> A = {1};
-    void add(int a) {
-        if (a)
-            A.push_back(A.back() * a);
-        else
-            A = {1};
+    ProductOfNumbers() {
+        prefixProducts.reserve(40001);
+        prefixProducts.push_back(1);
+    }
+
+    void add(int num) {
+        if (num == 0) {
+            prefixProducts.clear();
+            prefixProducts.push_back(1);
+            return;
+        }
+
+        prefixProducts.push_back(prefixProducts.back() * num);
     }
 
     int getProduct(int k) {
-        return k < A.size() ? A.back() / A[A.size() - k - 1]  : 0;
-    }
-    
-};
+        if (k >= static_cast<int>(prefixProducts.size())) {
+            return 0;
+        }
 
-/**
- * Your ProductOfNumbers object will be instantiated and called as such:
- * ProductOfNumbers* obj = new ProductOfNumbers();
- * obj->add(num);
- * int param_2 = obj->getProduct(k);
- */
+        int lastIndex = static_cast<int>(prefixProducts.size()) - 1;
+        return prefixProducts[lastIndex] / prefixProducts[lastIndex - k];
+    }
+
+private:
+    vector<int> prefixProducts;
+};
