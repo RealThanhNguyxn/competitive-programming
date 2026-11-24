@@ -1,31 +1,36 @@
 class Solution {
 public:
-    int maxLength(std::vector<int>& nums) 
-    {
-        int n = nums.size();
-        int maxLen = 0;
-        for (int i = 0; i < n; ++i) 
-        {
-            int currentGCD = nums[i];
-            int currentLCM = nums[i];
-            double reciprocal = 1.0/nums[i];
-            
-            for (int j = i; j < n; ++j) 
-            {
-                if (j > i) 
-                {
-                    currentGCD = gcd(currentGCD, nums[j]);
-                    currentLCM = lcm(currentLCM,nums[j]); 
-                    reciprocal /= nums[j];
+    int maxLength(vector<int>& nums) {
+        const int n = static_cast<int>(nums.size());
+        const int maxPossible = 2520 * 10;
+
+        int bestLength = 0;
+
+        for (int left = 0; left < n; ++left) {
+            if (n - left <= bestLength) {
+                break;
+            }
+
+            int product = 1;
+            int currentGcd = 0;
+            int currentLcm = 1;
+
+            for (int right = left; right < n; ++right) {
+                product *= nums[right];
+
+                if (product > maxPossible) {
+                    break;
                 }
-                if (currentGCD * currentLCM * reciprocal>0.99999999) 
-                    maxLen = max(maxLen, j - i + 1);
-                
+
+                currentGcd = std::gcd(currentGcd, nums[right]);
+                currentLcm = currentLcm / std::gcd(currentLcm, nums[right]) * nums[right];
+
+                if (product == currentGcd * currentLcm) {
+                    bestLength = max(bestLength, right - left + 1);
+                }
             }
         }
-        return maxLen;
+
+        return bestLength;
     }
 };
-
-
-
