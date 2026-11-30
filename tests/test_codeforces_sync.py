@@ -5,6 +5,7 @@ from unittest.mock import MagicMock, patch
 from scripts.codeforces_sync import (
     commit_submission,
     extension_for,
+    get_branch_parent,
     slugify,
     source_from_submission,
     submission_commit_date,
@@ -36,6 +37,19 @@ class CodeforcesSyncTests(unittest.TestCase):
 
     def test_missing_source_returns_none(self):
         self.assertIsNone(source_from_submission({}))
+
+    def test_get_branch_parent_reads_current_ref_and_commit(self):
+        repo = MagicMock()
+        ref = repo.get_git_ref.return_value
+        ref.object.sha = "parent-sha"
+        parent = repo.get_git_commit.return_value
+
+        actual_ref, actual_parent = get_branch_parent(repo, "main")
+
+        self.assertIs(actual_ref, ref)
+        self.assertIs(actual_parent, parent)
+        repo.get_git_ref.assert_called_once_with("heads/main")
+        repo.get_git_commit.assert_called_once_with("parent-sha")
 
     def test_submission_timestamp_is_original_utc_time(self):
         submission = {"id": 123, "creationTimeSeconds": 1700000000}
@@ -111,6 +125,8 @@ class CodeforcesSyncTests(unittest.TestCase):
         commit_submission(
             repo=repo,
             branch="main",
+            ref=ref,
+            parent=parent,
             path=path,
             source="int main() {}",
             submission=submission,
@@ -128,6 +144,8 @@ class CodeforcesSyncTests(unittest.TestCase):
         paths = {entry._identity["path"] for entry in tree_entries}
         self.assertEqual(paths, {path, "metadata/codeforces-sync.json"})
         ref.edit.assert_called_once_with("new-sha")
+        repo.get_git_ref.assert_not_called()
+        repo.get_git_commit.assert_not_called()
 
 
 if __name__ == "__main__":

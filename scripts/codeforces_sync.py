@@ -387,15 +387,37 @@ def github_retry_delay(error: GithubException) -> float | None:
     return None
 
 
+def get_branch_parent(repo: Any, branch: str) -> tuple[Any, Any]:
+    """Fetch the branch ref and parent commit, retrying transient rate limits."""
+    for attempt in range(1, 6):
+        try:
+            ref = repo.get_git_ref(f"heads/{branch}")
+            parent = repo.get_git_commit(ref.object.sha)
+            return ref, parent
+        except GithubException as error:
+            retry_delay = github_retry_delay(error)
+            if retry_delay is None or attempt == 5:
+                raise
+            print(
+                f"GitHub rate limit while reading the branch parent; "
+                f"waiting {retry_delay:.0f}s ({attempt}/5)..."
+            )
+            time.sleep(retry_delay)
+
+    raise RuntimeError("Unable to read the current branch parent after retries.")
+
+
 def commit_submission(
     repo: Any,
     branch: str,
+    ref: Any,
+    parent: Any,
     path: str,
     source: str,
     submission: dict[str, Any],
     state: dict[str, Any],
     contests: dict[int, dict[str, Any]],
-) -> None:
+) -> Any:
     """Create exactly one timestamped commit for one Accepted submission."""
     date = submission_commit_date(submission)
     author = InputGitAuthor(
@@ -415,8 +437,6 @@ def commit_submission(
 
     for attempt in range(1, 6):
         try:
-            ref = repo.get_git_ref(f"heads/{branch}")
-            parent = repo.get_git_commit(ref.object.sha)
             tree_entries = [
                 InputGitTreeElement(
                     path=entry_path,
@@ -438,7 +458,7 @@ def commit_submission(
             )
             wait_for_github_mutation_slot()
             ref.edit(commit.sha)
-            return
+            return commit
         except GithubException as error:
             rate_limit_delay = github_retry_delay(error)
             if rate_limit_delay is not None and attempt < 5:
@@ -455,6 +475,7 @@ def commit_submission(
                     f"{submission['id']} ({attempt}/5)..."
                 )
                 time.sleep(attempt * 2)
+                ref, parent = get_branch_parent(repo, branch)
                 continue
             raise
 
@@ -549,6 +570,9 @@ def main() -> None:
         print(f"Deferred during active contests: {len(deferred_active_contest)}")
         return
 
+    # Resolve the current ref and parent commit once. Reuse the returned commit
+    # as the next parent so each submission needs only tree + commit + ref writes.
+    ref, parent = get_branch_parent(repo, branch)
     initial_exported_count = len(existing_paths)
     run_started_utc = datetime.now(timezone.utc).isoformat()
     for index, (path, source, submission) in enumerate(exportable, start=1):
@@ -570,9 +594,11 @@ def main() -> None:
             }
         )
 
-        commit_submission(
+        parent = commit_submission(
             repo,
             branch,
+            ref,
+            parent,
             path,
             source,
             submission,
