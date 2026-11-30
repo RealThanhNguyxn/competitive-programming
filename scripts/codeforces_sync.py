@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Cloud sync of Codeforces Accepted submissions into this repository.
 
-The first run backfills accessible history. Subsequent runs scan the history
-again and export only unseen Accepted submission IDs. Every Accepted version
-is stored independently so language variants and later improvements are kept.
+Each Accepted submission is exported in its own Git commit. Both the author
+and committer timestamps are set to Codeforces' original creationTimeSeconds.
 
-Source code is requested with the signed Codeforces API's includeSources=true.
+The repository tree is the idempotency ledger: a submission file and the
+compact sync status file are written atomically in the same commit. This lets
+an interrupted backfill resume without a growing per-submission JSON index.
 """
 
 from __future__ import annotations
@@ -17,13 +18,13 @@ import os
 import random
 import re
 import string
-import sys
 import time
 from datetime import datetime, timezone
 from typing import Any
 
 import requests
 from github import Auth, Github, GithubException, InputGitTreeElement
+from github.InputGitAuthor import InputGitAuthor
 
 CF_API_BASE = "https://codeforces.com/api"
 CF_API_KEY = os.environ.get("CF_API_KEY", "").strip()
@@ -36,9 +37,17 @@ PLATFORM_DIR = "platforms/codeforces/contests"
 STATE_PATH = "metadata/codeforces-sync.json"
 
 PAGE_SIZE = 1000
-FILES_PER_COMMIT = 40
 API_MIN_INTERVAL_SECONDS = 2.05
+# Each submission requires one tree, one commit, and one ref update. Keep the
+# average below GitHub's secondary write-rate threshold during large backfills.
+GITHUB_COMMIT_INTERVAL_SECONDS = 2.3
+GITHUB_AUTHOR_NAME = "RealThanhNguyxn"
+GITHUB_AUTHOR_EMAIL = "274720769+RealThanhNguyxn@users.noreply.github.com"
+GITHUB_COMMITTER_NAME = "github-actions[bot]"
+GITHUB_COMMITTER_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
+
 _last_api_request_started = 0.0
+_last_github_commit_started = 0.0
 _http = requests.Session()
 
 
@@ -220,6 +229,26 @@ def source_from_submission(submission: dict[str, Any]) -> str | None:
     return None
 
 
+def submission_commit_date(submission: dict[str, Any]) -> str:
+    """Return the original Codeforces submission time as an ISO-8601 UTC date."""
+    raw_timestamp = submission.get("creationTimeSeconds")
+    try:
+        timestamp = int(raw_timestamp)
+        if timestamp <= 0:
+            raise ValueError
+        return (
+            datetime.fromtimestamp(timestamp, tz=timezone.utc)
+            .replace(microsecond=0)
+            .isoformat()
+            .replace("+00:00", "Z")
+        )
+    except (TypeError, ValueError, OverflowError, OSError) as error:
+        raise ValueError(
+            f"Submission {submission.get('id')} has an invalid "
+            f"creationTimeSeconds value: {raw_timestamp!r}"
+        ) from error
+
+
 def submission_path(
     submission: dict[str, Any],
     contests: dict[int, dict[str, Any]],
@@ -253,15 +282,15 @@ def submission_path(
 
 
 def load_state(repo: Any, branch: str) -> dict[str, Any]:
+    """Load compact run metadata; old per-ID ledgers are migrated away."""
     try:
         stored = repo.get_contents(STATE_PATH, ref=branch)
     except GithubException as error:
         if error.status == 404:
             return {
-                "schema_version": 1,
+                "schema_version": 2,
                 "platform": "codeforces",
                 "handle": CF_HANDLE,
-                "submissions": {},
             }
         raise
 
@@ -273,49 +302,157 @@ def load_state(repo: Any, branch: str) -> dict[str, Any]:
             f"{STATE_PATH} belongs to {state['handle']!r}, not {CF_HANDLE!r}. "
             "Refusing to mix accounts in one export ledger."
         )
-    state.setdefault("submissions", {})
+
+    # The actual source files are now the durable, atomic idempotency ledger.
+    # Keep historical summary fields but stop carrying an ever-growing ID map.
+    state.pop("submissions", None)
+    state["schema_version"] = 2
+    state["platform"] = "codeforces"
+    state["handle"] = CF_HANDLE
     return state
 
 
-def commit_batch(
-    repo: Any,
-    branch: str,
-    files: dict[str, str],
-    state: dict[str, Any],
-) -> None:
-    """Commit files and their ledger atomically; retry if another sync moved main."""
-    entries = dict(files)
-    entries[STATE_PATH] = json.dumps(
-        state, ensure_ascii=False, indent=2
-    ) + "\n"
-
-    for attempt in range(1, 4):
-        ref = repo.get_git_ref(f"heads/{branch}")
-        parent = repo.get_git_commit(ref.object.sha)
-        tree_entries = [
-            InputGitTreeElement(
-                path=path,
-                mode="100644",
-                type="blob",
-                content=content,
-            )
-            for path, content in sorted(entries.items())
-        ]
-        tree = repo.create_git_tree(tree_entries, parent.tree)
-        commit = repo.create_git_commit(
-            f"[Codeforces Sync] Export {len(files)} Accepted submission(s)",
-            tree,
-            [parent],
+def existing_submission_paths(repo: Any, branch: str) -> set[str]:
+    """Read the branch tree once; existing submission files prevent duplicates."""
+    ref = repo.get_git_ref(f"heads/{branch}")
+    tree = repo.get_git_tree(ref.object.sha, recursive=True)
+    if tree.truncated:
+        raise RuntimeError(
+            "GitHub returned a truncated repository tree. Refusing to sync because "
+            "existing submissions cannot be detected safely."
         )
 
+    pattern = re.compile(r"/\d+\.[A-Za-z0-9]+$")
+    return {
+        entry.path
+        for entry in tree.tree
+        if entry.type == "blob"
+        and entry.path.startswith(f"{PLATFORM_DIR}/")
+        and pattern.search(entry.path)
+    }
+
+
+def submission_commit_message(
+    submission: dict[str, Any],
+    contests: dict[int, dict[str, Any]],
+) -> str:
+    problem = submission.get("problem") or {}
+    contest_id = int(submission.get("contestId") or problem.get("contestId") or 0)
+    contest_name = str(
+        contests.get(contest_id, {}).get("name") or f"Contest {contest_id}"
+    )
+    index = str(problem.get("index") or "X")
+    problem_name = str(problem.get("name") or "Unknown problem")
+    submission_id = int(submission["id"])
+    return (
+        f"[Codeforces] {contest_name} - {index}. {problem_name} "
+        f"(submission {submission_id})"
+    ).replace("\r", " ").replace("\n", " ")
+
+
+def wait_for_github_commit_slot() -> None:
+    """Pace each 3-write Git Data API commit below the secondary write limit."""
+    global _last_github_commit_started
+    delay = GITHUB_COMMIT_INTERVAL_SECONDS - (
+        time.monotonic() - _last_github_commit_started
+    )
+    if delay > 0:
+        time.sleep(delay)
+    _last_github_commit_started = time.monotonic()
+
+
+def github_retry_delay(error: GithubException) -> float | None:
+    """Return a safe delay for explicit GitHub rate-limit responses."""
+    if error.status not in (403, 429):
+        return None
+
+    headers = getattr(error, "headers", {}) or {}
+    retry_after = headers.get("Retry-After")
+    if retry_after:
         try:
+            return max(1.0, float(retry_after))
+        except (TypeError, ValueError):
+            pass
+
+    reset = headers.get("X-RateLimit-Reset")
+    if reset:
+        try:
+            return max(1.0, float(reset) - time.time() + 1.0)
+        except (TypeError, ValueError):
+            pass
+
+    if "rate limit" in str(error).casefold():
+        return 60.0
+    return None
+
+
+def commit_submission(
+    repo: Any,
+    branch: str,
+    path: str,
+    source: str,
+    submission: dict[str, Any],
+    state: dict[str, Any],
+    contests: dict[int, dict[str, Any]],
+) -> None:
+    """Create exactly one timestamped commit for one Accepted submission."""
+    date = submission_commit_date(submission)
+    author = InputGitAuthor(
+        GITHUB_AUTHOR_NAME,
+        GITHUB_AUTHOR_EMAIL,
+        date,
+    )
+    committer = InputGitAuthor(
+        GITHUB_COMMITTER_NAME,
+        GITHUB_COMMITTER_EMAIL,
+        date,
+    )
+    entries = {
+        path: source,
+        STATE_PATH: json.dumps(state, ensure_ascii=False, indent=2) + "\n",
+    }
+
+    for attempt in range(1, 6):
+        try:
+            ref = repo.get_git_ref(f"heads/{branch}")
+            parent = repo.get_git_commit(ref.object.sha)
+            tree_entries = [
+                InputGitTreeElement(
+                    path=entry_path,
+                    mode="100644",
+                    type="blob",
+                    content=content,
+                )
+                for entry_path, content in sorted(entries.items())
+            ]
+            tree = repo.create_git_tree(tree_entries, parent.tree)
+            commit = repo.create_git_commit(
+                submission_commit_message(submission, contests),
+                tree,
+                [parent],
+                author,
+                committer,
+            )
             ref.edit(commit.sha)
             return
         except GithubException as error:
-            if error.status not in (409, 422) or attempt == 3:
-                raise
-            print(f"Default branch moved; retrying commit ({attempt}/3)...")
-            time.sleep(attempt * 2)
+            rate_limit_delay = github_retry_delay(error)
+            if rate_limit_delay is not None and attempt < 5:
+                print(
+                    f"GitHub rate limit reached; waiting {rate_limit_delay:.0f}s "
+                    f"before retry ({attempt}/5)..."
+                )
+                time.sleep(rate_limit_delay)
+                continue
+
+            if error.status in (409, 422) and attempt < 5:
+                print(
+                    f"Default branch moved; retrying submission "
+                    f"{submission['id']} ({attempt}/5)..."
+                )
+                time.sleep(attempt * 2)
+                continue
+            raise
 
 
 def main() -> None:
@@ -329,7 +466,6 @@ def main() -> None:
     repo = github.get_repo(GITHUB_REPOSITORY)
     branch = repo.default_branch
     state = load_state(repo, branch)
-    exported = dict(state.get("submissions", {}))
 
     verify_codeforces_account()
     all_submissions = fetch_all_submissions()
@@ -338,7 +474,6 @@ def main() -> None:
         for submission in all_submissions
         if submission.get("verdict") == "OK"
     ]
-
     contests = fetch_contests()
     active_phases = {"CODING", "PENDING_SYSTEM_TEST", "SYSTEM_TEST"}
     active_contest_ids = {
@@ -347,26 +482,34 @@ def main() -> None:
         if contest.get("phase") in active_phases
     }
 
-    pending = [
-        submission
-        for submission in accepted
-        if str(submission.get("id")) not in exported
-    ]
-
+    existing_paths = existing_submission_paths(repo, branch)
     print(f"Accepted submissions in history: {len(accepted)}")
-    print(f"Already exported submission IDs: {len(exported)}")
-    print(f"New Accepted submissions to inspect: {len(pending)}")
+    print(f"Already exported submission files: {len(existing_paths)}")
 
     exportable: list[tuple[str, str, dict[str, Any]]] = []
     missing_source: list[int] = []
     missing_metadata: list[int] = []
     deferred_active_contest: list[int] = []
 
-    for submission in pending:
+    for submission in accepted:
         submission_id = int(submission["id"])
+
+        try:
+            path = submission_path(submission, contests)
+            # Check the repository tree before fetching/decoding source. This also
+            # repairs safely after an interrupted run without consulting old state.
+            if path in existing_paths:
+                continue
+            submission_commit_date(submission)
+        except (KeyError, TypeError, ValueError) as error:
+            missing_metadata.append(submission_id)
+            print(
+                f"WARNING: cannot prepare submission {submission_id}: {error}"
+            )
+            continue
+
         problem = submission.get("problem") or {}
         contest_id = submission.get("contestId") or problem.get("contestId")
-
         if contest_id is not None and int(contest_id) in active_contest_ids:
             deferred_active_contest.append(submission_id)
             print(
@@ -384,17 +527,17 @@ def main() -> None:
             )
             continue
 
-        try:
-            path = submission_path(submission, contests)
-        except (KeyError, TypeError, ValueError) as error:
-            missing_metadata.append(submission_id)
-            print(
-                f"WARNING: cannot build path for submission {submission_id}: {error}"
-            )
-            continue
-
         exportable.append((path, source, submission))
 
+    # Parent commits form a chronological chain among the imported submissions.
+    exportable.sort(
+        key=lambda item: (
+            int(item[2]["creationTimeSeconds"]),
+            int(item[2]["id"]),
+        )
+    )
+
+    print(f"New Accepted submissions to commit: {len(exportable)}")
     if not exportable:
         print("No new source files to export.")
         print(f"Missing source: {len(missing_source)}")
@@ -402,42 +545,48 @@ def main() -> None:
         print(f"Deferred during active contests: {len(deferred_active_contest)}")
         return
 
-    for start in range(0, len(exportable), FILES_PER_COMMIT):
-        batch = exportable[start : start + FILES_PER_COMMIT]
-        file_map = {path: source for path, source, _ in batch}
+    initial_exported_count = len(existing_paths)
+    run_started_utc = datetime.now(timezone.utc).isoformat()
+    for index, (path, source, submission) in enumerate(exportable, start=1):
         next_state = dict(state)
-        next_exported = dict(exported)
-
-        for path, _source, submission in batch:
-            next_exported[str(submission["id"])] = path
-
         next_state.update(
             {
-                "schema_version": 1,
+                "schema_version": 2,
                 "platform": "codeforces",
                 "handle": CF_HANDLE,
-                "last_sync_utc": datetime.now(timezone.utc).isoformat(),
+                "last_sync_utc": run_started_utc,
                 "last_scan_total": len(all_submissions),
                 "last_scan_accepted": len(accepted),
-                "exported_submission_count": len(next_exported),
+                "exported_submission_count": initial_exported_count + index,
                 "last_run_missing_source_ids": missing_source,
                 "last_run_missing_metadata_ids": missing_metadata,
                 "last_run_deferred_active_contest_ids": deferred_active_contest,
-                "submissions": next_exported,
+                "commit_strategy": "one-accepted-submission-per-commit",
+                "commit_timestamp_source": "creationTimeSeconds",
             }
         )
 
-        # Persist each batch's solution files and IDs in the same commit.
-        commit_batch(repo, branch, file_map, next_state)
+        wait_for_github_commit_slot()
+        commit_submission(
+            repo,
+            branch,
+            path,
+            source,
+            submission,
+            next_state,
+            contests,
+        )
         state = next_state
-        exported = next_exported
+        existing_paths.add(path)
 
-        done = min(start + len(batch), len(exportable))
-        print(f"Committed {len(batch)} files ({done}/{len(exportable)} this run).")
+        print(
+            f"Committed submission {submission['id']} "
+            f"({index}/{len(exportable)}): {path}"
+        )
 
     print("Codeforces sync completed.")
     print(f"Exported this run: {len(exportable)}")
-    print(f"Total exported submission IDs: {len(exported)}")
+    print(f"Total exported submission files: {len(existing_paths)}")
     print(f"Missing source (will retry): {len(missing_source)}")
     print(f"Missing metadata (will retry): {len(missing_metadata)}")
     print(f"Deferred during active contests: {len(deferred_active_contest)}")
