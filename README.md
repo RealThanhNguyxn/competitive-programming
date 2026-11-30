@@ -68,7 +68,7 @@ This keeps alternative Accepted solutions and language variants instead of silen
 
 The Codeforces sync status is stored at `metadata/codeforces-sync.json`. Each submission commit writes its solution and the compact status snapshot atomically. The existing solution file itself is the idempotency marker, so interrupted historical imports can resume without a large per-submission ledger or duplicate commits.
 
-The importer orders new submissions by their original submission time. GitHub requires three content-generating writes per submission (tree, commit, and branch update), so the script pauses between writes to stay within the documented API limits. A large historical backfill can span multiple runs; rerunning is safe because already-committed solution files are detected from the repository tree.
+The importer orders new submissions by their original submission time. It reads the branch ref and parent commit once, then reuses each newly created commit as the next parent; each submission therefore needs only three Git Data API writes (tree, commit, and branch update). The script pauses between writes to stay within the documented API limits. A large historical backfill can span multiple runs; rerunning is safe because already-committed solution files are detected from the repository tree.
 
 ## One-time setup
 
