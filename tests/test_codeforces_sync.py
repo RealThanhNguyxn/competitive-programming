@@ -1,10 +1,14 @@
 import base64
 import unittest
+from unittest.mock import MagicMock
 
 from scripts.codeforces_sync import (
+    commit_submission,
     extension_for,
     slugify,
     source_from_submission,
+    submission_commit_date,
+    submission_commit_message,
     submission_path,
 )
 
@@ -33,6 +37,17 @@ class CodeforcesSyncTests(unittest.TestCase):
     def test_missing_source_returns_none(self):
         self.assertIsNone(source_from_submission({}))
 
+    def test_submission_timestamp_is_original_utc_time(self):
+        submission = {"id": 123, "creationTimeSeconds": 1700000000}
+        self.assertEqual(
+            submission_commit_date(submission),
+            "2023-11-14T22:13:20Z",
+        )
+
+    def test_invalid_submission_timestamp_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "creationTimeSeconds"):
+            submission_commit_date({"id": 123, "creationTimeSeconds": None})
+
     def test_submission_path_is_namespaced_and_unique(self):
         submission = {
             "id": 123456789,
@@ -53,6 +68,64 @@ class CodeforcesSyncTests(unittest.TestCase):
             "platforms/codeforces/contests/1900-codeforces-round-900/"
             "A-cover-in-water/123456789.cpp",
         )
+
+    def test_commit_message_identifies_contest_problem_and_submission(self):
+        submission = {
+            "id": 123456789,
+            "contestId": 1900,
+            "problem": {"index": "A", "name": "Cover in Water"},
+        }
+        self.assertEqual(
+            submission_commit_message(
+                submission,
+                {1900: {"name": "Codeforces Round 900"}},
+            ),
+            "[Codeforces] Codeforces Round 900 - A. Cover in Water "
+            "(submission 123456789)",
+        )
+
+    def test_one_commit_uses_original_date_and_one_submission_file(self):
+        repo = MagicMock()
+        ref = repo.get_git_ref.return_value
+        ref.object.sha = "parent-sha"
+        parent = repo.get_git_commit.return_value
+        parent.tree = MagicMock()
+        commit = repo.create_git_commit.return_value
+        commit.sha = "new-sha"
+
+        submission = {
+            "id": 123456789,
+            "creationTimeSeconds": 1700000000,
+            "contestId": 1900,
+            "programmingLanguage": "GNU C++20 (64)",
+            "problem": {
+                "contestId": 1900,
+                "index": "A",
+                "name": "Cover in Water",
+            },
+        }
+        contests = {1900: {"name": "Codeforces Round 900"}}
+        path = submission_path(submission, contests)
+
+        commit_submission(
+            repo=repo,
+            branch="main",
+            path=path,
+            source="int main() {}",
+            submission=submission,
+            state={"schema_version": 2, "exported_submission_count": 1},
+            contests=contests,
+        )
+
+        args = repo.create_git_commit.call_args.args
+        self.assertEqual(args[0], submission_commit_message(submission, contests))
+        self.assertEqual(args[3].date, "2023-11-14T22:13:20Z")
+        self.assertEqual(args[4].date, "2023-11-14T22:13:20Z")
+
+        tree_entries = repo.create_git_tree.call_args.args[0]
+        paths = {entry.path for entry in tree_entries}
+        self.assertEqual(paths, {path, "metadata/codeforces-sync.json"})
+        ref.edit.assert_called_once_with("new-sha")
 
 
 if __name__ == "__main__":
