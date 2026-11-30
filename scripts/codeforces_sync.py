@@ -390,6 +390,8 @@ def github_retry_delay(error: GithubException) -> float | None:
 def commit_submission(
     repo: Any,
     branch: str,
+    ref: Any,
+    parent: Any,
     path: str,
     source: str,
     submission: dict[str, Any],
@@ -415,8 +417,6 @@ def commit_submission(
 
     for attempt in range(1, 6):
         try:
-            ref = repo.get_git_ref(f"heads/{branch}")
-            parent = repo.get_git_commit(ref.object.sha)
             tree_entries = [
                 InputGitTreeElement(
                     path=entry_path,
@@ -438,7 +438,7 @@ def commit_submission(
             )
             wait_for_github_mutation_slot()
             ref.edit(commit.sha)
-            return
+            return commit
         except GithubException as error:
             rate_limit_delay = github_retry_delay(error)
             if rate_limit_delay is not None and attempt < 5:
@@ -455,6 +455,8 @@ def commit_submission(
                     f"{submission['id']} ({attempt}/5)..."
                 )
                 time.sleep(attempt * 2)
+                latest_ref = repo.get_git_ref(f"heads/{branch}")
+                parent = repo.get_git_commit(latest_ref.object.sha)
                 continue
             raise
 
@@ -487,6 +489,10 @@ def main() -> None:
     }
 
     existing_paths = existing_submission_paths(repo, branch)
+    # Resolve the current ref and parent commit once. Reuse the returned commit
+    # as the next parent so each submission needs only tree + commit + ref writes.
+    ref = repo.get_git_ref(f"heads/{branch}")
+    parent = repo.get_git_commit(ref.object.sha)
     print(f"Accepted submissions in history: {len(accepted)}")
     print(f"Already exported submission files: {len(existing_paths)}")
 
@@ -570,9 +576,11 @@ def main() -> None:
             }
         )
 
-        commit_submission(
+        parent = commit_submission(
             repo,
             branch,
+            ref,
+            parent,
             path,
             source,
             submission,
