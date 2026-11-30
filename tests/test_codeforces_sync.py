@@ -111,6 +111,8 @@ class CodeforcesSyncTests(unittest.TestCase):
         commit_submission(
             repo=repo,
             branch="main",
+            ref=ref,
+            parent=parent,
             path=path,
             source="int main() {}",
             submission=submission,
@@ -128,6 +130,8 @@ class CodeforcesSyncTests(unittest.TestCase):
         paths = {entry._identity["path"] for entry in tree_entries}
         self.assertEqual(paths, {path, "metadata/codeforces-sync.json"})
         ref.edit.assert_called_once_with("new-sha")
+        repo.get_git_ref.assert_called_once_with("heads/main")
+        repo.get_git_commit.assert_called_once_with("parent-sha")
 
 
 if __name__ == "__main__":
