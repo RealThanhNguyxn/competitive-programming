@@ -2,16 +2,9 @@ class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):
             return False
+        counts = [0] * 26
+        for a, b in zip(s, t):
+            counts[ord(a) - 97] += 1
+            counts[ord(b) - 97] -= 1
+        return all(count == 0 for count in counts)
 
-        count = [0] * 26
-
-        for ch in s:
-            count[ord(ch) - ord('a')] += 1
-
-        for ch in t:
-            idx = ord(ch) - ord('a')
-            count[idx] -= 1
-            if count[idx] < 0:
-                return False
-
-        return True
