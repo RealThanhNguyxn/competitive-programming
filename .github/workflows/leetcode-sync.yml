@@ -30,4 +30,6 @@ jobs:
           leetcode-session: ${{ secrets.LEETCODE_SESSION }}
           destination-folder: platforms/leetcode
           verbose: true
-          commit-header: "[LeetCode Sync]"
+          # A new prefix forces a full historical backfill after the previous files were deleted.
+          # Keep this prefix for future incremental runs so the checkpoint continues from here.
+          commit-header: "[LeetCode Archive Sync]"
