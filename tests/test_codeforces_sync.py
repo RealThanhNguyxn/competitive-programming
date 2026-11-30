@@ -1,6 +1,6 @@
 import base64
 import unittest
-from unittest.mock import MagicMock
+from unittest.mock import MagicMock, patch
 
 from scripts.codeforces_sync import (
     commit_submission,
@@ -84,7 +84,8 @@ class CodeforcesSyncTests(unittest.TestCase):
             "(submission 123456789)",
         )
 
-    def test_one_commit_uses_original_date_and_one_submission_file(self):
+    @patch("scripts.codeforces_sync.wait_for_github_mutation_slot")
+    def test_one_commit_uses_original_date_and_one_submission_file(self, _wait):
         repo = MagicMock()
         ref = repo.get_git_ref.return_value
         ref.object.sha = "parent-sha"
@@ -124,7 +125,7 @@ class CodeforcesSyncTests(unittest.TestCase):
         self.assertEqual(args[4]._identity["date"], "2023-11-14T22:13:20Z")
 
         tree_entries = repo.create_git_tree.call_args.args[0]
-        paths = {entry.path for entry in tree_entries}
+        paths = {entry._identity["path"] for entry in tree_entries}
         self.assertEqual(paths, {path, "metadata/codeforces-sync.json"})
         ref.edit.assert_called_once_with("new-sha")
 
