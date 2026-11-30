@@ -38,16 +38,17 @@ STATE_PATH = "metadata/codeforces-sync.json"
 
 PAGE_SIZE = 1000
 API_MIN_INTERVAL_SECONDS = 2.05
-# Each submission requires one tree, one commit, and one ref update. Keep the
-# average below GitHub's secondary write-rate threshold during large backfills.
-GITHUB_COMMIT_INTERVAL_SECONDS = 2.3
+# A submission uses three content-generating Git Data API writes (tree, commit,
+# ref update). 7.3 seconds between writes stays below GitHub's 500/hour general
+# content-generation limit while also exceeding its 1-second minimum pause.
+GITHUB_MUTATION_INTERVAL_SECONDS = 7.3
 GITHUB_AUTHOR_NAME = "RealThanhNguyxn"
 GITHUB_AUTHOR_EMAIL = "274720769+RealThanhNguyxn@users.noreply.github.com"
 GITHUB_COMMITTER_NAME = "github-actions[bot]"
 GITHUB_COMMITTER_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
 
 _last_api_request_started = 0.0
-_last_github_commit_started = 0.0
+_last_github_mutation_at = 0.0
 _http = requests.Session()
 
 
@@ -350,15 +351,15 @@ def submission_commit_message(
     ).replace("\r", " ").replace("\n", " ")
 
 
-def wait_for_github_commit_slot() -> None:
-    """Pace each 3-write Git Data API commit below the secondary write limit."""
-    global _last_github_commit_started
-    delay = GITHUB_COMMIT_INTERVAL_SECONDS - (
-        time.monotonic() - _last_github_commit_started
+def wait_for_github_mutation_slot() -> None:
+    """Pause between every GitHub content-generating mutation."""
+    global _last_github_mutation_at
+    delay = GITHUB_MUTATION_INTERVAL_SECONDS - (
+        time.monotonic() - _last_github_mutation_at
     )
     if delay > 0:
         time.sleep(delay)
-    _last_github_commit_started = time.monotonic()
+    _last_github_mutation_at = time.monotonic()
 
 
 def github_retry_delay(error: GithubException) -> float | None:
@@ -425,7 +426,9 @@ def commit_submission(
                 )
                 for entry_path, content in sorted(entries.items())
             ]
+            wait_for_github_mutation_slot()
             tree = repo.create_git_tree(tree_entries, parent.tree)
+            wait_for_github_mutation_slot()
             commit = repo.create_git_commit(
                 submission_commit_message(submission, contests),
                 tree,
@@ -433,6 +436,7 @@ def commit_submission(
                 author,
                 committer,
             )
+            wait_for_github_mutation_slot()
             ref.edit(commit.sha)
             return
         except GithubException as error:
@@ -566,7 +570,6 @@ def main() -> None:
             }
         )
 
-        wait_for_github_commit_slot()
         commit_submission(
             repo,
             branch,
