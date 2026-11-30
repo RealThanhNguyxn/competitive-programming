@@ -1,0 +1,29 @@
+
+name: LeetCode Daily Sync
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    # Daily at 00:05 UTC
+    # 5 minutes after LeetCode Daily Challenge reset
+    - cron: "5 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Sync LeetCode Solutions
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Sync accepted submissions
+        uses: joshcai/leetcode-sync@v1.7
+        with:
+          github-token: ${{ github.token }}
+          leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+          leetcode-session: ${{ secrets.LEETCODE_SESSION }}
+          destination-folder: solutions
+          verbose: true
+          commit-header: "[LeetCode Sync]"
