@@ -1,1 +1,0 @@
-const nextGreaterElement=e=>{const r=[...`${e}`].map(Number);let t=r.length-2;for(;t>=0&&r[t]>=r[t+1];)t--;if(t<0)return-1;let n=r.length-1;for(;r[n]<=r[t];)n--;[r[t],r[n]]=[r[n],r[t]];const l=r.splice(t+1).reverse(),o=Number([...r,...l].join(""));return o>2**31-1?-1:o};

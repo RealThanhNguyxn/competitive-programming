@@ -1,2 +1,0 @@
-/**************************😎**************************/
-const maximumSumQueries=(t,e,s)=>{const o=[],l=[],n={};for(let s=0;s<t.length;s++){let o=t[s],n=e[s];l.push({x:o,y:n})}l.sort(((t,e)=>e.x+e.y-(t.x+t.y))),t.sort(((t,e)=>e-t)),e.sort(((t,e)=>e-t));const r=t[0],h=e[0];for(let t=0;t<s.length;t++){const e=s[t],u=e[0],x=e[1],f=u+","+x;if(u>r||x>h)n[f]=-1,o.push(-1);else if(n[f])o.push(n[f]);else{o.push(-1);for(let t=0;t<l.length;t++){const e=l[t];if(u<=e.x&&x<=e.y){n[f]=e.x+e.y,o[o.length-1]=e.x+e.y;break}}}}return o};

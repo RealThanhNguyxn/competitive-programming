@@ -1,1 +1,0 @@
-const minCut=l=>{let r=l.length,t=Array(r).fill(0).map((()=>Array(r).fill(!1)));for(let l=0;l<r;l++)t[l][l]=!0;for(let e=2;e<=r;e++)for(let f=0;f<=r-e;f++){const r=f+e-1;t[f][r]=2===e?l[f]===l[r]:l[f]===l[r]&&t[f+1][r-1]}let e=Array(r).fill(Number.MAX_VALUE);for(let l=0;l<r;l++)if(t[0][l])e[l]=0;else for(let r=1;r<=l;r++)t[r][l]&&(e[l]=Math.min(e[l],e[r-1]+1));return e[r-1]};

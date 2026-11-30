@@ -1,2 +1,0 @@
-/**************************\U0001f60e**************************/
-const maximumSubsequenceCount=(t,e)=>{const[n,l]=e,r=t=>{const e=[t[0]===n?1:0],r=Array(t.length).fill();r[r.length-1]=t[t.length-1]===l?1:0;for(let l=1;l<t.length;l++)e[l]=e[l-1]+(t[l]===n?1:0);for(let e=t.length-2;e>=0;e--)r[e]=r[e+1]+(t[e]===l?1:0);let h=0;for(let e=0;e<t.length;e++)t[e]===n&&(h+=r[e]-(n==l?1:0));return h||0};return Math.max(r(n+t),r(t+l))};

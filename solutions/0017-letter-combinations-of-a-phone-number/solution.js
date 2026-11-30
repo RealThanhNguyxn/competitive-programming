@@ -1,1 +1,0 @@
-const alphabet={2:"abc",3:"def",4:"ghi",5:"jkl",6:"mno",7:"pqrs",8:"tuv",9:"wxyz"};function permute(t,e){let n=[];for(let r of e)for(let e of t)n.push(e+r);return n}function letterCombinations(t){return 0===t.length?[]:t.split("").reduce(((t,e)=>permute(t,alphabet[e])),[""])}

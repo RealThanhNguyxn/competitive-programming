@@ -1,2 +1,0 @@
-/**************************😎**************************/
-class DSU{constructor(t){this.root=new Array(t).fill(null).map((t=>({p:-1,r:0})))}find(t){return-1===this.root[t].p?t:this.root[t].p=this.find(this.root[t].p)}union(t,o){const r=this.find(t),s=this.find(o);return r===s||(this.root[r].r>this.root[s].r?this.root[s].p=r:this.root[r].r<this.root[s].r?this.root[r].p=s:(this.root[r].p=s,this.root[s].r++),!1)}}const minCost=(t,o,r)=>{o.sort(((t,o)=>t[2]-o[2]));const s=new DSU(t),i=[];for(const[t,r,n]of o)s.union(t,r)||i.push(n);return r>i.length?0:i[i.length-r]};
