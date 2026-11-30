@@ -12,7 +12,7 @@ A single GitHub repository for solutions solved on coding platforms. Synchroniza
 
 ## Repository layout
 
-\`\`\`text
+```text
 .
 ├── platforms/
 │   ├── leetcode/       # Managed by LeetCode Sync
@@ -30,7 +30,7 @@ A single GitHub repository for solutions solved on coding platforms. Synchroniza
     ├── leetcode-sync.yml
     ├── codeforces-sync.yml
     └── validate-sync.yml
-\`\`\`
+```
 
 ## Automatic schedule (UTC)
 
@@ -45,28 +45,28 @@ Both workflows also support manual runs from the **Actions** tab. The workflows 
 
 ### LeetCode
 
-The [joshcai/leetcode-sync](https://github.com/joshcai/leetcode-sync) action writes into \`platforms/leetcode/\`. The first run can import eligible previous Accepted submissions; later runs synchronize newly accepted work.
+The [joshcai/leetcode-sync](https://github.com/joshcai/leetcode-sync) action writes into `platforms/leetcode/`. The first run can import eligible previous Accepted submissions; later runs synchronize newly accepted work.
 
 ### Codeforces
 
-The cloud importer uses the signed Codeforces API with \`user.status\` and \`includeSources=true\`. On its first run it scans the available submission history and exports Accepted submissions with source code. Future runs scan again and add only submissions whose source files are not already present.
+The cloud importer uses the signed Codeforces API with `user.status` and `includeSources=true`. On its first run it scans the available submission history and exports Accepted submissions with source code. Future runs scan again and add only submissions whose source files are not already present.
 
-**Every Accepted Codeforces submission gets its own Git commit.** Commit subjects identify the contest, problem, and submission ID. Both the Git author date and committer date use the original Codeforces \`creationTimeSeconds\` timestamp, not the time when GitHub Actions runs.
+**Every Accepted Codeforces submission gets its own Git commit.** Commit subjects identify the contest, problem, and submission ID. Both the Git author date and committer date use the original Codeforces `creationTimeSeconds` timestamp, not the time when GitHub Actions runs.
 
 Every submission version is preserved separately:
 
-\`\`\`text
+```text
 platforms/codeforces/
 └── contests/
     └── 1234-codeforces-round-example/
         └── A-problem-name/
             ├── 123456789.cpp
             └── 123457001.py
-\`\`\`
+```
 
 This keeps alternative Accepted solutions and language variants instead of silently overwriting earlier versions. Failed submissions are not exported. Submissions from a contest that is still running are deferred to avoid publishing code during an active contest; they can be imported on a later run.
 
-The Codeforces sync status is stored at \`metadata/codeforces-sync.json\`. Each submission commit writes its solution and the compact status snapshot atomically. The existing solution file itself is the idempotency marker, so interrupted historical imports can resume without a large per-submission ledger or duplicate commits.
+The Codeforces sync status is stored at `metadata/codeforces-sync.json`. Each submission commit writes its solution and the compact status snapshot atomically. The existing solution file itself is the idempotency marker, so interrupted historical imports can resume without a large per-submission ledger or duplicate commits.
 
 The importer orders new submissions by their original submission time and paces GitHub writes to reduce secondary-rate-limit failures. A large historical backfill can take longer than an ordinary daily sync.
 
@@ -74,9 +74,9 @@ The importer orders new submissions by their original submission time and paces 
 
 See **[docs/SYNC_SETUP.md](docs/SYNC_SETUP.md)**.
 
-- LeetCode: keep the existing repository Actions secrets \`LEETCODE_SESSION\` and \`LEETCODE_CSRF_TOKEN\`.
-- Codeforces: add Actions secrets \`CF_API_KEY\` and \`CF_API_SECRET\`, plus the Actions variable \`CF_HANDLE\`.
-- Codeforces writes back to this repository using the built-in \`GITHUB_TOKEN\`; no separate GitHub PAT is needed.
+- LeetCode: keep the existing repository Actions secrets `LEETCODE_SESSION` and `LEETCODE_CSRF_TOKEN`.
+- Codeforces: add Actions secrets `CF_API_KEY` and `CF_API_SECRET`, plus the Actions variable `CF_HANDLE`.
+- Codeforces writes back to this repository using the built-in `GITHUB_TOKEN`; no separate GitHub PAT is needed.
 
 ## Manual synchronization
 
