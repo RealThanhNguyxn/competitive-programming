@@ -19,7 +19,8 @@ jobs:
   sync:
     name: Sync LeetCode Solutions
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Historical backfills can span many hours; the action resumes from its latest sync commit.
+    timeout-minutes: 360
 
     steps:
       - name: Sync accepted submissions
