@@ -156,8 +156,7 @@ def fetch_contests() -> dict[int, dict[str, Any]]:
 def slugify(value: str, limit: int = 80) -> str:
     """Return a filesystem-safe, URL-like slug."""
     value = str(value).strip().lower()
-    value = re.sub(r"[\s_]+", "-", value)
-    value = re.sub(r"[^a-z0-9-]+", "", value)
+    value = re.sub(r"[^a-z0-9]+", "-", value)
     value = re.sub(r"-+", "-", value).strip("-")
     return (value[:limit].strip("-") or "unknown")
 
@@ -183,7 +182,7 @@ def extension_for(language: str) -> str:
         return ".ts"
     if "rust" in value:
         return ".rs"
-    if "go" == value or value.startswith("go "):
+    if value == "go" or value.startswith("go "):
         return ".go"
     if "haskell" in value:
         return ".hs"
@@ -360,6 +359,7 @@ def main() -> None:
 
     exportable: list[tuple[str, str, dict[str, Any]]] = []
     missing_source: list[int] = []
+    missing_metadata: list[int] = []
     deferred_active_contest: list[int] = []
 
     for submission in pending:
@@ -384,12 +384,21 @@ def main() -> None:
             )
             continue
 
-        path = submission_path(submission, contests)
+        try:
+            path = submission_path(submission, contests)
+        except (KeyError, TypeError, ValueError) as error:
+            missing_metadata.append(submission_id)
+            print(
+                f"WARNING: cannot build path for submission {submission_id}: {error}"
+            )
+            continue
+
         exportable.append((path, source, submission))
 
     if not exportable:
         print("No new source files to export.")
         print(f"Missing source: {len(missing_source)}")
+        print(f"Missing required metadata: {len(missing_metadata)}")
         print(f"Deferred during active contests: {len(deferred_active_contest)}")
         return
 
@@ -412,6 +421,7 @@ def main() -> None:
                 "last_scan_accepted": len(accepted),
                 "exported_submission_count": len(next_exported),
                 "last_run_missing_source_ids": missing_source,
+                "last_run_missing_metadata_ids": missing_metadata,
                 "last_run_deferred_active_contest_ids": deferred_active_contest,
                 "submissions": next_exported,
             }
@@ -429,12 +439,13 @@ def main() -> None:
     print(f"Exported this run: {len(exportable)}")
     print(f"Total exported submission IDs: {len(exported)}")
     print(f"Missing source (will retry): {len(missing_source)}")
+    print(f"Missing metadata (will retry): {len(missing_metadata)}")
     print(f"Deferred during active contests: {len(deferred_active_contest)}")
 
-    if missing_source:
+    if missing_source or missing_metadata:
         print(
-            "::warning::Some Accepted submissions had no source in the API "
-            "response. They were not marked as exported and will be retried."
+            "::warning::Some submissions were not exported and were not marked "
+            "complete. They will be retried on a later run."
         )
 
 
