@@ -35,6 +35,9 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r scripts/requirements-codeforces.txt
 
+      - name: Validate sync script
+        run: python -m py_compile scripts/codeforces_sync.py
+
       - name: Sync accepted submissions
         env:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
