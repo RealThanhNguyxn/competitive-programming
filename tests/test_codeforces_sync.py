@@ -119,9 +119,9 @@ class CodeforcesSyncTests(unittest.TestCase):
 
         args = repo.create_git_commit.call_args.args
         self.assertEqual(args[0], submission_commit_message(submission, contests))
-        self.assertEqual(args[3]._name, "RealThanhNguyxnn")
-        self.assertEqual(args[3].date, "2023-11-14T22:13:20Z")
-        self.assertEqual(args[4].date, "2023-11-14T22:13:20Z")
+        self.assertEqual(args[3]._identity["name"], "RealThanhNguyxnn")
+        self.assertEqual(args[3]._identity["date"], "2023-11-14T22:13:20Z")
+        self.assertEqual(args[4]._identity["date"], "2023-11-14T22:13:20Z")
 
         tree_entries = repo.create_git_tree.call_args.args[0]
         paths = {entry.path for entry in tree_entries}
