@@ -387,6 +387,26 @@ def github_retry_delay(error: GithubException) -> float | None:
     return None
 
 
+def get_branch_parent(repo: Any, branch: str) -> tuple[Any, Any]:
+    """Fetch the branch ref and parent commit, retrying transient rate limits."""
+    for attempt in range(1, 6):
+        try:
+            ref = repo.get_git_ref(f"heads/{branch}")
+            parent = repo.get_git_commit(ref.object.sha)
+            return ref, parent
+        except GithubException as error:
+            retry_delay = github_retry_delay(error)
+            if retry_delay is None or attempt == 5:
+                raise
+            print(
+                f"GitHub rate limit while reading the branch parent; "
+                f"waiting {retry_delay:.0f}s ({attempt}/5)..."
+            )
+            time.sleep(retry_delay)
+
+    raise RuntimeError("Unable to read the current branch parent after retries.")
+
+
 def commit_submission(
     repo: Any,
     branch: str,
@@ -455,21 +475,7 @@ def commit_submission(
                     f"{submission['id']} ({attempt}/5)..."
                 )
                 time.sleep(attempt * 2)
-                for refresh_attempt in range(1, 6):
-                    try:
-                        latest_ref = repo.get_git_ref(f"heads/{branch}")
-                        parent = repo.get_git_commit(latest_ref.object.sha)
-                        break
-                    except GithubException as refresh_error:
-                        refresh_delay = github_retry_delay(refresh_error)
-                        if refresh_delay is None or refresh_attempt == 5:
-                            raise
-                        print(
-                            "GitHub rate limit while refreshing the branch; "
-                            f"waiting {refresh_delay:.0f}s "
-                            f"({refresh_attempt}/5)..."
-                        )
-                        time.sleep(refresh_delay)
+                ref, parent = get_branch_parent(repo, branch)
                 continue
             raise
 
@@ -566,8 +572,7 @@ def main() -> None:
 
     # Resolve the current ref and parent commit once. Reuse the returned commit
     # as the next parent so each submission needs only tree + commit + ref writes.
-    ref = repo.get_git_ref(f"heads/{branch}")
-    parent = repo.get_git_commit(ref.object.sha)
+    ref, parent = get_branch_parent(repo, branch)
     initial_exported_count = len(existing_paths)
     run_started_utc = datetime.now(timezone.utc).isoformat()
     for index, (path, source, submission) in enumerate(exportable, start=1):
