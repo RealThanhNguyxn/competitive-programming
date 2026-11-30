@@ -44,12 +44,16 @@ Both workflows also support manual runs from the **Actions** tab. The workflows 
 ## What gets archived
 
 ### LeetCode
+
 The [joshcai/leetcode-sync](https://github.com/joshcai/leetcode-sync) action writes into `platforms/leetcode/`. The first run can import eligible previous Accepted submissions; later runs synchronize newly accepted work.
 
 ### Codeforces
-The cloud importer uses the signed Codeforces API with `user.status` and `includeSources=true`. On its first run it scans the available submission history and exports Accepted submissions with source code. Future runs scan again and add only submission IDs that have not already been exported.
 
-Every exported Accepted submission is preserved separately:
+The cloud importer uses the signed Codeforces API with `user.status` and `includeSources=true`. On its first run it scans the available submission history and exports Accepted submissions with source code. Future runs scan again and add only submissions whose source files are not already present.
+
+**Every Accepted Codeforces submission gets its own Git commit.** Commit subjects identify the contest, problem, and submission ID. Both the Git author date and committer date use the original Codeforces `creationTimeSeconds` timestamp, not the time when GitHub Actions runs.
+
+Every submission version is preserved separately:
 
 ```text
 platforms/codeforces/
@@ -62,7 +66,9 @@ platforms/codeforces/
 
 This keeps alternative Accepted solutions and language variants instead of silently overwriting earlier versions. Failed submissions are not exported. Submissions from a contest that is still running are deferred to avoid publishing code during an active contest; they can be imported on a later run.
 
-The Codeforces export ledger is stored at `metadata/codeforces-sync.json`. The script commits solution files and their ledger together, so an interrupted historical import can continue without duplicating completed submissions.
+The Codeforces sync status is stored at `metadata/codeforces-sync.json`. Each submission commit writes its solution and the compact status snapshot atomically. The existing solution file itself is the idempotency marker, so interrupted historical imports can resume without a large per-submission ledger or duplicate commits.
+
+The importer orders new submissions by their original submission time and paces GitHub writes to reduce secondary-rate-limit failures. A large historical backfill can take longer than an ordinary daily sync.
 
 ## One-time setup
 
@@ -82,8 +88,10 @@ For Codeforces, configure its two secrets and handle variable before starting th
 
 ## Reliability notes
 
-- The Codeforces importer deduplicates by immutable submission ID.
+- The Codeforces importer uses each unique submission ID in the generated filename to avoid duplicate exports.
+- The repository tree is checked before syncing; a submission already committed is skipped, including after an interrupted run.
 - A submission whose source code is unavailable is not marked as exported; the next run will retry it.
 - The Codeforces API limits requests to one call per two seconds; the importer respects that limit.
+- GitHub writes are paced because each individual submission requires its own Git commit.
 - GitHub Actions schedules can start a little later than the exact cron minute.
 - HackerRank is intentionally marked as planned; this repository does not claim to sync it yet.
