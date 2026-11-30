@@ -42,7 +42,7 @@ API_MIN_INTERVAL_SECONDS = 2.05
 # ref update). 7.3 seconds between writes stays below GitHub's 500/hour general
 # content-generation limit while also exceeding its 1-second minimum pause.
 GITHUB_MUTATION_INTERVAL_SECONDS = 7.3
-GITHUB_AUTHOR_NAME = "RealThanhNguyxn"
+GITHUB_AUTHOR_NAME = "RealThanhNguyxnn"
 GITHUB_AUTHOR_EMAIL = "274720769+RealThanhNguyxn@users.noreply.github.com"
 GITHUB_COMMITTER_NAME = "github-actions[bot]"
 GITHUB_COMMITTER_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
