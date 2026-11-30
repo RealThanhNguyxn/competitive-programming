@@ -16,9 +16,11 @@ concurrency:
 
 jobs:
   sync:
-    name: Import Codeforces solutions
+    name: Import Codeforces submissions
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # One Git commit per Accepted submission is intentionally slower than batching.
+    # GitHub-hosted runners allow up to 6 hours for a single job.
+    timeout-minutes: 360
 
     steps:
       - name: Check out repository

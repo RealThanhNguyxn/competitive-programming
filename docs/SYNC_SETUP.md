@@ -73,7 +73,11 @@ After adding the secrets and variable:
 
 The first run pages through the available submission history. It exports Accepted submissions with accessible source code into `platforms/codeforces/contests/`.
 
+**Each Accepted submission is committed separately.** The commit message includes the contest, problem, and submission ID. Both the Git author date and committer date are set to the original Codeforces `creationTimeSeconds` value (UTC), rather than the workflow execution time.
+
 Later runs scan for new submission IDs and export newly accepted solutions. The current Codeforces workflow is scheduled for **01:30 UTC daily**.
+
+A historical backfill may take substantially longer than a normal daily run because GitHub receives one commit per submission. Each commit requires three Git Data API writes, and GitHub documents a general limit of 500 content-generating requests per hour. The script spaces these writes by at least 7.3 seconds and the workflow is allowed up to six hours. A very large history may therefore span multiple runs. If a run is interrupted, rerunning it is safe: the script checks the repository tree and skips files already committed.
 
 ### GitHub write permission
 
@@ -93,16 +97,21 @@ Avoid manually editing generated solution files unless you are comfortable with 
 ## 4. Troubleshooting
 
 ### Codeforces: missing configuration
+
 Check that both secrets exist and that `CF_HANDLE` is set under Actions Variables.
 
 ### Codeforces: invalid API signature
+
 Regenerate the API key and secret while signed into the same Codeforces account as `CF_HANDLE`. Do not add whitespace around either value.
 
 ### Codeforces: source code unavailable
-Confirm that the API credentials belong to the same account as the handle. Submissions with unavailable source are skipped and not added to the export ledger, so the next daily run can retry them.
+
+Confirm that the API credentials belong to the same account as the handle. Submissions with unavailable source are skipped and not added to the repository, so the next daily run can retry them.
 
 ### LeetCode: authentication failure
+
 Refresh `LEETCODE_SESSION` and `LEETCODE_CSRF_TOKEN` from the same signed-in LeetCode browser session.
 
 ### Concurrent commits
+
 The two sync workflows share a GitHub Actions concurrency group. If one workflow is running, the other waits rather than racing to update the same branch.
