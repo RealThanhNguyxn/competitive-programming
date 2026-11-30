@@ -130,8 +130,8 @@ class CodeforcesSyncTests(unittest.TestCase):
         paths = {entry._identity["path"] for entry in tree_entries}
         self.assertEqual(paths, {path, "metadata/codeforces-sync.json"})
         ref.edit.assert_called_once_with("new-sha")
-        repo.get_git_ref.assert_called_once_with("heads/main")
-        repo.get_git_commit.assert_called_once_with("parent-sha")
+        repo.get_git_ref.assert_not_called()
+        repo.get_git_commit.assert_not_called()
 
 
 if __name__ == "__main__":
