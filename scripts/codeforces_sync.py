@@ -397,7 +397,7 @@ def commit_submission(
     submission: dict[str, Any],
     state: dict[str, Any],
     contests: dict[int, dict[str, Any]],
-) -> None:
+) -> Any:
     """Create exactly one timestamped commit for one Accepted submission."""
     date = submission_commit_date(submission)
     author = InputGitAuthor(
@@ -455,8 +455,21 @@ def commit_submission(
                     f"{submission['id']} ({attempt}/5)..."
                 )
                 time.sleep(attempt * 2)
-                latest_ref = repo.get_git_ref(f"heads/{branch}")
-                parent = repo.get_git_commit(latest_ref.object.sha)
+                for refresh_attempt in range(1, 6):
+                    try:
+                        latest_ref = repo.get_git_ref(f"heads/{branch}")
+                        parent = repo.get_git_commit(latest_ref.object.sha)
+                        break
+                    except GithubException as refresh_error:
+                        refresh_delay = github_retry_delay(refresh_error)
+                        if refresh_delay is None or refresh_attempt == 5:
+                            raise
+                        print(
+                            "GitHub rate limit while refreshing the branch; "
+                            f"waiting {refresh_delay:.0f}s "
+                            f"({refresh_attempt}/5)..."
+                        )
+                        time.sleep(refresh_delay)
                 continue
             raise
 
