@@ -489,10 +489,6 @@ def main() -> None:
     }
 
     existing_paths = existing_submission_paths(repo, branch)
-    # Resolve the current ref and parent commit once. Reuse the returned commit
-    # as the next parent so each submission needs only tree + commit + ref writes.
-    ref = repo.get_git_ref(f"heads/{branch}")
-    parent = repo.get_git_commit(ref.object.sha)
     print(f"Accepted submissions in history: {len(accepted)}")
     print(f"Already exported submission files: {len(existing_paths)}")
 
@@ -555,6 +551,10 @@ def main() -> None:
         print(f"Deferred during active contests: {len(deferred_active_contest)}")
         return
 
+    # Resolve the current ref and parent commit once. Reuse the returned commit
+    # as the next parent so each submission needs only tree + commit + ref writes.
+    ref = repo.get_git_ref(f"heads/{branch}")
+    parent = repo.get_git_commit(ref.object.sha)
     initial_exported_count = len(existing_paths)
     run_started_utc = datetime.now(timezone.utc).isoformat()
     for index, (path, source, submission) in enumerate(exportable, start=1):
