@@ -11,7 +11,7 @@ permissions:
 
 # Use the same concurrency group as LeetCode to serialize default-branch writes.
 concurrency:
-  group: coding-solutions-sync-\${{ github.repository }}-\${{ github.ref }}
+  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -41,9 +41,9 @@ jobs:
 
       - name: Sync Codeforces submissions
         env:
-          CF_API_KEY: \${{ secrets.CF_API_KEY }}
-          CF_API_SECRET: \${{ secrets.CF_API_SECRET }}
-          CF_HANDLE: \${{ vars.CF_HANDLE }}
-          GITHUB_TOKEN: \${{ github.token }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          CF_API_SECRET: ${{ secrets.CF_API_SECRET }}
+          CF_HANDLE: ${{ vars.CF_HANDLE }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python scripts/codeforces_sync.py
