@@ -1,4 +1,3 @@
-
 name: LeetCode Daily Sync
 
 on:
@@ -11,6 +10,11 @@ on:
 
 permissions:
   contents: write
+
+# Serialize writes with the Codeforces workflow in this repository.
+concurrency:
+  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   sync:
