@@ -1,0 +1,36 @@
+name: HackerRank API Feasibility Probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_challenges:
+        description: Maximum solved challenges to inspect
+        required: true
+        default: "10"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    name: Probe authenticated HackerRank endpoints (read-only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -p 'test_hackerrank_probe.py' -v
+
+      - name: Probe HackerRank API
+        env:
+          HR_USERNAME: ${{ vars.HR_USERNAME }}
+          HR_COOKIE: ${{ secrets.HR_COOKIE }}
+        run: python scripts/hackerrank_probe.py --max-challenges "${{ inputs.max_challenges }}"
