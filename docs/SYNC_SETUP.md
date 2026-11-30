@@ -77,7 +77,7 @@ The first run pages through the available submission history. It exports Accepte
 
 Later runs scan for new submission IDs and export newly accepted solutions. The current Codeforces workflow is scheduled for **01:30 UTC daily**.
 
-A historical backfill may take substantially longer than a normal daily run because GitHub receives one commit per submission. Each commit requires three Git Data API writes, and GitHub documents a general limit of 500 content-generating requests per hour. The script spaces these writes by at least 7.3 seconds and the workflow is allowed up to six hours. A very large history may therefore span multiple runs. If a run is interrupted, rerunning it is safe: the script checks the repository tree and skips files already committed.
+A historical backfill may take substantially longer than a normal daily run because GitHub receives one commit per submission. Each submission requires three Git Data API writes. The importer reads the initial branch ref and parent commit once, then reuses the new commit as the next parent instead of making two additional read requests per submission. GitHub documents a general limit of 500 content-generating requests per hour. The script spaces writes by at least 7.3 seconds and the workflow is allowed up to six hours. A very large history may therefore span multiple runs. If a run is interrupted, rerunning it is safe: the script checks the repository tree and skips files already committed.
 
 ### GitHub write permission
 
