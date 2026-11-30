@@ -1,21 +1,25 @@
-
 name: LeetCode Daily Sync
 
 on:
   workflow_dispatch:
 
   schedule:
-    # Daily at 00:05 UTC
-    # 5 minutes after LeetCode Daily Challenge reset
+    # Run shortly after the LeetCode daily reset.
     - cron: "5 0 * * *"
 
 permissions:
   contents: write
 
+# Serialize writes with the Codeforces workflow.
+concurrency:
+  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   sync:
     name: Sync LeetCode Solutions
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Sync accepted submissions
@@ -24,6 +28,6 @@ jobs:
           github-token: ${{ github.token }}
           leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
           leetcode-session: ${{ secrets.LEETCODE_SESSION }}
-          destination-folder: solutions
+          destination-folder: platforms/leetcode
           verbose: true
           commit-header: "[LeetCode Sync]"
