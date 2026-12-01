@@ -10,7 +10,9 @@ from scripts.hackerrank_sync import (
     commit_sync_state,
     extension_for,
     existing_submission_ids,
+    ensure_submission_discovery_is_consistent,
     is_accepted_submission,
+    is_safe_submission_scope,
     slugify,
     source_code_from_detail,
     submission_identity,
@@ -36,11 +38,38 @@ class FakeResponse:
 
 
 class HackerRankSyncTests(unittest.TestCase):
-    def test_accepted_verdict_supports_status_verdict_and_result_aliases(self):
+    def test_accepted_verdict_supports_aliases_and_solved_flag_not_status_code(self):
         for field in ("status", "verdict", "result"):
             with self.subTest(field=field):
                 self.assertTrue(is_accepted_submission({field: "Accepted"}))
                 self.assertFalse(is_accepted_submission({field: "Wrong Answer"}))
+        self.assertTrue(is_accepted_submission({"status": "Accepted", "solved": 1}))
+        self.assertTrue(is_accepted_submission({"status": "Accepted", "status_code": 2}))
+        self.assertFalse(is_accepted_submission({"status": "Accepted", "solved": 0}))
+        self.assertFalse(is_accepted_submission({"status": "Wrong Answer", "status_code": 2}))
+
+    def test_submission_scope_excludes_other_contests_and_assessments(self):
+        self.assertTrue(is_safe_submission_scope({"status": "Accepted"}, "master"))
+        self.assertFalse(
+            is_safe_submission_scope({"contest_slug": "private-contest"}, "master")
+        )
+        self.assertFalse(
+            is_safe_submission_scope({"company": {"name": "Example"}}, "master")
+        )
+        self.assertFalse(is_safe_submission_scope({"is_custom": True}, "master"))
+        self.assertFalse(is_safe_submission_scope({"custom": "true"}, "master"))
+
+    def test_empty_bulk_feed_with_solved_challenges_fails_closed(self):
+        with self.assertRaisesRegex(HackerRankError, "reports 12 solved challenges"):
+            ensure_submission_discovery_is_consistent(12, 0, 0, 0)
+
+    def test_bulk_feed_without_matching_account_records_fails_closed(self):
+        with self.assertRaisesRegex(HackerRankError, "none matched"):
+            ensure_submission_discovery_is_consistent(12, 5, 0, 0)
+
+    def test_solved_history_without_accepted_records_fails_closed(self):
+        with self.assertRaisesRegex(HackerRankError, "contains no Accepted"):
+            ensure_submission_discovery_is_consistent(12, 5, 3, 0)
 
     def test_source_extraction_supports_all_observed_field_aliases(self):
         for field in (
@@ -140,25 +169,30 @@ class HackerRankSyncTests(unittest.TestCase):
         self.assertEqual(parse_qs(urlparse(urls[1]).query)["cursor"], ["older-page"])
 
     @patch("scripts.hackerrank_sync.sleep_for_api_slot")
-    def test_challenge_submission_list_uses_challenge_scoped_endpoint(self, _sleep):
-        urls = []
+    def test_bulk_submissions_uses_observed_no_trailing_slash_endpoint_and_limit_10(self, _sleep):
+        payloads = [
+            {"models": [{"id": 123}], "total": 2},
+            {"models": [{"id": 124}], "total": 2},
+        ]
+        requests = []
 
         def opener(request, timeout=30):
-            urls.append(request.full_url)
-            return FakeResponse({
-                "models": [{"id": 123, "status": "Accepted"}],
-                "total": 1,
-            })
+            requests.append(request)
+            return FakeResponse(payloads.pop(0))
 
         client = HackerRankClient("session=cookie", opener=opener)
-        records = client.submissions_for_challenge("master", "two-sum")
+        records = client.submissions_for_contest("master")
 
-        self.assertEqual([record["id"] for record in records], [123])
-        self.assertTrue(
-            urlparse(urls[0]).path.endswith(
-                "/rest/contests/master/challenges/two-sum/submissions/"
-            )
-        )
+        self.assertEqual([record["id"] for record in records], [123, 124])
+        first = urlparse(requests[0].full_url)
+        second = urlparse(requests[1].full_url)
+        self.assertEqual(first.path, "/rest/contests/master/submissions")
+        self.assertEqual(parse_qs(first.query), {"offset": ["0"], "limit": ["10"]})
+        self.assertEqual(parse_qs(second.query), {"offset": ["1"], "limit": ["10"]})
+        headers = {key.lower(): value for key, value in requests[0].header_items()}
+        self.assertIn("chrome/124.0.0.0", headers["user-agent"].lower())
+        self.assertEqual(headers["referer"], "https://www.hackerrank.com/submissions/all")
+
 
     @patch("scripts.hackerrank_sync.sleep_for_api_slot")
     def test_recent_challenges_fails_closed_when_next_cursor_is_missing(self, _sleep):
