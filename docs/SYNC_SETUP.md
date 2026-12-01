@@ -107,9 +107,11 @@ Add:
 
 | Secret | Value |
 |---|---|
-| `HR_COOKIE` | Complete Cookie header value from your own signed-in HackerRank session |
+| `HR_COOKIE` | Either the `_hrank_session` cookie value from DevTools → Application → Cookies (`https://www.hackerrank.com`) or the complete `Cookie` request header from DevTools → Network |
 
-Never paste the cookie into chat, workflow inputs, source files, or logs. The workflow passes it only through the environment. Refresh it if HackerRank returns HTTP 401/403; rotate it if exposed.
+> **Important:** `_hrank_session` is an `HttpOnly` cookie, so `document.cookie` in the browser console does **not** include it. Copy `_hrank_session` from **DevTools → Application → Cookies → `https://www.hackerrank.com`** (or copy the full `Cookie` header from **DevTools → Network → Request Headers**).
+
+Never paste the cookie into chat, workflow inputs, source files, or logs. The workflow passes it only through the environment. Refresh it if HackerRank returns HTTP 401/403 or an empty submissions feed; rotate it if exposed.
 
 ### Dry-run and full import
 

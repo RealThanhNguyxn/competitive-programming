@@ -75,11 +75,56 @@ def sleep_for_api_slot() -> None:
     _last_api_request_started = time.monotonic()
 
 
+_COOKIE_NAME_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_.-]{0,40}$")
+
+
+def normalize_cookie_header(raw_cookie: str) -> tuple[str, dict[str, Any]]:
+    """Normalize HR_COOKIE and return safe, value-free diagnostics.
+
+    Supports:
+    - A full Cookie header string (e.g. '_hrank_session=...; other=...')
+    - A full header line with a leading 'Cookie:' prefix
+    - A raw '_hrank_session' value copied directly from DevTools -> Application -> Cookies
+    """
+    cleaned = raw_cookie.strip().replace("\r", "").replace("\n", "")
+    if cleaned.lower().startswith("cookie:"):
+        cleaned = cleaned[len("cookie:"):].strip()
+    if len(cleaned) >= 2 and cleaned[0] == cleaned[-1] and cleaned[0] in {'"', "'"}:
+        cleaned = cleaned[1:-1].strip()
+
+    auto_wrapped = False
+    if cleaned and ";" not in cleaned:
+        if "=" not in cleaned:
+            cleaned = f"_hrank_session={cleaned}"
+            auto_wrapped = True
+        else:
+            candidate_name = cleaned.split("=", 1)[0].strip()
+            if not _COOKIE_NAME_RE.match(candidate_name):
+                cleaned = f"_hrank_session={cleaned}"
+                auto_wrapped = True
+
+    cookie_names: list[str] = []
+    for segment in cleaned.split(";"):
+        part = segment.strip()
+        if not part or "=" not in part:
+            continue
+        name = part.split("=", 1)[0].strip()
+        if name:
+            cookie_names.append(name)
+
+    diagnostics = {
+        "cookie_count": len(cookie_names),
+        "has_hrank_session": "_hrank_session" in cookie_names,
+        "auto_wrapped_session": auto_wrapped,
+    }
+    return cleaned, diagnostics
+
+
 class HackerRankClient:
     """Small cookie-authenticated client for HackerRank's observed REST routes."""
 
     def __init__(self, cookie: str, opener=urlopen):
-        self.cookie = cookie.strip()
+        self.cookie, self.cookie_diagnostics = normalize_cookie_header(cookie)
         self.opener = opener
 
     def get_json(self, path: str, params: dict[str, Any] | None = None) -> Any:
@@ -110,6 +155,7 @@ class HackerRankClient:
                 "Accept-Language": "en-GB,en;q=0.9",
                 "User-Agent": USER_AGENT,
                 "Referer": referer,
+                "X-Requested-With": "XMLHttpRequest",
                 "Cookie": self.cookie,
             },
         )
@@ -386,8 +432,11 @@ def ensure_submission_discovery_is_consistent(
     if solved_challenges > 0 and records_returned == 0:
         raise HackerRankError(
             f"HackerRank reports {solved_challenges} solved challenges, but the "
-            "bulk submissions feed returned zero records. Refusing to mark the "
-            "initial import complete; verify the session and endpoint response."
+            "bulk submissions feed returned zero records. HackerRank returns HTTP 200 "
+            "with an empty list instead of 401 when '_hrank_session' is expired, "
+            "invalidated, or belongs to a different account. Refresh HR_COOKIE from "
+            "a signed-in browser session (DevTools -> Application -> Cookies -> "
+            "'_hrank_session') and re-run."
         )
     if records_returned > 0 and owned_records == 0:
         raise HackerRankError(
@@ -456,7 +505,7 @@ def extension_for(language: str) -> str:
         return ".hs"
     if value in {"bash", "sh", "shell"}:
         return ".sh"
-    if value == "sql":
+    if "sql" in value or value in {"oracle", "db2"}:
         return ".sql"
     if value in {"c", "gnu c", "c11", "c17"} or value.startswith("gnu c"):
         return ".c"
@@ -767,6 +816,21 @@ def main() -> None:
     print(f"Already archived submission IDs: {len(exported_ids)}")
 
     client = HackerRankClient(HR_COOKIE)
+    diag = client.cookie_diagnostics
+    print(
+        f"Cookie diagnostics: {diag['cookie_count']} cookie(s) parsed; "
+        f"_hrank_session={'present' if diag['has_hrank_session'] else 'MISSING'}"
+        + (" (auto-wrapped raw value)" if diag["auto_wrapped_session"] else "")
+    )
+    if not diag["has_hrank_session"]:
+        raise HackerRankError(
+            "HR_COOKIE does not contain '_hrank_session' "
+            f"(parsed {diag['cookie_count']} other cookie(s)). "
+            "On HackerRank, '_hrank_session' is HttpOnly and is omitted by document.cookie. "
+            "Set HR_COOKIE to the '_hrank_session' value from DevTools -> Application -> "
+            "Cookies -> https://www.hackerrank.com (or the full Cookie header from "
+            "DevTools -> Network -> Request Headers)."
+        )
     profile = client.profile(HR_USERNAME)
     hacker_id = str(first_value(profile, "id", "hacker_id", "user_id"))
     participations = client.contest_participations(HR_USERNAME)
