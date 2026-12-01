@@ -313,33 +313,42 @@ def extension_for(language: str) -> str:
 
 
 def submission_timestamp(submission: dict[str, Any]) -> str:
-    raw = first_value(
-        submission, "created_at_epoch", "created_at", "createdAt",
-        "timestamp", "submitted_at"
+    """Return the first valid original timestamp; tolerate placeholder zero fields."""
+    fields = (
+        "created_at_epoch",
+        "created_at",
+        "createdAt",
+        "timestamp",
+        "submitted_at",
     )
-    if raw is None:
+    invalid: list[str] = []
+    for field in fields:
+        raw = submission.get(field)
+        if raw in (None, ""):
+            continue
+        try:
+            if isinstance(raw, (int, float)) or str(raw).strip().isdigit():
+                stamp = int(float(raw))
+                if stamp <= 0:
+                    raise ValueError("timestamp must be positive")
+                parsed = datetime.fromtimestamp(stamp, tz=timezone.utc)
+            else:
+                text = str(raw).strip().replace("Z", "+00:00")
+                parsed = datetime.fromisoformat(text)
+                if parsed.tzinfo is None:
+                    parsed = parsed.replace(tzinfo=timezone.utc)
+                parsed = parsed.astimezone(timezone.utc)
+            return parsed.replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        except (TypeError, ValueError, OverflowError, OSError):
+            invalid.append(f"{field}={raw!r}")
+    if invalid:
         raise ValueError(
-            f"Submission {submission.get('id')} has no original submission timestamp."
+            f"Submission {submission.get('id')} has no valid original timestamp "
+            f"({', '.join(invalid)})."
         )
-    try:
-        if isinstance(raw, (int, float)) or str(raw).strip().isdigit():
-            stamp = int(float(raw))
-            if stamp <= 0:
-                raise ValueError
-            return datetime.fromtimestamp(stamp, tz=timezone.utc).replace(
-                microsecond=0
-            ).isoformat().replace("+00:00", "Z")
-        text = str(raw).strip().replace("Z", "+00:00")
-        parsed = datetime.fromisoformat(text)
-        if parsed.tzinfo is None:
-            parsed = parsed.replace(tzinfo=timezone.utc)
-        return parsed.astimezone(timezone.utc).replace(
-            microsecond=0
-        ).isoformat().replace("+00:00", "Z")
-    except (TypeError, ValueError, OverflowError, OSError) as exc:
-        raise ValueError(
-            f"Submission {submission.get('id')} has invalid timestamp {raw!r}."
-        ) from exc
+    raise ValueError(
+        f"Submission {submission.get('id')} has no original submission timestamp."
+    )
 
 
 def submission_identity(
@@ -546,6 +555,20 @@ def main() -> None:
     print(f"Repository: {GITHUB_REPOSITORY}")
     print(f"Mode: {'DRY RUN (no GitHub writes)' if DRY_RUN else 'IMPORT'}")
 
+    github = Github(auth=Auth.Token(GITHUB_TOKEN), timeout=45)
+    repo = github.get_repo(GITHUB_REPOSITORY)
+    branch = repo.default_branch
+    state = load_state(repo, branch)
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and not state.get("initialized"):
+        print(
+            "Scheduled run skipped: the initial full import has not been started. "
+            "Run HackerRank Daily Sync manually, review the dry run, then import."
+        )
+        return
+    initial_backfill = not bool(state.get("initialized"))
+    sync_mode = "initial-backfill" if initial_backfill else "incremental"
+    print(f"Sync mode: {sync_mode}")
+
     client = HackerRankClient(HR_COOKIE)
     profile = client.profile(HR_USERNAME)
     hacker_id = str(first_value(profile, "id", "hacker_id", "user_id"))
@@ -583,19 +606,6 @@ def main() -> None:
     print(f"Account submissions discovered: {len(all_records)}")
     print(f"Accepted submissions discovered: {len(accepted)}")
 
-    github = Github(auth=Auth.Token(GITHUB_TOKEN), timeout=45)
-    repo = github.get_repo(GITHUB_REPOSITORY)
-    branch = repo.default_branch
-    state = load_state(repo, branch)
-    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and not state.get("initialized"):
-        print(
-            "Scheduled run skipped: the initial full import has not been started. "
-            "Run HackerRank Daily Sync manually, review the dry run, then import."
-        )
-        return
-    initial_backfill = not bool(state.get("initialized"))
-    sync_mode = "initial-backfill" if initial_backfill else "incremental"
-    print(f"Sync mode: {sync_mode}")
     exported_ids, existing_paths = existing_submission_ids(repo, branch)
     print(f"Already archived submission IDs: {len(exported_ids)}")
 
