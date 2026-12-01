@@ -1,0 +1,52 @@
+name: HackerRank Daily Sync
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Scan the complete history without creating commits"
+        required: true
+        default: true
+        type: boolean
+  schedule:
+    # Run after LeetCode and Codeforces; scheduled runs are gated until the first import starts.
+    - cron: "0 3 * * *"
+
+permissions:
+  contents: write
+
+# Serialize writes with the LeetCode and Codeforces importers.
+concurrency:
+  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Import missing HackerRank Accepted submissions
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: scripts/requirements-codeforces.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r scripts/requirements-codeforces.txt
+
+      - name: Validate Python syntax
+        run: python -m py_compile scripts/hackerrank_sync.py
+
+      - name: Sync HackerRank submissions
+        env:
+          HR_USERNAME: ${{ vars.HR_USERNAME }}
+          HR_COOKIE: ${{ secrets.HR_COOKIE }}
+          HR_DRY_RUN: ${{ inputs.dry_run }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/hackerrank_sync.py

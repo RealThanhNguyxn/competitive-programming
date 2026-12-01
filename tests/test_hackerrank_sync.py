@@ -1,0 +1,197 @@
+import json
+import unittest
+from unittest.mock import MagicMock, patch
+from urllib.parse import parse_qs, urlparse
+
+from scripts.hackerrank_sync import (
+    HackerRankClient,
+    HackerRankError,
+    commit_submission,
+    extension_for,
+    existing_submission_ids,
+    slugify,
+    submission_identity,
+    submission_path,
+    submission_timestamp,
+)
+
+
+class FakeResponse:
+    status = 200
+
+    def __init__(self, payload):
+        self.raw = json.dumps(payload).encode("utf-8")
+
+    def read(self):
+        return self.raw
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_args):
+        return False
+
+
+class HackerRankSyncTests(unittest.TestCase):
+    @patch("scripts.hackerrank_sync.sleep_for_api_slot")
+    def test_offset_pagination_fetches_all_records(self, _sleep):
+        payloads = [
+            {"models": [{"id": 1}], "total": 2},
+            {"models": [{"id": 2}], "total": 2},
+        ]
+        urls = []
+
+        def opener(request, timeout=30):
+            urls.append(request.full_url)
+            return FakeResponse(payloads.pop(0))
+
+        client = HackerRankClient("session=cookie", opener=opener)
+        records = client.fetch_all_offset_pages(
+            "/rest/contests/master/submissions/", "practice submissions", page_size=1
+        )
+
+        self.assertEqual([item["id"] for item in records], [1, 2])
+        self.assertEqual(
+            [parse_qs(urlparse(url).query)["offset"][0] for url in urls],
+            ["0", "1"],
+        )
+
+    @patch("scripts.hackerrank_sync.sleep_for_api_slot")
+    def test_incomplete_pagination_fails_closed(self, _sleep):
+        def opener(_request, timeout=30):
+            return FakeResponse({"models": [], "total": 3})
+
+        client = HackerRankClient("session=cookie", opener=opener)
+        with self.assertRaisesRegex(HackerRankError, "before reported total"):
+            client.fetch_all_offset_pages("/submissions", "submissions", page_size=2)
+
+    @patch("scripts.hackerrank_sync.sleep_for_api_slot")
+    def test_repeated_page_fails_closed(self, _sleep):
+        def opener(_request, timeout=30):
+            return FakeResponse({"models": [{"id": 1}], "total": 3})
+
+        client = HackerRankClient("session=cookie", opener=opener)
+        with self.assertRaisesRegex(HackerRankError, "repeated a page"):
+            client.fetch_all_offset_pages("/submissions", "submissions", page_size=1)
+
+    def test_identity_must_match_authenticated_user(self):
+        self.assertTrue(
+            submission_identity({"hacker_id": 123}, "123", "thanhnguyxn")
+        )
+        self.assertFalse(
+            submission_identity({"hacker_id": 456}, "123", "thanhnguyxn")
+        )
+        self.assertTrue(
+            submission_identity(
+                {"hacker_username": "ThanhNguyxn"}, "123", "thanhnguyxn"
+            )
+        )
+        with self.assertRaisesRegex(HackerRankError, "no owner identity"):
+            submission_identity({"id": 1}, "123", "thanhnguyxn")
+
+    def test_slug_and_language_paths_are_safe_and_unique_by_submission_id(self):
+        self.assertEqual(slugify("../../Algorithms / Arrays"), "algorithms-arrays")
+        self.assertEqual(extension_for("C++ (GCC 11)"), ".cpp")
+        self.assertEqual(extension_for("Python 3"), ".py")
+        preview = {
+            "id": 987654321,
+            "language": "python3",
+            "challenge": {"slug": "array-left-rotation"},
+        }
+        self.assertEqual(
+            submission_path(preview, "master"),
+            "platforms/hackerrank/master/array-left-rotation/987654321.py",
+        )
+
+    def test_original_timestamp_accepts_epoch_and_iso8601(self):
+        self.assertEqual(
+            submission_timestamp({"id": 1, "created_at": 1594567081}),
+            "2020-07-12T15:18:01Z",
+        )
+        self.assertEqual(
+            submission_timestamp(
+                {"id": 2, "created_at": "2020-07-12T15:18:01.000Z"}
+            ),
+            "2020-07-12T15:18:01Z",
+        )
+        self.assertEqual(
+            submission_timestamp(
+                {
+                    "id": 3,
+                    "created_at_epoch": 0,
+                    "created_at": "2020-07-12T15:18:01.000Z",
+                }
+            ),
+            "2020-07-12T15:18:01Z",
+        )
+        with self.assertRaisesRegex(ValueError, "no original submission timestamp"):
+            submission_timestamp({"id": 3})
+
+    def test_existing_submission_ids_are_tree_based(self):
+        repo = MagicMock()
+        repo.get_git_ref.return_value.object.sha = "head"
+        tree = repo.get_git_tree.return_value
+        tree.truncated = False
+        tree.tree = [
+            MagicMock(
+                type="blob",
+                path="platforms/hackerrank/master/two-sum/123.cpp",
+            ),
+            MagicMock(
+                type="blob",
+                path="platforms/hackerrank/contest-x/array/456.py",
+            ),
+            MagicMock(
+                type="blob",
+                path="platforms/codeforces/contests/123.cpp",
+            ),
+        ]
+        ids, paths = existing_submission_ids(repo, "main")
+        self.assertEqual(ids, {"123", "456"})
+        self.assertEqual(len(paths), 2)
+
+    @patch("scripts.hackerrank_sync.wait_for_github_mutation_slot")
+    def test_one_submission_commit_uses_original_time_and_atomic_state(self, _wait):
+        repo = MagicMock()
+        parent = repo.get_git_commit.return_value
+        parent.tree = MagicMock()
+        ref = MagicMock()
+        repo.create_git_commit.return_value.sha = "new-sha"
+        submission = {
+            "id": 123,
+            "created_at": 1594567081,
+            "status": "Accepted",
+            "language": "python3",
+            "challenge": {"slug": "flipping-bits", "name": "Flipping bits"},
+        }
+
+        commit_submission(
+            repo=repo,
+            ref=ref,
+            parent=parent,
+            path="platforms/hackerrank/master/flipping-bits/123.py",
+            source="print('ok')\n",
+            submission=submission,
+            contest_slug="master",
+            state={"schema_version": 1, "username": "thanhnguyxn"},
+        )
+
+        args = repo.create_git_commit.call_args.args
+        self.assertEqual(args[0], "[HackerRank] master - Flipping bits (submission 123)")
+        self.assertEqual(args[3]._identity["name"], "RealThanhNguyxnn")
+        self.assertEqual(args[3]._identity["date"], "2020-07-12T15:18:01Z")
+        self.assertEqual(args[4]._identity["date"], "2020-07-12T15:18:01Z")
+        entries = repo.create_git_tree.call_args.args[0]
+        paths = {entry._identity["path"] for entry in entries}
+        self.assertEqual(
+            paths,
+            {
+                "platforms/hackerrank/master/flipping-bits/123.py",
+                "metadata/hackerrank-sync.json",
+            },
+        )
+        ref.edit.assert_called_once_with("new-sha")
+
+
+if __name__ == "__main__":
+    unittest.main()
