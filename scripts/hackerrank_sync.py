@@ -15,7 +15,7 @@ import time
 from datetime import datetime, timezone
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 from github import Auth, Github, GithubException, InputGitTreeElement
@@ -209,7 +209,7 @@ class HackerRankClient:
 
     def profile(self, username: str) -> dict[str, Any]:
         payload = self.get_json(
-            f"/rest/contests/master/hackers/{username}/profile"
+            f"/rest/contests/master/hackers/{quote(username, safe='')}/profile"
         )
         if not isinstance(payload, dict) or not isinstance(payload.get("model"), dict):
             raise HackerRankError(
@@ -231,13 +231,13 @@ class HackerRankClient:
 
     def contest_participations(self, username: str) -> list[dict[str, Any]]:
         return self.fetch_all_offset_pages(
-            f"/rest/hackers/{username}/contest_participation",
+            f"/rest/hackers/{quote(username, safe='')}/contest_participation",
             "contest participation",
         )
 
     def submissions_for_contest(self, contest_slug: str) -> list[dict[str, Any]]:
         return self.fetch_all_offset_pages(
-            f"/rest/contests/{contest_slug}/submissions/",
+            f"/rest/contests/{quote(contest_slug, safe='')}/submissions/",
             f"submissions for contest {contest_slug}",
         )
 
@@ -245,7 +245,8 @@ class HackerRankClient:
         self, contest_slug: str, challenge_slug: str, submission_id: str
     ) -> dict[str, Any]:
         payload = self.get_json(
-            f"/rest/contests/{contest_slug}/challenges/{challenge_slug}/submissions/{submission_id}"
+            f"/rest/contests/{quote(contest_slug, safe='')}/challenges/"
+            f"{quote(challenge_slug, safe='')}/submissions/{quote(submission_id, safe='')}"
         )
         if not isinstance(payload, dict) or not isinstance(payload.get("model"), dict):
             raise HackerRankError(
