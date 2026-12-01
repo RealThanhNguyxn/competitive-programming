@@ -10750,6 +10750,17 @@
         ],
         "submitted_at": "2026-12-01T21:37:13+00:00"
       },
+      "487997124": {
+        "id": "487997124",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/training-the-army/487997124.cpp",
+        "rank": [
+          1796161436.0,
+          487997124,
+          "487997124"
+        ],
+        "submitted_at": "2026-12-01T21:43:56+00:00"
+      },
       "487997151": {
         "id": "487997151",
         "judge": "hackerrank",
@@ -16560,6 +16571,38 @@
       "[\"master\", \"487971123\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050559
+      },
+      "[\"master\", \"487984539\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050580
+      },
+      "[\"master\", \"487985645\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050586
+      },
+      "[\"master\", \"487986090\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050592
+      },
+      "[\"master\", \"487987699\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050597
+      },
+      "[\"master\", \"487990882\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050603
+      },
+      "[\"master\", \"487992847\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050609
+      },
+      "[\"master\", \"487992944\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050615
+      },
+      "[\"master\", \"487994814\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050621
       }
     }
   },
