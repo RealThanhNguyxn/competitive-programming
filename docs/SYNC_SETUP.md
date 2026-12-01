@@ -1,6 +1,6 @@
 # Synchronization setup
 
-This repository uses GitHub Actions only. No browser extension, local machine, VPS, or separate GitHub PAT is required for the active LeetCode and Codeforces workflows.
+This repository uses GitHub Actions only. No browser extension, local machine, VPS, or separate GitHub PAT is required for the active platform workflows.
 
 ## 1. LeetCode
 
@@ -61,8 +61,6 @@ Add:
 |---|---|
 | `CF_HANDLE` | Your exact Codeforces handle |
 
-The handle is public account metadata, so it is stored as a repository variable rather than a secret.
-
 ### Run the first historical import
 
 After adding the secrets and variable:
@@ -83,18 +81,65 @@ A historical backfill may take substantially longer than a normal daily run beca
 
 The workflow declares `permissions: contents: write` and uses the built-in `GITHUB_TOKEN` to commit to this same repository. No GitHub Personal Access Token is required.
 
-## 3. Folder ownership
+## 3. HackerRank
+
+HackerRank uses a cookie-authenticated importer because its submission endpoints are undocumented/internal. The workflow is manual-only until a live full-history dry run confirms the account and response shapes.
+
+### Add the account username
+
+Open:
+
+**Settings → Secrets and variables → Actions → Variables → New repository variable**
+
+Add:
+
+| Variable | Value |
+|---|---|
+| `HR_USERNAME` | `thanhnguyxn` |
+
+### Add the HackerRank cookie
+
+Open:
+
+**Settings → Secrets and variables → Actions → Secrets → New repository secret**
+
+Add:
+
+| Secret | Value |
+|---|---|
+| `HR_COOKIE` | Complete Cookie header value from your own signed-in HackerRank session |
+
+Never paste the cookie into chat, workflow inputs, source files, or logs. The workflow passes it only through the environment. Refresh it if HackerRank returns HTTP 401/403; rotate it if exposed.
+
+### Dry-run and full import
+
+1. Open **Actions → HackerRank Daily Sync**.
+2. Select **Run workflow** on `main`.
+3. Keep **Scan the complete history without creating commits** enabled for the first run.
+4. Confirm the log reports the expected account-owned records, contests, Accepted submissions, and number of new source files.
+5. Run it again with dry run disabled to import every missing Accepted submission.
+
+The importer scans the `master` Practice scope plus every contest in the account's participation history. It pages through each contest's submission list and checks the authenticated account ID before accepting a record. Each submission ID is stored at:
+
+`platforms/hackerrank/<contest>/<challenge>/<submission-id>.<ext>`
+
+Each Accepted submission is committed separately using the original HackerRank submission timestamp when available. Existing IDs are skipped, existing files are never overwritten, and records missing source or metadata are retried on later runs. An interrupted backfill can safely be rerun.
+
+The current workflow has no schedule. Add a daily schedule only after a successful live import confirms complete pagination and correct ownership/source retrieval.
+
+## 4. Folder ownership
 
 | Path | Owner |
 |---|---|
 | `platforms/leetcode/` | LeetCode Sync action |
 | `platforms/codeforces/` | Codeforces sync script |
 | `metadata/codeforces-sync.json` | Codeforces sync script |
-| `platforms/hackerrank/` | Reserved; no active sync yet |
+| `platforms/hackerrank/` | HackerRank sync script |
+| `metadata/hackerrank-sync.json` | HackerRank sync script |
 
 Avoid manually editing generated solution files unless you are comfortable with the next sync adding new versions alongside them.
 
-## 4. Troubleshooting
+## 5. Troubleshooting
 
 ### Codeforces: missing configuration
 
@@ -112,6 +157,10 @@ Confirm that the API credentials belong to the same account as the handle. Submi
 
 Refresh `LEETCODE_SESSION` and `LEETCODE_CSRF_TOKEN` from the same signed-in LeetCode browser session.
 
+### HackerRank: authentication failure
+
+Refresh `HR_COOKIE` from the same signed-in session. Do not include quotes around it unless the cookie value itself contains them.
+
 ### Concurrent commits
 
-The two sync workflows share a GitHub Actions concurrency group. If one workflow is running, the other waits rather than racing to update the same branch.
+The LeetCode, Codeforces, and HackerRank workflows share a GitHub Actions concurrency group. If one workflow is running, another waits rather than racing to update the same branch.
