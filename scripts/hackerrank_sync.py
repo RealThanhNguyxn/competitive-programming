@@ -650,6 +650,10 @@ def main() -> None:
     print(f"Missing metadata/detail (will retry): {len(missing_metadata)}")
 
     if DRY_RUN:
+        for _submission_id, _contest, candidate_path, _record, _source in pending[:10]:
+            print(f"  Missing: {candidate_path}")
+        if len(pending) > 10:
+            print(f"  ... and {len(pending) - 10} more missing files")
         print("Dry run completed; no files or commits were created.")
         return
     if not pending:
@@ -671,8 +675,10 @@ def main() -> None:
             "last_scan_submission_count": len(all_records),
             "last_scan_accepted_count": len(accepted),
             "exported_submission_count": initial_exported_count + index,
-            "last_run_missing_source_ids": missing_source,
-            "last_run_missing_metadata_ids": missing_metadata,
+            "last_run_missing_source_count": len(missing_source),
+            "last_run_missing_source_ids_sample": missing_source[:100],
+            "last_run_missing_metadata_count": len(missing_metadata),
+            "last_run_missing_metadata_ids_sample": missing_metadata[:100],
             "commit_strategy": "one-accepted-submission-per-commit",
             "commit_timestamp_source": "HackerRank created_at / created_at_epoch",
         })
