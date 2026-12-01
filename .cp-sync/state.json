@@ -9463,6 +9463,17 @@
         ],
         "submitted_at": "2026-12-01T14:22:33+00:00"
       },
+      "487977727": {
+        "id": "487977727",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/journey-to-the-moon/487977727.cpp",
+        "rank": [
+          1796135031.0,
+          487977727,
+          "487977727"
+        ],
+        "submitted_at": "2026-12-01T14:23:51+00:00"
+      },
       "487977886": {
         "id": "487977886",
         "judge": "hackerrank",
