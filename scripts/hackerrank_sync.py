@@ -658,6 +658,7 @@ def main() -> None:
 
     ref, parent = get_branch_parent(repo, branch)
     started = datetime.now(timezone.utc).isoformat()
+    initial_exported_count = len(exported_ids)
     for index, (submission_id, contest_slug, path, submission, source) in enumerate(
         pending, start=1
     ):
@@ -669,7 +670,7 @@ def main() -> None:
             "last_sync_utc": started,
             "last_scan_submission_count": len(all_records),
             "last_scan_accepted_count": len(accepted),
-            "exported_submission_count": len(exported_ids) + index,
+            "exported_submission_count": initial_exported_count + index,
             "last_run_missing_source_ids": missing_source,
             "last_run_missing_metadata_ids": missing_metadata,
             "commit_strategy": "one-accepted-submission-per-commit",
