@@ -642,7 +642,9 @@ def main() -> None:
                 )
 
             merged = dict(preview)
-            merged.update(detail)
+            for key, value in detail.items():
+                if value not in (None, ""):
+                    merged[key] = value
             merged["id"] = submission_id
             detail_challenge_slug = first_value(
                 merged, "challenge_slug", "slug"
