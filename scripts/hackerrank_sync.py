@@ -631,6 +631,17 @@ def main() -> None:
             detail = client.submission_detail(
                 contest_slug, str(challenge_slug), submission_id
             )
+            detail_owner_id = first_value(
+                detail, "hacker_id", "hackerId", "user_id"
+            )
+            detail_owner_name = first_value(
+                detail, "hacker_username", "username", "handle"
+            )
+            if detail_owner_id is not None or detail_owner_name is not None:
+                if not submission_identity(detail, hacker_id, HR_USERNAME):
+                    raise HackerRankError(
+                        f"Submission detail owner mismatch for {submission_id}."
+                    )
             detail_id = first_value(detail, "id", "submission_id")
             if detail_id is not None and str(detail_id) != submission_id:
                 raise HackerRankError(
