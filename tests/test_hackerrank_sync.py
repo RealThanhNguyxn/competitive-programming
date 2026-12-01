@@ -64,6 +64,7 @@ class HackerRankSyncTests(unittest.TestCase):
         parent = repo.get_git_commit.return_value
         parent.tree = MagicMock()
         ref = MagicMock()
+        repo.get_git_ref.return_value = ref
         repo.create_git_commit.return_value.sha = "initialized-sha"
 
         state = {
