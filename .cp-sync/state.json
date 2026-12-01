@@ -9089,6 +9089,17 @@
         ],
         "submitted_at": "2026-12-01T13:19:55+00:00"
       },
+      "487974310": {
+        "id": "487974310",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/queens-attack-2/487974310.cpp",
+        "rank": [
+          1796131818.0,
+          487974310,
+          "487974310"
+        ],
+        "submitted_at": "2026-12-01T13:30:18+00:00"
+      },
       "487974370": {
         "id": "487974370",
         "judge": "hackerrank",
@@ -16530,6 +16541,14 @@
       "[\"master\", \"487966675\"]": {
         "reason": "missing source",
         "recheck_after": 1799050540
+      },
+      "[\"master\", \"487970453\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050553
+      },
+      "[\"master\", \"487971123\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050559
       }
     }
   },
