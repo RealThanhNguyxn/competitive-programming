@@ -1,0 +1,700 @@
+#!/usr/bin/env python3
+"""Cloud sync of the authenticated user's Accepted HackerRank submissions.
+
+The repository tree is the idempotency ledger. Each submission ID maps to one
+source file, and the file plus compact run metadata are committed atomically.
+Missing source or metadata is never marked complete, so a later run can retry.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timezone
+from typing import Any
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+from github import Auth, Github, GithubException, InputGitTreeElement
+from github.InputGitAuthor import InputGitAuthor
+
+BASE = "https://www.hackerrank.com"
+USER_AGENT = "competitive-programming-archive/1.0 (+read-only HackerRank API client)"
+HR_USERNAME = os.getenv("HR_USERNAME", "").strip()
+HR_COOKIE = os.getenv("HR_COOKIE", "").strip()
+GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "").strip()
+GITHUB_REPOSITORY = os.getenv("GITHUB_REPOSITORY", "").strip()
+DRY_RUN = os.getenv("HR_DRY_RUN", "true").strip().lower() in {"1", "true", "yes", "on"}
+
+PLATFORM_DIR = "platforms/hackerrank"
+STATE_PATH = "metadata/hackerrank-sync.json"
+PAGE_SIZE = 1000
+MAX_PAGES_PER_ENDPOINT = 1000
+API_MIN_INTERVAL_SECONDS = 1.25
+GITHUB_MUTATION_INTERVAL_SECONDS = 7.3
+GITHUB_AUTHOR_NAME = "RealThanhNguyxnn"
+GITHUB_AUTHOR_EMAIL = "274720769+RealThanhNguyxn@users.noreply.github.com"
+GITHUB_COMMITTER_NAME = "github-actions[bot]"
+GITHUB_COMMITTER_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
+
+_last_api_request_started = 0.0
+_last_github_mutation_at = 0.0
+
+
+class HackerRankError(RuntimeError):
+    """An upstream response or account invariant cannot be trusted."""
+
+
+def validate_config() -> None:
+    required = {
+        "HR_USERNAME": HR_USERNAME,
+        "HR_COOKIE": HR_COOKIE,
+        "GITHUB_TOKEN": GITHUB_TOKEN,
+        "GITHUB_REPOSITORY": GITHUB_REPOSITORY,
+    }
+    missing = [name for name, value in required.items() if not value]
+    if missing:
+        raise RuntimeError(
+            "Missing configuration: " + ", ".join(missing)
+            + ". See docs/SYNC_SETUP.md."
+        )
+
+
+def sleep_for_api_slot() -> None:
+    global _last_api_request_started
+    delay = API_MIN_INTERVAL_SECONDS - (
+        time.monotonic() - _last_api_request_started
+    )
+    if delay > 0:
+        time.sleep(delay)
+    _last_api_request_started = time.monotonic()
+
+
+class HackerRankClient:
+    """Small cookie-authenticated client for HackerRank's observed REST routes."""
+
+    def __init__(self, cookie: str, opener=urlopen):
+        self.cookie = cookie.strip()
+        self.opener = opener
+
+    def get_json(self, path: str, params: dict[str, Any] | None = None) -> Any:
+        url = BASE + path
+        if params:
+            url += "?" + urlencode(params)
+        request = Request(
+            url,
+            headers={
+                "Accept": "application/json, text/plain, */*",
+                "User-Agent": USER_AGENT,
+                "Cookie": self.cookie,
+            },
+        )
+        last_error: Exception | None = None
+        for attempt in range(1, 5):
+            sleep_for_api_slot()
+            try:
+                with self.opener(request, timeout=30) as response:
+                    status = getattr(response, "status", 200)
+                    raw = response.read()
+                if status != 200:
+                    raise HackerRankError(f"HTTP {status} for {path}")
+                if not raw:
+                    raise HackerRankError(f"Empty response for {path}")
+                try:
+                    return json.loads(raw.decode("utf-8"))
+                except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                    raise HackerRankError(
+                        f"Non-JSON response for {path}; session may have expired."
+                    ) from exc
+            except HTTPError as exc:
+                if exc.code in (401, 403):
+                    raise HackerRankError(
+                        f"Authentication/permission denied (HTTP {exc.code}) for {path}"
+                    ) from exc
+                if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                    raise HackerRankError(f"HTTP {exc.code} for {path}") from exc
+                last_error = exc
+                retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                try:
+                    wait = max(2.0, float(retry_after)) if retry_after else 2.0 ** attempt
+                except (TypeError, ValueError):
+                    wait = 2.0 ** attempt
+                time.sleep(min(wait, 90.0))
+            except (URLError, TimeoutError, OSError) as exc:
+                last_error = exc
+                if attempt < 4:
+                    time.sleep(2.0 ** attempt)
+        raise HackerRankError(
+            f"Request failed after retries for {path}: "
+            f"{type(last_error).__name__ if last_error else 'unknown error'}"
+        ) from last_error
+
+    @staticmethod
+    def _page(payload: Any, label: str) -> tuple[list[dict[str, Any]], int | None]:
+        if not isinstance(payload, dict):
+            raise HackerRankError(f"{label} returned a non-object response.")
+        models = payload.get("models")
+        if not isinstance(models, list):
+            raise HackerRankError(f"{label} response has no models array.")
+        total_value = payload.get("total")
+        total: int | None = None
+        if total_value is not None:
+            try:
+                total = int(total_value)
+            except (TypeError, ValueError) as exc:
+                raise HackerRankError(f"{label} returned an invalid total.") from exc
+            if total < 0:
+                raise HackerRankError(f"{label} returned a negative total.")
+        if any(not isinstance(item, dict) for item in models):
+            raise HackerRankError(f"{label} contains a malformed record.")
+        return models, total
+
+    def fetch_all_offset_pages(
+        self, path: str, label: str, *, page_size: int = PAGE_SIZE
+    ) -> list[dict[str, Any]]:
+        """Fetch all pages and fail if total/offset pagination is incomplete."""
+        collected: list[dict[str, Any]] = []
+        seen_page_signatures: set[tuple[str, ...]] = set()
+        offset = 0
+        expected_total: int | None = None
+
+        for page_number in range(1, MAX_PAGES_PER_ENDPOINT + 1):
+            payload = self.get_json(path, {"offset": offset, "limit": page_size})
+            batch, page_total = self._page(payload, label)
+            if expected_total is None:
+                expected_total = page_total
+            elif page_total is not None and expected_total != page_total:
+                raise HackerRankError(
+                    f"{label} total changed during pagination "
+                    f"({expected_total} -> {page_total}); rerun to get a stable snapshot."
+                )
+
+            if not batch:
+                if expected_total is not None and offset < expected_total:
+                    raise HackerRankError(
+                        f"{label} ended at offset {offset}, before reported total "
+                        f"{expected_total}."
+                    )
+                return collected
+
+            signature = tuple(
+                str(item.get("id") or item.get("slug") or item.get("contest_id") or "")
+                for item in batch
+            )
+            if signature in seen_page_signatures:
+                raise HackerRankError(
+                    f"{label} repeated a page at offset {offset}; refusing a partial archive."
+                )
+            seen_page_signatures.add(signature)
+            collected.extend(batch)
+            offset += len(batch)
+
+            if expected_total is not None:
+                if offset >= expected_total:
+                    if offset != expected_total:
+                        raise HackerRankError(
+                            f"{label} returned more records than its reported total."
+                        )
+                    return collected
+            elif len(batch) < page_size:
+                return collected
+
+        raise HackerRankError(
+            f"{label} exceeded {MAX_PAGES_PER_ENDPOINT} pages; "
+            "refusing to write a partial archive."
+        )
+
+    def profile(self, username: str) -> dict[str, Any]:
+        payload = self.get_json(
+            f"/rest/contests/master/hackers/{username}/profile"
+        )
+        if not isinstance(payload, dict) or not isinstance(payload.get("model"), dict):
+            raise HackerRankError(
+                f"HackerRank did not return a profile model for {username!r}."
+            )
+        model = payload["model"]
+        returned_username = first_value(model, "username", "user_name", "handle")
+        if returned_username and str(returned_username).casefold() != username.casefold():
+            raise HackerRankError(
+                f"Profile username mismatch: expected {username!r}, "
+                f"received {returned_username!r}."
+            )
+        if first_value(model, "id", "hacker_id", "user_id") is None:
+            raise HackerRankError(
+                "HackerRank profile did not expose a stable hacker ID; "
+                "cannot safely validate submission ownership."
+            )
+        return model
+
+    def contest_participations(self, username: str) -> list[dict[str, Any]]:
+        return self.fetch_all_offset_pages(
+            f"/rest/hackers/{username}/contest_participation",
+            "contest participation",
+        )
+
+    def submissions_for_contest(self, contest_slug: str) -> list[dict[str, Any]]:
+        return self.fetch_all_offset_pages(
+            f"/rest/contests/{contest_slug}/submissions/",
+            f"submissions for contest {contest_slug}",
+        )
+
+    def submission_detail(
+        self, contest_slug: str, challenge_slug: str, submission_id: str
+    ) -> dict[str, Any]:
+        payload = self.get_json(
+            f"/rest/contests/{contest_slug}/challenges/{challenge_slug}/submissions/{submission_id}"
+        )
+        if not isinstance(payload, dict) or not isinstance(payload.get("model"), dict):
+            raise HackerRankError(
+                f"Submission detail {submission_id} has no model object."
+            )
+        return payload["model"]
+
+
+def first_value(record: Any, *keys: str) -> Any:
+    if not isinstance(record, dict):
+        return None
+    for key in keys:
+        value = record.get(key)
+        if value not in (None, ""):
+            return value
+    return None
+
+
+def slugify(value: Any, limit: int = 80) -> str:
+    text = str(value or "").strip().lower()
+    text = re.sub(r"[^a-z0-9]+", "-", text)
+    text = re.sub(r"-+", "-", text).strip("-")
+    return text[:limit].strip("-") or "unknown"
+
+
+def extension_for(language: str) -> str:
+    value = language.casefold().strip()
+    if "c++" in value or value.startswith("cpp"):
+        return ".cpp"
+    if "c#" in value or "csharp" in value:
+        return ".cs"
+    if "python" in value or value in {"py", "pypy"}:
+        return ".py"
+    if "javascript" in value or value in {"js", "node"}:
+        return ".js"
+    if "typescript" in value or value == "ts":
+        return ".ts"
+    if "java" in value:
+        return ".java"
+    if "kotlin" in value:
+        return ".kt"
+    if "scala" in value:
+        return ".scala"
+    if "rust" in value:
+        return ".rs"
+    if value in {"go", "golang"}:
+        return ".go"
+    if "ruby" in value:
+        return ".rb"
+    if "php" in value:
+        return ".php"
+    if "swift" in value:
+        return ".swift"
+    if "haskell" in value:
+        return ".hs"
+    if value in {"bash", "sh", "shell"}:
+        return ".sh"
+    if value == "sql":
+        return ".sql"
+    if value in {"c", "gnu c", "c11", "c17"} or value.startswith("gnu c"):
+        return ".c"
+    if value == "r":
+        return ".r"
+    return ".txt"
+
+
+def submission_timestamp(submission: dict[str, Any]) -> str:
+    raw = first_value(
+        submission, "created_at_epoch", "created_at", "createdAt",
+        "timestamp", "submitted_at"
+    )
+    if raw is None:
+        raise ValueError(
+            f"Submission {submission.get('id')} has no original submission timestamp."
+        )
+    try:
+        if isinstance(raw, (int, float)) or str(raw).strip().isdigit():
+            stamp = int(float(raw))
+            if stamp <= 0:
+                raise ValueError
+            return datetime.fromtimestamp(stamp, tz=timezone.utc).replace(
+                microsecond=0
+            ).isoformat().replace("+00:00", "Z")
+        text = str(raw).strip().replace("Z", "+00:00")
+        parsed = datetime.fromisoformat(text)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc).replace(
+            microsecond=0
+        ).isoformat().replace("+00:00", "Z")
+    except (TypeError, ValueError, OverflowError, OSError) as exc:
+        raise ValueError(
+            f"Submission {submission.get('id')} has invalid timestamp {raw!r}."
+        ) from exc
+
+
+def submission_identity(
+    submission: dict[str, Any], expected_hacker_id: str, username: str
+) -> bool:
+    hacker_id = first_value(submission, "hacker_id", "hackerId", "user_id")
+    if hacker_id is not None:
+        return str(hacker_id) == expected_hacker_id
+    hacker_username = first_value(submission, "hacker_username", "username", "handle")
+    if hacker_username is not None:
+        return str(hacker_username).casefold() == username.casefold()
+    raise HackerRankError(
+        f"Submission {submission.get('id')} has no owner identity field; "
+        "refusing to archive unverified code."
+    )
+
+
+def submission_path(
+    submission: dict[str, Any], contest_slug: str
+) -> str:
+    challenge = submission.get("challenge")
+    if not isinstance(challenge, dict):
+        raise ValueError(f"Submission {submission.get('id')} has no challenge metadata.")
+    challenge_slug = first_value(challenge, "slug", "challenge_slug")
+    if not challenge_slug:
+        raise ValueError(f"Submission {submission.get('id')} has no challenge slug.")
+    raw_id = first_value(submission, "id", "submission_id", "submissionId")
+    if raw_id is None or not str(raw_id).isdigit():
+        raise ValueError(f"Submission has invalid ID: {raw_id!r}.")
+    language = str(first_value(submission, "language", "lang") or "")
+    if not language:
+        raise ValueError(f"Submission {raw_id} has no language metadata.")
+    return (
+        f"{PLATFORM_DIR}/{slugify(contest_slug)}/"
+        f"{slugify(challenge_slug)}/{raw_id}{extension_for(language)}"
+    )
+
+
+def submission_commit_message(
+    submission: dict[str, Any], contest_slug: str
+) -> str:
+    challenge = submission.get("challenge") or {}
+    challenge_name = first_value(challenge, "name", "title") or challenge.get("slug") or "Unknown"
+    submission_id = first_value(submission, "id", "submission_id", "submissionId")
+    return (
+        f"[HackerRank] {contest_slug} - {challenge_name} "
+        f"(submission {submission_id})"
+    ).replace("\r", " ").replace("\n", " ")
+
+
+def load_state(repo: Any, branch: str) -> dict[str, Any]:
+    try:
+        stored = repo.get_contents(STATE_PATH, ref=branch)
+    except GithubException as exc:
+        if exc.status == 404:
+            return {"schema_version": 1, "platform": "hackerrank", "username": HR_USERNAME}
+        raise
+    state = json.loads(stored.decoded_content.decode("utf-8"))
+    if not isinstance(state, dict):
+        raise ValueError(f"{STATE_PATH} must contain a JSON object.")
+    stored_username = state.get("username")
+    if stored_username and str(stored_username).casefold() != HR_USERNAME.casefold():
+        raise RuntimeError(
+            f"{STATE_PATH} belongs to {stored_username!r}, not {HR_USERNAME!r}; "
+            "refusing to mix accounts."
+        )
+    state.update({
+        "schema_version": 1,
+        "platform": "hackerrank",
+        "username": HR_USERNAME,
+    })
+    return state
+
+
+def existing_submission_ids(repo: Any, branch: str) -> tuple[set[str], set[str]]:
+    ref = repo.get_git_ref(f"heads/{branch}")
+    tree = repo.get_git_tree(ref.object.sha, recursive=True)
+    if tree.truncated:
+        raise RuntimeError(
+            "GitHub returned a truncated repository tree. Refusing to sync because "
+            "existing HackerRank submissions cannot be detected safely."
+        )
+    ids: set[str] = set()
+    paths: set[str] = set()
+    pattern = re.compile(r"/(\d+)\.[A-Za-z0-9]+$")
+    for entry in tree.tree:
+        if entry.type != "blob" or not entry.path.startswith(f"{PLATFORM_DIR}/"):
+            continue
+        match = pattern.search(entry.path)
+        if match:
+            ids.add(match.group(1))
+            paths.add(entry.path)
+    return ids, paths
+
+
+def wait_for_github_mutation_slot() -> None:
+    global _last_github_mutation_at
+    delay = GITHUB_MUTATION_INTERVAL_SECONDS - (
+        time.monotonic() - _last_github_mutation_at
+    )
+    if delay > 0:
+        time.sleep(delay)
+    _last_github_mutation_at = time.monotonic()
+
+
+def github_retry_delay(error: GithubException) -> float | None:
+    if error.status not in (403, 429):
+        return None
+    headers = getattr(error, "headers", {}) or {}
+    retry_after = headers.get("Retry-After")
+    if retry_after:
+        try:
+            return max(1.0, float(retry_after))
+        except (TypeError, ValueError):
+            pass
+    reset = headers.get("X-RateLimit-Reset")
+    if reset:
+        try:
+            return max(1.0, float(reset) - time.time() + 1.0)
+        except (TypeError, ValueError):
+            pass
+    if "rate limit" in str(error).casefold():
+        return 60.0
+    return None
+
+
+def get_branch_parent(repo: Any, branch: str) -> tuple[Any, Any]:
+    for attempt in range(1, 6):
+        try:
+            ref = repo.get_git_ref(f"heads/{branch}")
+            parent = repo.get_git_commit(ref.object.sha)
+            return ref, parent
+        except GithubException as exc:
+            delay = github_retry_delay(exc)
+            if delay is None or attempt == 5:
+                raise
+            print(f"GitHub rate limit; waiting {delay:.0f}s ({attempt}/5)...")
+            time.sleep(delay)
+    raise RuntimeError("Unable to read GitHub branch parent after retries.")
+
+
+def commit_submission(
+    repo: Any,
+    ref: Any,
+    parent: Any,
+    path: str,
+    source: str,
+    submission: dict[str, Any],
+    contest_slug: str,
+    state: dict[str, Any],
+) -> Any:
+    date = submission_timestamp(submission)
+    author = InputGitAuthor(GITHUB_AUTHOR_NAME, GITHUB_AUTHOR_EMAIL, date)
+    committer = InputGitAuthor(
+        GITHUB_COMMITTER_NAME, GITHUB_COMMITTER_EMAIL, date
+    )
+    entries = {
+        path: source,
+        STATE_PATH: json.dumps(state, ensure_ascii=False, indent=2) + "\n",
+    }
+    for attempt in range(1, 6):
+        try:
+            tree_entries = [
+                InputGitTreeElement(
+                    path=entry_path,
+                    mode="100644",
+                    type="blob",
+                    content=body,
+                )
+                for entry_path, body in sorted(entries.items())
+            ]
+            wait_for_github_mutation_slot()
+            tree = repo.create_git_tree(tree_entries, parent.tree)
+            wait_for_github_mutation_slot()
+            commit = repo.create_git_commit(
+                submission_commit_message(submission, contest_slug),
+                tree,
+                [parent],
+                author,
+                committer,
+            )
+            wait_for_github_mutation_slot()
+            ref.edit(commit.sha)
+            return commit
+        except GithubException as exc:
+            delay = github_retry_delay(exc)
+            if delay is not None and attempt < 5:
+                print(f"GitHub rate limit; waiting {delay:.0f}s before retry...")
+                time.sleep(delay)
+                continue
+            if exc.status in (409, 422) and attempt < 5:
+                print("Default branch moved; refreshing its parent and retrying...")
+                time.sleep(attempt * 2)
+                ref, parent = get_branch_parent(repo, repo.default_branch)
+                continue
+            raise
+    raise RuntimeError("Unable to commit HackerRank submission after retries.")
+
+
+def main() -> None:
+    validate_config()
+    print("=== HackerRank Cloud Sync ===")
+    print(f"Account: {HR_USERNAME}")
+    print(f"Repository: {GITHUB_REPOSITORY}")
+    print(f"Mode: {'DRY RUN (no GitHub writes)' if DRY_RUN else 'IMPORT'}")
+
+    client = HackerRankClient(HR_COOKIE)
+    profile = client.profile(HR_USERNAME)
+    hacker_id = str(first_value(profile, "id", "hacker_id", "user_id"))
+    participations = client.contest_participations(HR_USERNAME)
+
+    contest_names: dict[str, str] = {"master": "Practice"}
+    for item in participations:
+        slug = first_value(item, "slug", "contest_slug")
+        if slug:
+            contest_names[str(slug)] = str(first_value(item, "name", "contest_name") or slug)
+
+    print(f"Contest scopes discovered: {len(contest_names)}")
+    all_records: dict[str, tuple[str, dict[str, Any]]] = {}
+    for contest_slug in contest_names:
+        print(f"Scanning submissions: {contest_slug}")
+        records = client.submissions_for_contest(contest_slug)
+        owned = 0
+        for record in records:
+            if not submission_identity(record, hacker_id, HR_USERNAME):
+                continue
+            owned += 1
+            submission_id = first_value(record, "id", "submission_id", "submissionId")
+            if submission_id is None:
+                raise HackerRankError(
+                    f"{contest_slug} returned an owned submission without an ID."
+                )
+            all_records[str(submission_id)] = (contest_slug, record)
+        print(f"  Records returned: {len(records)}; owned records: {owned}")
+
+    accepted = [
+        (submission_id, contest_slug, record)
+        for submission_id, (contest_slug, record) in all_records.items()
+        if str(first_value(record, "status", "verdict") or "").casefold() == "accepted"
+    ]
+    print(f"Account submissions discovered: {len(all_records)}")
+    print(f"Accepted submissions discovered: {len(accepted)}")
+
+    github = Github(auth=Auth.Token(GITHUB_TOKEN), timeout=45)
+    repo = github.get_repo(GITHUB_REPOSITORY)
+    branch = repo.default_branch
+    state = load_state(repo, branch)
+    exported_ids, existing_paths = existing_submission_ids(repo, branch)
+    print(f"Already archived submission IDs: {len(exported_ids)}")
+
+    pending: list[tuple[str, str, str, dict[str, Any], str]] = []
+    missing_source: list[str] = []
+    missing_metadata: list[str] = []
+    skipped_existing = 0
+
+    for submission_id, contest_slug, preview in accepted:
+        if submission_id in exported_ids:
+            skipped_existing += 1
+            continue
+        try:
+            path = submission_path(preview, contest_slug)
+            if path in existing_paths:
+                skipped_existing += 1
+                continue
+            submission_timestamp(preview)
+            challenge = preview.get("challenge") or {}
+            challenge_slug = first_value(challenge, "slug", "challenge_slug")
+            detail = client.submission_detail(
+                contest_slug, str(challenge_slug), submission_id
+            )
+            detail_id = first_value(detail, "id", "submission_id")
+            if detail_id is not None and str(detail_id) != submission_id:
+                raise HackerRankError(
+                    f"Submission detail ID mismatch for {submission_id}."
+                )
+            if str(first_value(detail, "status") or "Accepted").casefold() != "accepted":
+                raise HackerRankError(
+                    f"Submission {submission_id} detail did not confirm Accepted status."
+                )
+            source = first_value(detail, "code", "source_code", "source")
+            if not isinstance(source, str) or not source.strip():
+                missing_source.append(submission_id)
+                print(f"WARNING: no source for submission {submission_id}; will retry.")
+                continue
+            merged = dict(preview)
+            merged.update(detail)
+            merged["id"] = submission_id
+            if not first_value(merged, "created_at_epoch", "created_at", "createdAt"):
+                raise ValueError("submission timestamp is absent from list and detail.")
+            if not first_value(merged, "language", "lang"):
+                raise ValueError("submission language is absent from list and detail.")
+            path = submission_path(merged, contest_slug)
+            pending.append((submission_id, contest_slug, path, merged, source))
+        except (KeyError, TypeError, ValueError, HackerRankError) as exc:
+            # An API/detail failure is retryable: it is deliberately not recorded as exported.
+            missing_metadata.append(submission_id)
+            print(f"WARNING: cannot prepare submission {submission_id}: {exc}")
+
+    pending.sort(
+        key=lambda item: (
+            submission_timestamp(item[3]),
+            int(item[0]) if item[0].isdigit() else item[0],
+        )
+    )
+    print(f"New Accepted submissions with source: {len(pending)}")
+    print(f"Already present: {skipped_existing}")
+    print(f"Missing source (will retry): {len(missing_source)}")
+    print(f"Missing metadata/detail (will retry): {len(missing_metadata)}")
+
+    if DRY_RUN:
+        print("Dry run completed; no files or commits were created.")
+        return
+    if not pending:
+        print("No missing HackerRank submissions to export.")
+        return
+
+    ref, parent = get_branch_parent(repo, branch)
+    started = datetime.now(timezone.utc).isoformat()
+    for index, (submission_id, contest_slug, path, submission, source) in enumerate(
+        pending, start=1
+    ):
+        next_state = dict(state)
+        next_state.update({
+            "schema_version": 1,
+            "platform": "hackerrank",
+            "username": HR_USERNAME,
+            "last_sync_utc": started,
+            "last_scan_submission_count": len(all_records),
+            "last_scan_accepted_count": len(accepted),
+            "exported_submission_count": len(exported_ids) + index,
+            "last_run_missing_source_ids": missing_source,
+            "last_run_missing_metadata_ids": missing_metadata,
+            "commit_strategy": "one-accepted-submission-per-commit",
+            "commit_timestamp_source": "HackerRank created_at / created_at_epoch",
+        })
+        parent = commit_submission(
+            repo, ref, parent, path, source, submission, contest_slug, next_state
+        )
+        state = next_state
+        exported_ids.add(submission_id)
+        print(f"Committed {submission_id} ({index}/{len(pending)}): {path}")
+
+    print("HackerRank sync completed.")
+    print(f"Exported this run: {len(pending)}")
+    print(f"Total exported IDs: {len(exported_ids)}")
+    if missing_source or missing_metadata:
+        print(
+            "::warning::Some submissions were not exported and were not marked "
+            "complete. They will be retried on the next run."
+        )
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        print(f"::error::{exc}")
+        raise
