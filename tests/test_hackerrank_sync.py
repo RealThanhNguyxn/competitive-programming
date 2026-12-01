@@ -114,6 +114,16 @@ class HackerRankSyncTests(unittest.TestCase):
             ),
             "2020-07-12T15:18:01Z",
         )
+        self.assertEqual(
+            submission_timestamp(
+                {
+                    "id": 3,
+                    "created_at_epoch": 0,
+                    "created_at": "2020-07-12T15:18:01.000Z",
+                }
+            ),
+            "2020-07-12T15:18:01Z",
+        )
         with self.assertRaisesRegex(ValueError, "no original submission timestamp"):
             submission_timestamp({"id": 3})
 
