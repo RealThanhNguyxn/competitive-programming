@@ -265,6 +265,28 @@ def first_value(record: Any, *keys: str) -> Any:
     return None
 
 
+def is_accepted_submission(record: dict[str, Any]) -> bool:
+    """Recognize the verdict field aliases seen across HackerRank responses."""
+    status = first_value(record, "status", "verdict", "result")
+    return str(status or "").casefold() == "accepted"
+
+
+def source_code_from_detail(detail: dict[str, Any]) -> str | None:
+    """Extract source from the supported submission-detail field aliases."""
+    source = first_value(
+        detail, "code", "source_code", "source", "solution",
+        "answer", "raw_code", "code_bytes"
+    )
+    if isinstance(source, bytes):
+        try:
+            source = source.decode("utf-8")
+        except UnicodeDecodeError:
+            return None
+    if isinstance(source, str) and source.strip():
+        return source
+    return None
+
+
 def slugify(value: Any, limit: int = 80) -> str:
     text = str(value or "").strip().lower()
     text = re.sub(r"[^a-z0-9]+", "-", text)
@@ -491,6 +513,44 @@ def get_branch_parent(repo: Any, branch: str) -> tuple[Any, Any]:
     raise RuntimeError("Unable to read GitHub branch parent after retries.")
 
 
+def commit_sync_state(repo: Any, branch: str, state: dict[str, Any]) -> Any:
+    """Persist initialization metadata even when a successful scan found no files."""
+    ref, parent = get_branch_parent(repo, branch)
+    payload = json.dumps(state, ensure_ascii=False, indent=2) + "\n"
+    for attempt in range(1, 6):
+        try:
+            entry = InputGitTreeElement(
+                path=STATE_PATH,
+                mode="100644",
+                type="blob",
+                content=payload,
+            )
+            wait_for_github_mutation_slot()
+            tree = repo.create_git_tree([entry], parent.tree)
+            wait_for_github_mutation_slot()
+            commit = repo.create_git_commit(
+                "[HackerRank] Initialize sync state",
+                tree,
+                [parent],
+            )
+            wait_for_github_mutation_slot()
+            ref.edit(commit.sha)
+            return commit
+        except GithubException as exc:
+            delay = github_retry_delay(exc)
+            if delay is not None and attempt < 5:
+                print(f"GitHub rate limit; waiting {delay:.0f}s before retry...")
+                time.sleep(delay)
+                continue
+            if exc.status in (409, 422) and attempt < 5:
+                print("Default branch moved; refreshing its parent and retrying...")
+                time.sleep(attempt * 2)
+                ref, parent = get_branch_parent(repo, branch)
+                continue
+            raise
+    raise RuntimeError("Unable to persist HackerRank sync initialization state.")
+
+
 def commit_submission(
     repo: Any,
     ref: Any,
@@ -602,7 +662,7 @@ def main() -> None:
     accepted = [
         (submission_id, contest_slug, record)
         for submission_id, (contest_slug, record) in all_records.items()
-        if str(first_value(record, "status", "verdict") or "").casefold() == "accepted"
+        if is_accepted_submission(record)
     ]
     print(f"Account submissions discovered: {len(all_records)}")
     print(f"Accepted submissions discovered: {len(accepted)}")
@@ -647,7 +707,8 @@ def main() -> None:
                 raise HackerRankError(
                     f"Submission detail ID mismatch for {submission_id}."
                 )
-            if str(first_value(detail, "status") or "Accepted").casefold() != "accepted":
+            detail_status = first_value(detail, "status", "verdict", "result")
+            if detail_status is not None and not is_accepted_submission(detail):
                 raise HackerRankError(
                     f"Submission {submission_id} detail did not confirm Accepted status."
                 )
@@ -667,8 +728,8 @@ def main() -> None:
             )
             merged["challenge"] = challenge_data
 
-            source = first_value(detail, "code", "source_code", "source")
-            if not isinstance(source, str) or not source.strip():
+            source = source_code_from_detail(detail)
+            if source is None:
                 missing_source.append(submission_id)
                 print(f"WARNING: no source for submission {submission_id}; will retry.")
                 continue
@@ -705,6 +766,28 @@ def main() -> None:
         return
     if not pending:
         print("No missing HackerRank submissions to export.")
+        if initial_backfill and not state.get("initialized"):
+            started = datetime.now(timezone.utc).isoformat()
+            state.update({
+                "schema_version": 1,
+                "platform": "hackerrank",
+                "username": HR_USERNAME,
+                "initialized": True,
+                "initial_backfill_started_at": started,
+                "sync_mode": sync_mode,
+                "last_sync_utc": started,
+                "last_scan_submission_count": len(all_records),
+                "last_scan_accepted_count": len(accepted),
+                "exported_submission_count": len(exported_ids),
+                "last_run_missing_source_count": len(missing_source),
+                "last_run_missing_source_ids_sample": missing_source[:100],
+                "last_run_missing_metadata_count": len(missing_metadata),
+                "last_run_missing_metadata_ids_sample": missing_metadata[:100],
+                "commit_strategy": "one-accepted-submission-per-commit",
+                "commit_timestamp_source": "HackerRank created_at / created_at_epoch",
+            })
+            commit_sync_state(repo, branch, state)
+            print("Initialization marker committed; scheduled incremental sync is enabled.")
         return
 
     ref, parent = get_branch_parent(repo, branch)

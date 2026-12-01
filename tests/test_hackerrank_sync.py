@@ -7,9 +7,12 @@ from scripts.hackerrank_sync import (
     HackerRankClient,
     HackerRankError,
     commit_submission,
+    commit_sync_state,
     extension_for,
     existing_submission_ids,
+    is_accepted_submission,
     slugify,
+    source_code_from_detail,
     submission_identity,
     submission_path,
     submission_timestamp,
@@ -33,6 +36,55 @@ class FakeResponse:
 
 
 class HackerRankSyncTests(unittest.TestCase):
+    def test_accepted_verdict_supports_status_verdict_and_result_aliases(self):
+        for field in ("status", "verdict", "result"):
+            with self.subTest(field=field):
+                self.assertTrue(is_accepted_submission({field: "Accepted"}))
+                self.assertFalse(is_accepted_submission({field: "Wrong Answer"}))
+
+    def test_source_extraction_supports_all_observed_field_aliases(self):
+        for field in (
+            "code", "source_code", "source", "solution",
+            "answer", "raw_code", "code_bytes"
+        ):
+            with self.subTest(field=field):
+                self.assertEqual(
+                    source_code_from_detail({field: "print('hello')"}),
+                    "print('hello')",
+                )
+        self.assertEqual(
+            source_code_from_detail({"code_bytes": b"print('bytes')"}),
+            "print('bytes')",
+        )
+        self.assertIsNone(source_code_from_detail({"language": "python"}))
+
+    @patch("scripts.hackerrank_sync.wait_for_github_mutation_slot")
+    def test_empty_initial_import_can_persist_initialization_marker(self, _wait):
+        repo = MagicMock()
+        parent = repo.get_git_commit.return_value
+        parent.tree = MagicMock()
+        ref = MagicMock()
+        repo.get_git_ref.return_value = ref
+        repo.create_git_commit.return_value.sha = "initialized-sha"
+
+        state = {
+            "schema_version": 1,
+            "platform": "hackerrank",
+            "username": "thanhnguyxn",
+            "initialized": True,
+        }
+        commit_sync_state(repo, "main", state)
+
+        entries = repo.create_git_tree.call_args.args[0]
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]._identity["path"], "metadata/hackerrank-sync.json")
+        self.assertIn('"initialized": true', entries[0]._identity["content"])
+        self.assertEqual(
+            repo.create_git_commit.call_args.args[0],
+            "[HackerRank] Initialize sync state",
+        )
+        ref.edit.assert_called_once_with("initialized-sha")
+
     @patch("scripts.hackerrank_sync.sleep_for_api_slot")
     def test_offset_pagination_fetches_all_records(self, _sleep):
         payloads = [
