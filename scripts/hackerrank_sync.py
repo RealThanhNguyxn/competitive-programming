@@ -619,13 +619,14 @@ def main() -> None:
             skipped_existing += 1
             continue
         try:
-            path = submission_path(preview, contest_slug)
-            if path in existing_paths:
-                skipped_existing += 1
-                continue
-            submission_timestamp(preview)
             challenge = preview.get("challenge") or {}
-            challenge_slug = first_value(challenge, "slug", "challenge_slug")
+            challenge_slug = (
+                first_value(challenge, "slug", "challenge_slug")
+                or first_value(preview, "challenge_slug", "slug")
+            )
+            if not challenge_slug:
+                raise ValueError("submission list record has no challenge slug")
+
             detail = client.submission_detail(
                 contest_slug, str(challenge_slug), submission_id
             )
@@ -638,19 +639,32 @@ def main() -> None:
                 raise HackerRankError(
                     f"Submission {submission_id} detail did not confirm Accepted status."
                 )
+
+            merged = dict(preview)
+            merged.update(detail)
+            merged["id"] = submission_id
+            detail_challenge_slug = first_value(
+                merged, "challenge_slug", "slug"
+            ) or challenge_slug
+            challenge_data = dict(challenge) if isinstance(challenge, dict) else {}
+            challenge_data.setdefault("slug", detail_challenge_slug)
+            challenge_data.setdefault(
+                "name", first_value(merged, "name", "title") or challenge_slug
+            )
+            merged["challenge"] = challenge_data
+
             source = first_value(detail, "code", "source_code", "source")
             if not isinstance(source, str) or not source.strip():
                 missing_source.append(submission_id)
                 print(f"WARNING: no source for submission {submission_id}; will retry.")
                 continue
-            merged = dict(preview)
-            merged.update(detail)
-            merged["id"] = submission_id
-            if not first_value(merged, "created_at_epoch", "created_at", "createdAt"):
-                raise ValueError("submission timestamp is absent from list and detail.")
             if not first_value(merged, "language", "lang"):
-                raise ValueError("submission language is absent from list and detail.")
+                raise ValueError("submission language is absent from list and detail")
             path = submission_path(merged, contest_slug)
+            submission_timestamp(merged)
+            if path in existing_paths:
+                skipped_existing += 1
+                continue
             pending.append((submission_id, contest_slug, path, merged, source))
         except (KeyError, TypeError, ValueError, HackerRankError) as exc:
             # An API/detail failure is retryable: it is deliberately not recorded as exported.
