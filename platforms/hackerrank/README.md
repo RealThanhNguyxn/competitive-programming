@@ -4,15 +4,16 @@
 
 The GitHub Actions workflow **HackerRank Daily Sync** supports a full initial backfill and idempotent incremental updates. Manual runs default to dry-run; a daily schedule at 03:00 UTC becomes active after the first real import starts:
 
-- It discovers solved Practice (`master`) challenges from the account's cursor-paginated `recent_challenges` history.
-- For other participated contests, it first lists that contest's challenges; it then paginates each challenge's own submissions endpoint until the reported total is reached.
+- It uses cursor-paginated `recent_challenges` as a sanity check for solved Practice challenge history.
+- It fetches the observed bulk submissions history at `/rest/contests/master/submissions` with `offset` pagination (`limit=10`), filters records by the authenticated account's `hacker_id`, then fetches real source only for missing Accepted submission IDs.
+- Other participated contests are attempted through the same bulk route but are skipped with a warning if that unverified route is unavailable.
 - It keeps only Accepted submissions belonging to the configured HackerRank account.
 - Each Accepted submission ID gets its own source file and timestamped Git commit.
 - Existing submission IDs are skipped. Existing files are never overwritten.
 - Missing source, timestamps, or required metadata are not marked as exported, so a later run retries them.
 - A manual **dry run** scans history and reports how many files are missing without writing to GitHub.
 
-The implementation uses HackerRank's observed, undocumented REST endpoints. Submission discovery is challenge-scoped; the contest-wide `/submissions/` route returned empty pages in the first live account run and is not used. The first corrected live dry run must still confirm that the account cookie, history pagination, ownership fields, and response shapes work before the archive can be considered verified. Scheduled runs safely no-op until the initial import writes its initialization marker.
+The implementation uses HackerRank's observed, undocumented REST endpoints. The master bulk history route is documented from a sanitized real HAR capture in [HackSync's API notes](https://github.com/muhammadali382/hackersync/blob/main/docs/hackerrank-api-notes.md); that evidence is from one account/session and does not guarantee current access for every account. The first corrected live dry run must confirm the configured cookie, bulk list pagination, `hacker_id` ownership match, Accepted verdicts, and source-detail retrieval. If solved history is non-empty but the bulk feed is empty or does not match the account, the importer fails closed and does not mark initialization complete. Scheduled runs stay disabled until at least one real archive exists.
 
 ## Required configuration
 
@@ -33,7 +34,7 @@ Do not paste the cookie into chat, workflow inputs, source files, or logs. It is
 4. Review the log for the discovered contests, account-owned records, Accepted count, and number of source files ready to import.
 5. Only after the dry run is correct, run the workflow again with dry run disabled to create the historical archive. This starts the importer and activates the 03:00 UTC daily schedule; scheduled runs then perform incremental updates.
 
-The first real import writes every missing Accepted submission. Later runs rescan the available history and only write submission IDs that are not already present in the repository tree. This makes an interrupted backfill safe to rerun.
+The first real import writes every missing Accepted submission. Later runs rescan the available history and only write submission IDs that are not already present in the repository tree. This makes an interrupted backfill safe to rerun. The bulk-list endpoint's scope is not fully documented, so the importer verifies every record's `hacker_id` and skips company/custom assessment records.
 
 ## Output layout
 
