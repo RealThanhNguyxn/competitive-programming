@@ -8352,6 +8352,17 @@
         ],
         "submitted_at": "2026-12-01T10:58:04+00:00"
       },
+      "487967894": {
+        "id": "487967894",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/kaprekar-numbers/487967894.cpp",
+        "rank": [
+          1796123001.0,
+          487967894,
+          "487967894"
+        ],
+        "submitted_at": "2026-12-01T11:03:21+00:00"
+      },
       "487968072": {
         "id": "487968072",
         "judge": "hackerrank",
@@ -16427,6 +16438,98 @@
           "2209640330"
         ],
         "submitted_at": "2026-12-05T00:02:15+00:00"
+      }
+    }
+  },
+  "hackerrank_outcomes": {
+    "[\"https://www.hackerrank.com\", \"thanhnguyxn\"]": {
+      "[\"master\", \"459196273\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050411
+      },
+      "[\"master\", \"459696626\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050415
+      },
+      "[\"master\", \"459696802\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050419
+      },
+      "[\"master\", \"463871010\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050423
+      },
+      "[\"master\", \"463871035\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050427
+      },
+      "[\"master\", \"463871127\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050431
+      },
+      "[\"master\", \"463932381\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050435
+      },
+      "[\"master\", \"463959611\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050439
+      },
+      "[\"master\", \"463967321\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050443
+      },
+      "[\"master\", \"463968003\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050447
+      },
+      "[\"master\", \"463975574\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050474
+      },
+      "[\"master\", \"463975890\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050480
+      },
+      "[\"master\", \"463976323\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050486
+      },
+      "[\"master\", \"463976355\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050492
+      },
+      "[\"master\", \"463976589\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050498
+      },
+      "[\"master\", \"463976690\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050504
+      },
+      "[\"master\", \"463976969\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050510
+      },
+      "[\"master\", \"464048403\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050516
+      },
+      "[\"master\", \"464048557\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050522
+      },
+      "[\"master\", \"464048696\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050528
+      },
+      "[\"master\", \"487966408\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050534
+      },
+      "[\"master\", \"487966675\"]": {
+        "reason": "missing source",
+        "recheck_after": 1799050540
       }
     }
   },
