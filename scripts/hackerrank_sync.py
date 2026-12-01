@@ -235,10 +235,72 @@ class HackerRankClient:
             "contest participation",
         )
 
-    def submissions_for_contest(self, contest_slug: str) -> list[dict[str, Any]]:
+    def recent_challenges(self, username: str) -> list[dict[str, Any]]:
+        """Read the complete solved-challenge history using cursor pagination."""
+        path = f"/rest/hackers/{quote(username, safe='')}/recent_challenges"
+        collected: list[dict[str, Any]] = []
+        seen_cursors: set[str] = set()
+        seen_slugs: set[str] = set()
+        cursor: str | None = None
+
+        for _page_number in range(1, MAX_PAGES_PER_ENDPOINT + 1):
+            params: dict[str, Any] = {"limit": 100, "response_version": "v2"}
+            if cursor:
+                params["cursor"] = cursor
+            payload = self.get_json(path, params)
+            if not isinstance(payload, dict):
+                raise HackerRankError("recent challenges returned a non-object response.")
+            models = payload.get("models")
+            if not isinstance(models, list) or any(not isinstance(item, dict) for item in models):
+                raise HackerRankError("recent challenges response has no valid models array.")
+
+            for item in models:
+                slug = first_value(item, "ch_slug", "challenge_slug", "slug")
+                if slug:
+                    normalized_slug = str(slug)
+                    if normalized_slug in seen_slugs:
+                        continue
+                    seen_slugs.add(normalized_slug)
+                collected.append(item)
+
+            if payload.get("last_page") is True:
+                return collected
+
+            next_cursor = first_value(payload, "cursor", "next_cursor", "nextCursor")
+            if not next_cursor:
+                if payload.get("last_page") is False:
+                    raise HackerRankError(
+                        "recent challenges reported more pages but omitted its cursor."
+                    )
+                return collected
+
+            next_cursor = str(next_cursor)
+            if next_cursor in seen_cursors or next_cursor == cursor:
+                raise HackerRankError(
+                    "recent challenges repeated a cursor; refusing an incomplete history."
+                )
+            seen_cursors.add(next_cursor)
+            cursor = next_cursor
+
+        raise HackerRankError(
+            f"recent challenges exceeded {MAX_PAGES_PER_ENDPOINT} pages; "
+            "refusing an incomplete history."
+        )
+
+    def challenges_for_contest(self, contest_slug: str) -> list[dict[str, Any]]:
         return self.fetch_all_offset_pages(
-            f"/rest/contests/{quote(contest_slug, safe='')}/submissions/",
-            f"submissions for contest {contest_slug}",
+            f"/rest/contests/{quote(contest_slug, safe='')}/challenges",
+            f"challenges for contest {contest_slug}",
+            page_size=100,
+        )
+
+    def submissions_for_challenge(
+        self, contest_slug: str, challenge_slug: str
+    ) -> list[dict[str, Any]]:
+        return self.fetch_all_offset_pages(
+            f"/rest/contests/{quote(contest_slug, safe='')}/challenges/"
+            f"{quote(challenge_slug, safe='')}/submissions/",
+            f"submissions for {contest_slug}/{challenge_slug}",
         )
 
     def submission_detail(
@@ -642,22 +704,66 @@ def main() -> None:
             contest_names[str(slug)] = str(first_value(item, "name", "contest_name") or slug)
 
     print(f"Contest scopes discovered: {len(contest_names)}")
-    all_records: dict[str, tuple[str, dict[str, Any]]] = {}
+
+    # Practice history is user-scoped. A contest-wide /submissions/ feed is not
+    # the same API as the per-challenge endpoint and returned empty pages in the
+    # live account run. Use the complete recent_challenges cursor history to
+    # discover solved practice challenges, then enumerate their submissions.
+    challenge_scopes: dict[str, dict[str, dict[str, Any]]] = {"master": {}}
+    practice_history = client.recent_challenges(HR_USERNAME)
+    for item in practice_history:
+        slug = first_value(item, "ch_slug", "challenge_slug", "slug")
+        if slug:
+            challenge_scopes["master"][str(slug)] = item
+    print(f"Practice challenges discovered: {len(challenge_scopes['master'])}")
+
+    # Other participated contests do not appear in the master practice history.
+    # Discover their challenge slugs first, then query each challenge's own
+    # submissions endpoint.
     for contest_slug in contest_names:
-        print(f"Scanning submissions: {contest_slug}")
-        records = client.submissions_for_contest(contest_slug)
-        owned = 0
-        for record in records:
-            if not submission_identity(record, hacker_id, HR_USERNAME):
-                continue
-            owned += 1
-            submission_id = first_value(record, "id", "submission_id", "submissionId")
-            if submission_id is None:
-                raise HackerRankError(
-                    f"{contest_slug} returned an owned submission without an ID."
+        if contest_slug == "master":
+            continue
+        contest_challenges = client.challenges_for_contest(contest_slug)
+        challenge_map: dict[str, dict[str, Any]] = {}
+        for challenge in contest_challenges:
+            slug = first_value(challenge, "slug", "challenge_slug", "ch_slug")
+            if slug:
+                challenge_map[str(slug)] = challenge
+        challenge_scopes[contest_slug] = challenge_map
+        print(f"Contest {contest_slug}: {len(challenge_map)} challenges discovered")
+
+    all_records: dict[str, tuple[str, dict[str, Any]]] = {}
+    for contest_slug, challenge_map in challenge_scopes.items():
+        for challenge_slug, challenge_meta in challenge_map.items():
+            records = client.submissions_for_challenge(contest_slug, challenge_slug)
+            owned = 0
+            for record in records:
+                if not submission_identity(record, hacker_id, HR_USERNAME):
+                    continue
+                owned += 1
+                submission_id = first_value(record, "id", "submission_id", "submissionId")
+                if submission_id is None:
+                    raise HackerRankError(
+                        f"{contest_slug}/{challenge_slug} returned an owned submission without an ID."
+                    )
+
+                normalized = dict(record)
+                challenge_data = normalized.get("challenge")
+                if not isinstance(challenge_data, dict):
+                    challenge_data = {}
+                challenge_data.setdefault("slug", challenge_slug)
+                challenge_name = first_value(
+                    challenge_meta, "name", "challenge_name", "title"
                 )
-            all_records[str(submission_id)] = (contest_slug, record)
-        print(f"  Records returned: {len(records)}; owned records: {owned}")
+                if challenge_name:
+                    challenge_data.setdefault("name", challenge_name)
+                normalized["challenge"] = challenge_data
+                all_records[str(submission_id)] = (contest_slug, normalized)
+
+            print(
+                f"  {contest_slug}/{challenge_slug}: "
+                f"records returned {len(records)}; owned records {owned}"
+            )
 
     accepted = [
         (submission_id, contest_slug, record)
