@@ -13,6 +13,7 @@ from scripts.hackerrank_sync import (
     ensure_submission_discovery_is_consistent,
     is_accepted_submission,
     is_safe_submission_scope,
+    normalize_cookie_header,
     slugify,
     source_code_from_detail,
     submission_identity,
@@ -239,11 +240,42 @@ class HackerRankSyncTests(unittest.TestCase):
         with self.assertRaisesRegex(HackerRankError, "no owner identity"):
             submission_identity({"id": 1}, "123", "thanhnguyxn")
 
+    def test_cookie_normalization_handles_raw_session_header_prefix_and_missing_session(self):
+        # Raw _hrank_session value (no '=' and Rails base64 with '==--')
+        header, diag = normalize_cookie_header("abc123tokenvalue")
+        self.assertEqual(header, "_hrank_session=abc123tokenvalue")
+        self.assertTrue(diag["has_hrank_session"])
+        self.assertTrue(diag["auto_wrapped_session"])
+        self.assertEqual(diag["cookie_count"], 1)
+
+        rails_raw = "eyJzZXNzaW9uX2lkIjoiYWJjZGVmMTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTYifQ==--deadbeef"
+        header, diag = normalize_cookie_header(rails_raw)
+        self.assertEqual(header, f"_hrank_session={rails_raw}")
+        self.assertTrue(diag["has_hrank_session"])
+        self.assertTrue(diag["auto_wrapped_session"])
+
+        # Leading 'Cookie:' prefix and quotes
+        header, diag = normalize_cookie_header('Cookie: "_hrank_session=xyz; _ga=1"')
+        self.assertEqual(header, "_hrank_session=xyz; _ga=1")
+        self.assertTrue(diag["has_hrank_session"])
+        self.assertFalse(diag["auto_wrapped_session"])
+        self.assertEqual(diag["cookie_count"], 2)
+
+        # document.cookie string missing HttpOnly _hrank_session
+        header, diag = normalize_cookie_header("hackerrank_mixpanel_token=abc; _ga=123")
+        self.assertEqual(header, "hackerrank_mixpanel_token=abc; _ga=123")
+        self.assertFalse(diag["has_hrank_session"])
+        self.assertFalse(diag["auto_wrapped_session"])
+        self.assertEqual(diag["cookie_count"], 2)
+
     def test_slug_and_language_paths_are_safe_and_unique_by_submission_id(self):
         self.assertEqual(slugify("../../Algorithms / Arrays"), "algorithms-arrays")
         self.assertEqual(extension_for("C++ (GCC 11)"), ".cpp")
         self.assertEqual(extension_for("Python 3"), ".py")
         self.assertEqual(extension_for("pypy3"), ".py")
+        self.assertEqual(extension_for("mysql"), ".sql")
+        self.assertEqual(extension_for("oracle"), ".sql")
+        self.assertEqual(extension_for("tsql"), ".sql")
         preview = {
             "id": 987654321,
             "language": "python3",
