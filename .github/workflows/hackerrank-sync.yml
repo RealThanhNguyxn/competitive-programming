@@ -6,7 +6,7 @@ on:
       dry_run:
         description: "Scan the complete history without creating commits"
         required: true
-        default: true
+        default: false
         type: boolean
   schedule:
     # Run after LeetCode and Codeforces; scheduled runs are gated until the first import starts.
