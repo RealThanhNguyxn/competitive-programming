@@ -243,6 +243,7 @@ class HackerRankSyncTests(unittest.TestCase):
         self.assertEqual(slugify("../../Algorithms / Arrays"), "algorithms-arrays")
         self.assertEqual(extension_for("C++ (GCC 11)"), ".cpp")
         self.assertEqual(extension_for("Python 3"), ".py")
+        self.assertEqual(extension_for("pypy3"), ".py")
         preview = {
             "id": 987654321,
             "language": "python3",
