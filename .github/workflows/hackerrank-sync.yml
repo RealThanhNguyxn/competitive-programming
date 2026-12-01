@@ -8,6 +8,9 @@ on:
         required: true
         default: true
         type: boolean
+  schedule:
+    # Run after LeetCode and Codeforces; scheduled runs are gated until the first import starts.
+    - cron: "0 3 * * *"
 
 permissions:
   contents: write
