@@ -4,15 +4,15 @@
 
 The GitHub Actions workflow **HackerRank Daily Sync** supports a full initial backfill and idempotent incremental updates. Manual runs default to dry-run; a daily schedule at 03:00 UTC becomes active after the first real import starts:
 
-- It scans Practice (`master`) plus the contests listed in the account's contest participation history.
-- It paginates each submission list until the API's reported total is reached.
+- It discovers solved Practice (`master`) challenges from the account's cursor-paginated `recent_challenges` history.
+- For other participated contests, it first lists that contest's challenges; it then paginates each challenge's own submissions endpoint until the reported total is reached.
 - It keeps only Accepted submissions belonging to the configured HackerRank account.
 - Each Accepted submission ID gets its own source file and timestamped Git commit.
 - Existing submission IDs are skipped. Existing files are never overwritten.
 - Missing source, timestamps, or required metadata are not marked as exported, so a later run retries them.
 - A manual **dry run** scans history and reports how many files are missing without writing to GitHub.
 
-The implementation uses HackerRank's observed, undocumented REST endpoints. The first live dry run must confirm that the account cookie and response shapes work before a real import is run. Scheduled runs safely no-op until the initial import writes its initialization marker.
+The implementation uses HackerRank's observed, undocumented REST endpoints. Submission discovery is challenge-scoped; the contest-wide `/submissions/` route returned empty pages in the first live account run and is not used. The first corrected live dry run must still confirm that the account cookie, history pagination, ownership fields, and response shapes work before the archive can be considered verified. Scheduled runs safely no-op until the initial import writes its initialization marker.
 
 ## Required configuration
 
