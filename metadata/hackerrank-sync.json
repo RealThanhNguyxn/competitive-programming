@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "platform": "hackerrank",
+  "username": "thanhnguyxn",
+  "initialized": true,
+  "initial_backfill_started_at": "2026-12-01T02:15:10.610781+00:00",
+  "sync_mode": "initial-backfill",
+  "last_sync_utc": "2026-12-01T02:15:10.610781+00:00",
+  "last_scan_submission_count": 0,
+  "last_scan_accepted_count": 0,
+  "exported_submission_count": 0,
+  "last_run_missing_source_count": 0,
+  "last_run_missing_source_ids_sample": [],
+  "last_run_missing_metadata_count": 0,
+  "last_run_missing_metadata_ids_sample": [],
+  "commit_strategy": "one-accepted-submission-per-commit",
+  "commit_timestamp_source": "HackerRank created_at / created_at_epoch"
+}
