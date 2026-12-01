@@ -83,7 +83,7 @@ The workflow declares `permissions: contents: write` and uses the built-in `GITH
 
 ## 3. HackerRank
 
-HackerRank uses a cookie-authenticated importer because its submission endpoints are undocumented/internal. The workflow is manual-only until a live full-history dry run confirms the account and response shapes.
+HackerRank uses a cookie-authenticated importer because its submission endpoints are undocumented/internal. The workflow has a manual dry-run/import path plus a 03:00 UTC daily schedule. Scheduled runs no-op until the first real import writes its initialization marker.
 
 ### Add the account username
 
@@ -117,7 +117,7 @@ Never paste the cookie into chat, workflow inputs, source files, or logs. The wo
 2. Select **Run workflow** on `main`.
 3. Keep **Scan the complete history without creating commits** enabled for the first run.
 4. Confirm the log reports the expected account-owned records, contests, Accepted submissions, and number of new source files.
-5. Run it again with dry run disabled to import every missing Accepted submission.
+5. Run it again with dry run disabled to import every missing Accepted submission. This starts the initial backfill and arms the scheduled incremental runs.
 
 The importer scans the `master` Practice scope plus every contest in the account's participation history. It pages through each contest's submission list and checks the authenticated account ID before accepting a record. Each submission ID is stored at:
 
@@ -125,7 +125,7 @@ The importer scans the `master` Practice scope plus every contest in the account
 
 Each Accepted submission is committed separately using the original HackerRank submission timestamp when available. Existing IDs are skipped, existing files are never overwritten, and records missing source or metadata are retried on later runs. An interrupted backfill can safely be rerun.
 
-The current workflow has no schedule. Add a daily schedule only after a successful live import confirms complete pagination and correct ownership/source retrieval.
+After the initial import starts, the workflow runs daily at 03:00 UTC. Each run scans the available history, skips existing submission IDs, and fetches source only for missing IDs. The schedule is gated until a real import writes its initialization marker, so a workflow merged before you have reviewed the dry-run output will not write anything on its own.
 
 ## 4. Folder ownership
 
