@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only HackerRank API feasibility probe. Never writes solution files."""
 from __future__ import annotations
+
 import argparse
 import json
 import os
@@ -12,6 +13,7 @@ from urllib.request import Request, urlopen
 
 BASE = "https://www.hackerrank.com"
 USER_AGENT = "competitive-programming-archive/1.0 (+GitHub Actions read-only probe)"
+MAX_RECENT_CHALLENGE_PAGES = 25
 
 
 class ProbeError(RuntimeError):
@@ -38,18 +40,27 @@ class HackerRankClient:
                 payload = json.loads(response.read().decode("utf-8"))
         except HTTPError as exc:
             if exc.code in (401, 403):
-                raise ProbeError(f"Authentication/permission denied (HTTP {exc.code}) for {path}") from exc
+                raise ProbeError(
+                    f"Authentication/permission denied (HTTP {exc.code}) for {path}"
+                ) from exc
             raise ProbeError(f"HTTP {exc.code} for {path}") from exc
         except (URLError, TimeoutError, json.JSONDecodeError) as exc:
             raise ProbeError(f"Request failed for {path}: {type(exc).__name__}") from exc
         time.sleep(self.pause)
         return payload
 
-    def recent_challenges(self, username: str, page_limit: int = 3):
-        """Read the community-documented v2 recent-challenges cursor endpoint."""
+    def recent_challenges(
+        self, username: str, page_limit: int = MAX_RECENT_CHALLENGE_PAGES
+    ):
+        """Read the v2 recent-challenges cursor endpoint, failing on truncated scans."""
+        if not 1 <= page_limit <= MAX_RECENT_CHALLENGE_PAGES:
+            raise ValueError(
+                f"page_limit must be between 1 and {MAX_RECENT_CHALLENGE_PAGES}"
+            )
+
         path = f"/rest/hackers/{username}/recent_challenges"
         cursor, results, seen = None, [], set()
-        for _ in range(page_limit):
+        for page_number in range(1, page_limit + 1):
             params = {"limit": 100, "response_version": "v2"}
             if cursor:
                 params["cursor"] = cursor
@@ -57,8 +68,22 @@ class HackerRankClient:
             batch = extract_items(payload)
             results.extend(batch)
             next_cursor = find_cursor(payload)
-            if not next_cursor or next_cursor in seen or not batch:
-                break
+            if not next_cursor:
+                return results
+            if next_cursor in seen:
+                raise ProbeError(
+                    "Recent-challenges pagination returned a repeated cursor; "
+                    "history completeness cannot be confirmed."
+                )
+            if not batch:
+                raise ProbeError(
+                    "Recent-challenges pagination returned a cursor with an empty page."
+                )
+            if page_number == page_limit:
+                raise ProbeError(
+                    f"Recent-challenges scan exceeded the {page_limit}-page limit; "
+                    "history completeness cannot be confirmed."
+                )
             seen.add(next_cursor)
             cursor = next_cursor
         return results
@@ -84,7 +109,9 @@ class HackerRankClient:
                     return model
             except ProbeError as exc:
                 errors.append(str(exc))
-        raise ProbeError("No submission detail endpoint returned a record: " + "; ".join(errors))
+        raise ProbeError(
+            "No submission detail endpoint returned a record: " + "; ".join(errors)
+        )
 
 
 def extract_items(payload):
@@ -146,32 +173,51 @@ def summarize(username, challenges, client, max_challenges):
             unique[str(slug)] = item
 
     for slug, item in list(unique.items())[:max_challenges]:
-        sample = {"slug": slug, "title": first_value(item, "name", "title", "challenge_name")}
+        sample = {
+            "slug": slug,
+            "title": first_value(item, "name", "title", "challenge_name"),
+        }
         try:
             submissions = client.submissions(slug)
             report["submission_list_ok"] += 1
             sample["submission_count_returned"] = len(submissions)
             accepted = [
-                submission for submission in submissions
-                if str(first_value(submission, "status", "verdict", "result") or "").lower() == "accepted"
+                submission
+                for submission in submissions
+                if str(
+                    first_value(submission, "status", "verdict", "result") or ""
+                ).lower()
+                == "accepted"
             ]
             report["accepted_records"] += len(accepted)
             candidates = accepted or submissions[:1]
             if candidates:
-                submission_id = first_value(candidates[0], "id", "submission_id", "submissionId")
+                submission_id = first_value(
+                    candidates[0], "id", "submission_id", "submissionId"
+                )
                 if submission_id is not None:
                     detail = client.submission_detail(slug, str(submission_id))
                     report["submission_detail_ok"] += 1
-                    code = first_value(detail, "code", "source", "solution", "answer", "raw_code", "code_bytes")
+                    code = first_value(
+                        detail, "code", "source", "solution", "answer", "raw_code",
+                        "code_bytes"
+                    )
                     sample["detail_fields"] = sorted(detail.keys())
-                    sample["source_code_found"] = isinstance(code, str) and bool(code.strip())
+                    sample["source_code_found"] = (
+                        isinstance(code, str) and bool(code.strip())
+                    )
                     sample["language"] = (
                         first_value(detail, "language", "lang")
                         or first_value(candidates[0], "language", "lang")
                     )
                     sample["timestamp_available"] = bool(
-                        first_value(detail, "created_at", "createdAt", "timestamp", "time", "submitted_at")
-                        or first_value(candidates[0], "created_at", "createdAt", "timestamp", "time")
+                        first_value(
+                            detail, "created_at", "createdAt", "timestamp", "time",
+                            "submitted_at"
+                        )
+                        or first_value(
+                            candidates[0], "created_at", "createdAt", "timestamp", "time"
+                        )
                     )
                     if sample["source_code_found"]:
                         report["source_code_found"] += 1
@@ -190,31 +236,56 @@ def summarize(username, challenges, client, max_challenges):
     if report["submission_detail_ok"] == 0:
         report["limitations"].append("No submission detail record could be read.")
     if report["source_code_found"] == 0:
-        report["limitations"].append("No real source code was found; a full sync must not be enabled.")
+        report["limitations"].append(
+            "No real source code was found; a full sync must not be enabled."
+        )
     return report
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--username", default=os.getenv("HR_USERNAME"))
-    parser.add_argument("--max-challenges", type=int, default=10)
-    parser.add_argument("--page-limit", type=int, default=3)
+    parser.add_argument("--max-challenges", type=int, default=None)
+    parser.add_argument(
+        "--page-limit",
+        type=int,
+        default=MAX_RECENT_CHALLENGE_PAGES,
+    )
     args = parser.parse_args(argv)
+
+    raw_max_challenges = (
+        args.max_challenges
+        if args.max_challenges is not None
+        else os.getenv("HR_MAX_CHALLENGES", "10")
+    )
+    try:
+        max_challenges = int(raw_max_challenges)
+    except (TypeError, ValueError):
+        parser.error("HR_MAX_CHALLENGES/--max-challenges must be a positive integer.")
+    if max_challenges <= 0:
+        parser.error("HR_MAX_CHALLENGES/--max-challenges must be a positive integer.")
+    if not 1 <= args.page_limit <= MAX_RECENT_CHALLENGE_PAGES:
+        parser.error(
+            f"--page-limit must be between 1 and {MAX_RECENT_CHALLENGE_PAGES}."
+        )
+
     cookie = os.getenv("HR_COOKIE", "")
     if not args.username:
         parser.error("Set HR_USERNAME (repository Actions variable).")
     if not cookie:
-        parser.error("Set HR_COOKIE (repository Actions secret); never pass it on the command line.")
+        parser.error(
+            "Set HR_COOKIE (repository Actions secret); never pass it on the command line."
+        )
 
     client = HackerRankClient(cookie)
     try:
         challenges = client.recent_challenges(args.username, args.page_limit)
-        report = summarize(args.username, challenges, client, args.max_challenges)
+        report = summarize(args.username, challenges, client, max_challenges)
     except ProbeError as exc:
         report = {
             "username": args.username,
             "fatal_error": str(exc),
-            "limitations": ["Probe could not establish API access."],
+            "limitations": ["Probe could not establish complete API access."],
         }
     print(json.dumps(report, indent=2, ensure_ascii=False))
     return 0 if report.get("source_code_found", 0) else 2
