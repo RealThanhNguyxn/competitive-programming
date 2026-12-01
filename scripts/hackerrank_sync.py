@@ -359,7 +359,7 @@ def is_accepted_submission(record: dict[str, Any]) -> bool:
 
 def is_safe_submission_scope(record: dict[str, Any], requested_contest: str) -> bool:
     """Exclude mismatched contests and company/custom assessment submissions."""
-    actual_contest = first_value(record, "contest_slug", "contest")
+    actual_contest = first_value(record, "contest_slug")
     if actual_contest and str(actual_contest).casefold() != requested_contest.casefold():
         return False
 
