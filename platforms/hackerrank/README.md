@@ -1,30 +1,54 @@
 # HackerRank
 
-## Status: feasibility probe only
+## Status: manual full/incremental importer implemented; live verification pending
 
-A read-only, manually triggered GitHub Actions probe is available in **Actions → HackerRank API Feasibility Probe**. It does not write solutions, create commits, or change the platform status to active.
+The GitHub Actions workflow **HackerRank Daily Sync** is manually triggered while the authenticated endpoints are being verified. It supports a full initial backfill and idempotent incremental updates:
 
-### Required configuration
+- It scans Practice (`master`) plus the contests listed in the account's contest participation history.
+- It paginates each submission list until the API's reported total is reached.
+- It keeps only Accepted submissions belonging to the configured HackerRank account.
+- Each Accepted submission ID gets its own source file and timestamped Git commit.
+- Existing submission IDs are skipped. Existing files are never overwritten.
+- Missing source, timestamps, or required metadata are not marked as exported, so a later run retries them.
+- A manual **dry run** scans history and reports how many files are missing without writing to GitHub.
+
+The implementation uses HackerRank's observed, undocumented REST endpoints. The first live dry run must confirm that the account cookie and response shapes work before a real import is run. A scheduled trigger is intentionally not enabled until that verification is complete.
+
+## Required configuration
 
 In **Settings → Secrets and variables → Actions** add:
 
 | Type | Name | Value |
 |---|---|---|
-| Variable | `HR_USERNAME` | Exact HackerRank username |
-| Secret | `HR_COOKIE` | Authenticated HackerRank cookie header value from your own signed-in session |
+| Variable | `HR_USERNAME` | `thanhnguyxn` |
+| Secret | `HR_COOKIE` | Complete Cookie header value from your own signed-in HackerRank session |
 
-Never paste the cookie into chat, workflow inputs, source files, or logs. The workflow passes it only through the process environment. Use a fresh cookie if HackerRank returns HTTP 401/403; cookies expire and should be rotated if exposed.
+Do not paste the cookie into chat, workflow inputs, source files, or logs. It is passed only through the process environment. Refresh it if HackerRank returns HTTP 401/403; rotate it if exposed.
 
-### What the probe checks
+## First run
 
-1. Reads the community-documented `recent_challenges` endpoint with cursor pagination (bounded by the page limit).
-2. For up to the selected number of challenge slugs, reads the challenge submissions list.
-3. Attempts both known submission-detail endpoint forms.
-4. Reports whether real source code, language, and a timestamp are available.
-5. Runs without repository write permission and never archives or commits submission code.
+1. Open **Actions → HackerRank Daily Sync**.
+2. Select **Run workflow** on `main`.
+3. Keep **Scan the complete history without creating commits** enabled.
+4. Review the log for the discovered contests, account-owned records, Accepted count, and number of source files ready to import.
+5. Only after the dry run is correct, run the workflow again with dry run disabled to create the historical archive.
 
-The endpoint shapes are undocumented/internal and may change. A successful result proves access only for the sampled account and records; it does not prove complete historical coverage. A zero-source result exits non-zero. No placeholder source is ever generated.
+The first real import writes every missing Accepted submission. Later runs rescan the available history and only write submission IDs that are not already present in the repository tree. This makes an interrupted backfill safe to rerun.
 
-### Promotion criteria
+## Output layout
 
-Do not implement scheduled sync until a live run confirms: solved-challenge discovery, stable submission IDs, Accepted verdicts, real source code, language, usable original timestamps, and repeatable pagination. Then design a separate importer with durable deduplication and one-commit-per-Accepted-submission semantics.
+```text
+platforms/hackerrank/
+  master/<challenge-slug>/<submission-id>.<ext>
+  <contest-slug>/<challenge-slug>/<submission-id>.<ext>
+metadata/hackerrank-sync.json
+```
+
+Both the solution file and compact sync metadata are written atomically in the same commit. The Git author and committer dates use HackerRank's original `created_at` / `created_at_epoch` timestamp (UTC), where available.
+
+## Limitations
+
+- HackerRank's submission endpoints are undocumented/internal and may change without notice.
+- The importer refuses to write if pagination is incomplete, the account profile has no stable ID, or a submission's owner cannot be verified.
+- Submissions whose source code or original metadata cannot be retrieved are skipped and retried on a later run.
+- The current workflow has no schedule. Enable daily scheduling only after a successful live backfill and review of the imported files.
