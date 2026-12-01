@@ -587,6 +587,15 @@ def main() -> None:
     repo = github.get_repo(GITHUB_REPOSITORY)
     branch = repo.default_branch
     state = load_state(repo, branch)
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and not state.get("initialized"):
+        print(
+            "Scheduled run skipped: the initial full import has not been started. "
+            "Run HackerRank Daily Sync manually, review the dry run, then import."
+        )
+        return
+    initial_backfill = not bool(state.get("initialized"))
+    sync_mode = "initial-backfill" if initial_backfill else "incremental"
+    print(f"Sync mode: {sync_mode}")
     exported_ids, existing_paths = existing_submission_ids(repo, branch)
     print(f"Already archived submission IDs: {len(exported_ids)}")
 
@@ -671,6 +680,9 @@ def main() -> None:
             "schema_version": 1,
             "platform": "hackerrank",
             "username": HR_USERNAME,
+            "initialized": True,
+            "initial_backfill_started_at": state.get("initial_backfill_started_at") or started,
+            "sync_mode": sync_mode,
             "last_sync_utc": started,
             "last_scan_submission_count": len(all_records),
             "last_scan_accepted_count": len(accepted),
