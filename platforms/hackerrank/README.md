@@ -2,7 +2,7 @@
 
 ## Status: manual full/incremental importer implemented; live verification pending
 
-The GitHub Actions workflow **HackerRank Daily Sync** is manually triggered while the authenticated endpoints are being verified. It supports a full initial backfill and idempotent incremental updates:
+The GitHub Actions workflow **HackerRank Daily Sync** supports a full initial backfill and idempotent incremental updates. Manual runs default to dry-run; a daily schedule at 03:00 UTC becomes active after the first real import starts:
 
 - It scans Practice (`master`) plus the contests listed in the account's contest participation history.
 - It paginates each submission list until the API's reported total is reached.
@@ -12,7 +12,7 @@ The GitHub Actions workflow **HackerRank Daily Sync** is manually triggered whil
 - Missing source, timestamps, or required metadata are not marked as exported, so a later run retries them.
 - A manual **dry run** scans history and reports how many files are missing without writing to GitHub.
 
-The implementation uses HackerRank's observed, undocumented REST endpoints. The first live dry run must confirm that the account cookie and response shapes work before a real import is run. A scheduled trigger is intentionally not enabled until that verification is complete.
+The implementation uses HackerRank's observed, undocumented REST endpoints. The first live dry run must confirm that the account cookie and response shapes work before a real import is run. Scheduled runs safely no-op until the initial import writes its initialization marker.
 
 ## Required configuration
 
@@ -31,7 +31,7 @@ Do not paste the cookie into chat, workflow inputs, source files, or logs. It is
 2. Select **Run workflow** on `main`.
 3. Keep **Scan the complete history without creating commits** enabled.
 4. Review the log for the discovered contests, account-owned records, Accepted count, and number of source files ready to import.
-5. Only after the dry run is correct, run the workflow again with dry run disabled to create the historical archive.
+5. Only after the dry run is correct, run the workflow again with dry run disabled to create the historical archive. This starts the importer and activates the 03:00 UTC daily schedule; scheduled runs then perform incremental updates.
 
 The first real import writes every missing Accepted submission. Later runs rescan the available history and only write submission IDs that are not already present in the repository tree. This makes an interrupted backfill safe to rerun.
 
@@ -51,4 +51,4 @@ Both the solution file and compact sync metadata are written atomically in the s
 - HackerRank's submission endpoints are undocumented/internal and may change without notice.
 - The importer refuses to write if pagination is incomplete, the account profile has no stable ID, or a submission's owner cannot be verified.
 - Submissions whose source code or original metadata cannot be retrieved are skipped and retried on a later run.
-- The current workflow has no schedule. Enable daily scheduling only after a successful live backfill and review of the imported files.
+- The daily schedule begins after the first real import creates its initialization marker. It scans history again but downloads source only for submission IDs not already archived.
