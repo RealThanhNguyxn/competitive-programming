@@ -4,10 +4,10 @@ on:
   workflow_dispatch:
     inputs:
       max_challenges:
-        description: Maximum solved challenges to inspect
+        description: "Number of solved challenges to sample (for example, 10)"
         required: true
-        default: "10"
-        type: string
+        default: 10
+        type: number
 
 permissions:
   contents: read
@@ -33,4 +33,5 @@ jobs:
         env:
           HR_USERNAME: ${{ vars.HR_USERNAME }}
           HR_COOKIE: ${{ secrets.HR_COOKIE }}
-        run: python scripts/hackerrank_probe.py --max-challenges "${{ inputs.max_challenges }}"
+          HR_MAX_CHALLENGES: ${{ inputs.max_challenges }}
+        run: python scripts/hackerrank_probe.py
