@@ -22,7 +22,7 @@ from github import Auth, Github, GithubException, InputGitTreeElement
 from github.InputGitAuthor import InputGitAuthor
 
 BASE = "https://www.hackerrank.com"
-USER_AGENT = "competitive-programming-archive/1.0 (+read-only HackerRank API client)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 HR_USERNAME = os.getenv("HR_USERNAME", "").strip()
 HR_COOKIE = os.getenv("HR_COOKIE", "").strip()
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "").strip()
@@ -31,8 +31,10 @@ DRY_RUN = os.getenv("HR_DRY_RUN", "true").strip().lower() in {"1", "true", "yes"
 
 PLATFORM_DIR = "platforms/hackerrank"
 STATE_PATH = "metadata/hackerrank-sync.json"
-PAGE_SIZE = 1000
+PAGE_SIZE = 100
+SUBMISSION_PAGE_SIZE = 10
 MAX_PAGES_PER_ENDPOINT = 1000
+MAX_RECENT_CHALLENGE_PAGES = 25
 API_MIN_INTERVAL_SECONDS = 1.25
 GITHUB_MUTATION_INTERVAL_SECONDS = 7.3
 GITHUB_AUTHOR_NAME = "RealThanhNguyxnn"
@@ -84,11 +86,30 @@ class HackerRankClient:
         url = BASE + path
         if params:
             url += "?" + urlencode(params)
+        referer = BASE + "/"
+        if path.rstrip("/") == "/rest/contests/master/submissions":
+            referer = BASE + "/submissions/all"
+        else:
+            challenge_match = re.search(
+                r"/rest/contests/([^/]+)/challenges/([^/]+)/submissions/?$",
+                path,
+            )
+            if challenge_match:
+                contest_slug, challenge_slug = challenge_match.groups()
+                if contest_slug == "master":
+                    referer = f"{BASE}/challenges/{challenge_slug}/submissions"
+                else:
+                    referer = (
+                        f"{BASE}/contests/{contest_slug}/challenges/"
+                        f"{challenge_slug}/submissions"
+                    )
         request = Request(
             url,
             headers={
-                "Accept": "application/json, text/plain, */*",
+                "Accept": "application/json",
+                "Accept-Language": "en-GB,en;q=0.9",
                 "User-Agent": USER_AGENT,
+                "Referer": referer,
                 "Cookie": self.cookie,
             },
         )
@@ -243,7 +264,7 @@ class HackerRankClient:
         seen_slugs: set[str] = set()
         cursor: str | None = None
 
-        for _page_number in range(1, MAX_PAGES_PER_ENDPOINT + 1):
+        for _page_number in range(1, MAX_RECENT_CHALLENGE_PAGES + 1):
             params: dict[str, Any] = {"limit": 100, "response_version": "v2"}
             if cursor:
                 params["cursor"] = cursor
@@ -283,24 +304,22 @@ class HackerRankClient:
             cursor = next_cursor
 
         raise HackerRankError(
-            f"recent challenges exceeded {MAX_PAGES_PER_ENDPOINT} pages; "
+            f"recent challenges exceeded {MAX_RECENT_CHALLENGE_PAGES} pages; "
             "refusing an incomplete history."
         )
 
-    def challenges_for_contest(self, contest_slug: str) -> list[dict[str, Any]]:
-        return self.fetch_all_offset_pages(
-            f"/rest/contests/{quote(contest_slug, safe='')}/challenges",
-            f"challenges for contest {contest_slug}",
-            page_size=100,
-        )
+    def submissions_for_contest(self, contest_slug: str) -> list[dict[str, Any]]:
+        """Fetch the bulk submission history recorded by HackerRank's submissions page.
 
-    def submissions_for_challenge(
-        self, contest_slug: str, challenge_slug: str
-    ) -> list[dict[str, Any]]:
+        The master route was captured in a real HAR as
+        /rest/contests/master/submissions?offset=0&limit=10 (no trailing slash).
+        Other contest slugs use the same route shape but remain best-effort until
+        verified against that contest.
+        """
         return self.fetch_all_offset_pages(
-            f"/rest/contests/{quote(contest_slug, safe='')}/challenges/"
-            f"{quote(challenge_slug, safe='')}/submissions/",
-            f"submissions for {contest_slug}/{challenge_slug}",
+            f"/rest/contests/{quote(contest_slug, safe='')}/submissions",
+            f"bulk submissions for contest {contest_slug}",
+            page_size=SUBMISSION_PAGE_SIZE,
         )
 
     def submission_detail(
@@ -328,9 +347,58 @@ def first_value(record: Any, *keys: str) -> Any:
 
 
 def is_accepted_submission(record: dict[str, Any]) -> bool:
-    """Recognize the verdict field aliases seen across HackerRank responses."""
+    """Use the verdict string; status_code alone is not a reliable verdict."""
     status = first_value(record, "status", "verdict", "result")
-    return str(status or "").casefold() == "accepted"
+    if str(status or "").casefold() != "accepted":
+        return False
+    solved = record.get("solved")
+    if solved is not None:
+        return str(solved).strip().casefold() in {"1", "true", "yes"}
+    return True
+
+
+def is_safe_submission_scope(record: dict[str, Any], requested_contest: str) -> bool:
+    """Exclude mismatched contests and company/custom assessment submissions."""
+    actual_contest = first_value(record, "contest_slug", "contest")
+    if actual_contest and str(actual_contest).casefold() != requested_contest.casefold():
+        return False
+
+    company = record.get("company")
+    if company not in (None, "", False, {}):
+        return False
+
+    for key in ("custom", "is_custom"):
+        value = record.get(key)
+        if isinstance(value, str):
+            value = value.strip().casefold() in {"1", "true", "yes"}
+        if bool(value):
+            return False
+    return True
+
+
+def ensure_submission_discovery_is_consistent(
+    solved_challenges: int,
+    records_returned: int,
+    owned_records: int,
+    accepted_records: int,
+) -> None:
+    """Fail closed instead of initializing a sync after an implausible empty feed."""
+    if solved_challenges > 0 and records_returned == 0:
+        raise HackerRankError(
+            f"HackerRank reports {solved_challenges} solved challenges, but the "
+            "bulk submissions feed returned zero records. Refusing to mark the "
+            "initial import complete; verify the session and endpoint response."
+        )
+    if records_returned > 0 and owned_records == 0:
+        raise HackerRankError(
+            "The bulk submissions feed returned records, but none matched the "
+            "authenticated HackerRank account. Refusing to archive another user's submissions."
+        )
+    if solved_challenges > 0 and owned_records > 0 and accepted_records == 0:
+        raise HackerRankError(
+            "Solved challenge history exists, but the account submission feed "
+            "contains no Accepted records. Refusing to mark the initial import complete."
+        )
 
 
 def source_code_from_detail(detail: dict[str, Any]) -> str | None:
@@ -362,7 +430,7 @@ def extension_for(language: str) -> str:
         return ".cpp"
     if "c#" in value or "csharp" in value:
         return ".cs"
-    if "python" in value or value in {"py", "pypy"}:
+    if "python" in value or value in {"py", "pypy", "pypy3"}:
         return ".py"
     if "javascript" in value or value in {"js", "node"}:
         return ".js"
@@ -682,15 +750,21 @@ def main() -> None:
     repo = github.get_repo(GITHUB_REPOSITORY)
     branch = repo.default_branch
     state = load_state(repo, branch)
-    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and not state.get("initialized"):
+    exported_ids, existing_paths = existing_submission_ids(repo, branch)
+    previous_export_count = int(state.get("exported_submission_count") or 0)
+    has_verified_exports = bool(exported_ids) or previous_export_count > 0
+    initial_backfill = not bool(state.get("initialized")) or not has_verified_exports
+    sync_mode = "initial-backfill" if initial_backfill else "incremental"
+
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and initial_backfill:
         print(
-            "Scheduled run skipped: the initial full import has not been started. "
+            "Scheduled run skipped: no successful initial archive exists yet. "
             "Run HackerRank Daily Sync manually, review the dry run, then import."
         )
         return
-    initial_backfill = not bool(state.get("initialized"))
-    sync_mode = "initial-backfill" if initial_backfill else "incremental"
+
     print(f"Sync mode: {sync_mode}")
+    print(f"Already archived submission IDs: {len(exported_ids)}")
 
     client = HackerRankClient(HR_COOKIE)
     profile = client.profile(HR_USERNAME)
@@ -704,77 +778,88 @@ def main() -> None:
             contest_names[str(slug)] = str(first_value(item, "name", "contest_name") or slug)
 
     print(f"Contest scopes discovered: {len(contest_names)}")
-
-    # Practice history is user-scoped. A contest-wide /submissions/ feed is not
-    # the same API as the per-challenge endpoint and returned empty pages in the
-    # live account run. Use the complete recent_challenges cursor history to
-    # discover solved practice challenges, then enumerate their submissions.
-    challenge_scopes: dict[str, dict[str, dict[str, Any]]] = {"master": {}}
     practice_history = client.recent_challenges(HR_USERNAME)
-    for item in practice_history:
-        slug = first_value(item, "ch_slug", "challenge_slug", "slug")
-        if slug:
-            challenge_scopes["master"][str(slug)] = item
-    print(f"Practice challenges discovered: {len(challenge_scopes['master'])}")
-
-    # Other participated contests do not appear in the master practice history.
-    # Discover their challenge slugs first, then query each challenge's own
-    # submissions endpoint.
-    for contest_slug in contest_names:
-        if contest_slug == "master":
-            continue
-        contest_challenges = client.challenges_for_contest(contest_slug)
-        challenge_map: dict[str, dict[str, Any]] = {}
-        for challenge in contest_challenges:
-            slug = first_value(challenge, "slug", "challenge_slug", "ch_slug")
-            if slug:
-                challenge_map[str(slug)] = challenge
-        challenge_scopes[contest_slug] = challenge_map
-        print(f"Contest {contest_slug}: {len(challenge_map)} challenges discovered")
+    solved_challenges = len({
+        str(first_value(item, "ch_slug", "challenge_slug", "slug"))
+        for item in practice_history
+        if first_value(item, "ch_slug", "challenge_slug", "slug")
+    })
+    print(f"Practice challenges discovered: {solved_challenges}")
 
     all_records: dict[str, tuple[str, dict[str, Any]]] = {}
-    for contest_slug, challenge_map in challenge_scopes.items():
-        for challenge_slug, challenge_meta in challenge_map.items():
-            records = client.submissions_for_challenge(contest_slug, challenge_slug)
-            owned = 0
-            for record in records:
-                if not submission_identity(record, hacker_id, HR_USERNAME):
-                    continue
-                owned += 1
-                submission_id = first_value(record, "id", "submission_id", "submissionId")
-                if submission_id is None:
-                    raise HackerRankError(
-                        f"{contest_slug}/{challenge_slug} returned an owned submission without an ID."
-                    )
+    raw_records_returned = 0
+    owned_records = 0
+    safe_records = 0
+    unavailable_contests: list[str] = []
 
-                normalized = dict(record)
-                challenge_data = normalized.get("challenge")
-                if not isinstance(challenge_data, dict):
-                    challenge_data = {}
-                challenge_data.setdefault("slug", challenge_slug)
-                challenge_name = first_value(
-                    challenge_meta, "name", "challenge_name", "title"
-                )
-                if challenge_name:
-                    challenge_data.setdefault("name", challenge_name)
-                normalized["challenge"] = challenge_data
-                all_records[str(submission_id)] = (contest_slug, normalized)
-
+    for contest_slug in contest_names:
+        try:
+            records = client.submissions_for_contest(contest_slug)
+        except HackerRankError as exc:
+            if contest_slug == "master":
+                raise
+            unavailable_contests.append(contest_slug)
             print(
-                f"  {contest_slug}/{challenge_slug}: "
-                f"records returned {len(records)}; owned records {owned}"
+                f"WARNING: bulk submissions unavailable for contest "
+                f"{contest_slug}; skipping this unverified scope: {exc}"
             )
+            continue
+
+        raw_records_returned += len(records)
+        contest_owned = 0
+        contest_safe = 0
+        for record in records:
+            if not submission_identity(record, hacker_id, HR_USERNAME):
+                continue
+            owned_records += 1
+            contest_owned += 1
+            if not is_safe_submission_scope(record, contest_slug):
+                continue
+            safe_records += 1
+            contest_safe += 1
+
+            submission_id = first_value(record, "id", "submission_id", "submissionId")
+            if submission_id is None:
+                raise HackerRankError(
+                    f"{contest_slug} returned an owned submission without an ID."
+                )
+
+            normalized = dict(record)
+            normalized["id"] = str(submission_id)
+            challenge = normalized.get("challenge")
+            if not isinstance(challenge, dict):
+                challenge = {}
+            challenge_slug = (
+                first_value(challenge, "slug", "challenge_slug")
+                or first_value(normalized, "challenge_slug", "slug")
+            )
+            challenge_name = first_value(challenge, "name", "title") or first_value(
+                normalized, "name", "title"
+            )
+            if challenge_slug:
+                challenge.setdefault("slug", str(challenge_slug))
+            if challenge_name:
+                challenge.setdefault("name", str(challenge_name))
+            normalized["challenge"] = challenge
+            all_records[str(submission_id)] = (contest_slug, normalized)
+
+        print(
+            f"  {contest_slug}: raw records {len(records)}; "
+            f"account-owned {contest_owned}; in-scope {contest_safe}"
+        )
 
     accepted = [
         (submission_id, contest_slug, record)
         for submission_id, (contest_slug, record) in all_records.items()
         if is_accepted_submission(record)
     ]
+    ensure_submission_discovery_is_consistent(
+        solved_challenges, raw_records_returned, safe_records, len(accepted)
+    )
     print(f"Account submissions discovered: {len(all_records)}")
     print(f"Accepted submissions discovered: {len(accepted)}")
-
-    exported_ids, existing_paths = existing_submission_ids(repo, branch)
-    print(f"Already archived submission IDs: {len(exported_ids)}")
+    if unavailable_contests:
+        print("Unverified contest scopes skipped: " + ", ".join(unavailable_contests))
 
     pending: list[tuple[str, str, str, dict[str, Any], str]] = []
     missing_source: list[str] = []
@@ -813,6 +898,11 @@ def main() -> None:
                 raise HackerRankError(
                     f"Submission detail ID mismatch for {submission_id}."
                 )
+            if not is_safe_submission_scope(detail, contest_slug):
+                print(
+                    f"WARNING: skipping out-of-scope assessment submission {submission_id}."
+                )
+                continue
             detail_status = first_value(detail, "status", "verdict", "result")
             if detail_status is not None and not is_accepted_submission(detail):
                 raise HackerRankError(
