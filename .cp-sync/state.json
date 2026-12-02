@@ -14116,6 +14116,17 @@
         ],
         "submitted_at": "2026-12-02T17:38:51+00:00"
       },
+      "488050495": {
+        "id": "488050495",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/arthur-and-coprimes/488050495.py",
+        "rank": [
+          1796233212.0,
+          488050495,
+          "488050495"
+        ],
+        "submitted_at": "2026-12-02T17:40:12+00:00"
+      },
       "488050551": {
         "id": "488050551",
         "judge": "hackerrank",
