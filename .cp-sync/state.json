@@ -14446,6 +14446,17 @@
         ],
         "submitted_at": "2026-12-02T18:37:40+00:00"
       },
+      "488053196": {
+        "id": "488053196",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/coprime-power-sum/488053196.cpp",
+        "rank": [
+          1796237033.0,
+          488053196,
+          "488053196"
+        ],
+        "submitted_at": "2026-12-02T18:43:53+00:00"
+      },
       "488054526": {
         "id": "488054526",
         "judge": "hackerrank",
