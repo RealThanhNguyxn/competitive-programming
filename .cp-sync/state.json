@@ -13907,6 +13907,17 @@
         ],
         "submitted_at": "2026-12-02T17:09:31+00:00"
       },
+      "488048716": {
+        "id": "488048716",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/breaking-sticks/488048716.py",
+        "rank": [
+          1796231407.0,
+          488048716,
+          "488048716"
+        ],
+        "submitted_at": "2026-12-02T17:10:07+00:00"
+      },
       "488048749": {
         "id": "488048749",
         "judge": "hackerrank",
