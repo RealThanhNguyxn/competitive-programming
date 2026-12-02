@@ -36,6 +36,7 @@ SUBMISSION_PAGE_SIZE = 10
 MAX_PAGES_PER_ENDPOINT = 1000
 API_MIN_INTERVAL_SECONDS = 1.25
 GITHUB_MUTATION_INTERVAL_SECONDS = 7.3
+GITHUB_TRANSIENT_STATUSES = {408, 425, 500, 502, 503, 504}
 GITHUB_AUTHOR_NAME = "RealThanhNguyxnn"
 GITHUB_AUTHOR_EMAIL = "274720769+RealThanhNguyxn@users.noreply.github.com"
 GITHUB_COMMITTER_NAME = "github-actions[bot]"
@@ -641,9 +642,12 @@ def wait_for_github_mutation_slot() -> None:
     _last_github_mutation_at = time.monotonic()
 
 
-def github_retry_delay(error: GithubException) -> float | None:
-    if error.status not in (403, 429):
+def github_retry_delay(error: GithubException, attempt: int = 1) -> float | None:
+    """Return a bounded retry delay for rate limits and transient GitHub failures."""
+    status = error.status
+    if status not in (403, 429) and status not in GITHUB_TRANSIENT_STATUSES:
         return None
+
     headers = getattr(error, "headers", {}) or {}
     retry_after = headers.get("Retry-After")
     if retry_after:
@@ -651,15 +655,34 @@ def github_retry_delay(error: GithubException) -> float | None:
             return max(1.0, float(retry_after))
         except (TypeError, ValueError):
             pass
-    reset = headers.get("X-RateLimit-Reset")
-    if reset:
-        try:
-            return max(1.0, float(reset) - time.time() + 1.0)
-        except (TypeError, ValueError):
-            pass
-    if "rate limit" in str(error).casefold():
-        return 60.0
-    return None
+
+    if status in (403, 429):
+        reset = headers.get("X-RateLimit-Reset")
+        if reset:
+            try:
+                return max(1.0, float(reset) - time.time() + 1.0)
+            except (TypeError, ValueError):
+                pass
+        if "rate limit" in str(error).casefold():
+            return 60.0
+        return None
+
+    # GitHub occasionally returns transient 5xx/timeout responses for ref updates.
+    # Exponential backoff gives the API time to recover without stalling forever.
+    return min(60.0, 5.0 * (2 ** max(0, attempt - 1)))
+
+
+def branch_head_matches(repo: Any, branch: str, expected_sha: str) -> bool:
+    """Check whether a ref update succeeded even though GitHub returned a 5xx."""
+    try:
+        current_ref = repo.get_git_ref(f"heads/{branch}")
+    except GithubException as exc:
+        print(
+            "Could not verify the branch after a transient GitHub response "
+            f"(HTTP {exc.status}); the same commit will be retried."
+        )
+        return False
+    return current_ref.object.sha == expected_sha
 
 
 def get_branch_parent(repo: Any, branch: str) -> tuple[Any, Any]:
@@ -669,7 +692,7 @@ def get_branch_parent(repo: Any, branch: str) -> tuple[Any, Any]:
             parent = repo.get_git_commit(ref.object.sha)
             return ref, parent
         except GithubException as exc:
-            delay = github_retry_delay(exc)
+            delay = github_retry_delay(exc, attempt)
             if delay is None or attempt == 5:
                 raise
             print(f"GitHub rate limit; waiting {delay:.0f}s ({attempt}/5)...")
@@ -682,6 +705,7 @@ def commit_sync_state(repo: Any, branch: str, state: dict[str, Any]) -> Any:
     ref, parent = get_branch_parent(repo, branch)
     payload = json.dumps(state, ensure_ascii=False, indent=2) + "\n"
     for attempt in range(1, 6):
+        commit = None
         try:
             entry = InputGitTreeElement(
                 path=STATE_PATH,
@@ -701,11 +725,24 @@ def commit_sync_state(repo: Any, branch: str, state: dict[str, Any]) -> Any:
             ref.edit(commit.sha)
             return commit
         except GithubException as exc:
-            delay = github_retry_delay(exc)
-            if delay is not None and attempt < 5:
-                print(f"GitHub rate limit; waiting {delay:.0f}s before retry...")
-                time.sleep(delay)
-                continue
+            delay = github_retry_delay(exc, attempt)
+            if delay is not None:
+                message = "rate limit" if exc.status in (403, 429) else f"HTTP {exc.status}"
+                if attempt < 5:
+                    print(
+                        f"GitHub {message}; waiting {delay:.0f}s before retry "
+                        f"({attempt}/5)..."
+                    )
+                    time.sleep(delay)
+                if (
+                    exc.status in GITHUB_TRANSIENT_STATUSES
+                    and commit is not None
+                    and branch_head_matches(repo, branch, commit.sha)
+                ):
+                    print("GitHub confirmed the initialization commit despite the transient response.")
+                    return commit
+                if attempt < 5:
+                    continue
             if exc.status in (409, 422) and attempt < 5:
                 print("Default branch moved; refreshing its parent and retrying...")
                 time.sleep(attempt * 2)
@@ -735,6 +772,7 @@ def commit_submission(
         STATE_PATH: json.dumps(state, ensure_ascii=False, indent=2) + "\n",
     }
     for attempt in range(1, 6):
+        commit = None
         try:
             tree_entries = [
                 InputGitTreeElement(
@@ -759,11 +797,33 @@ def commit_submission(
             ref.edit(commit.sha)
             return commit
         except GithubException as exc:
-            delay = github_retry_delay(exc)
-            if delay is not None and attempt < 5:
-                print(f"GitHub rate limit; waiting {delay:.0f}s before retry...")
-                time.sleep(delay)
-                continue
+            delay = github_retry_delay(exc, attempt)
+            if delay is not None:
+                message = "rate limit" if exc.status in (403, 429) else f"HTTP {exc.status}"
+                if attempt < 5:
+                    print(
+                        f"GitHub {message}; waiting {delay:.0f}s before retry "
+                        f"({attempt}/5)..."
+                    )
+                    time.sleep(delay)
+
+                # A PATCH /git/refs request can succeed on GitHub even when its
+                # response is a transient 5xx. Confirm the target before replaying
+                # the commit so we do not create a duplicate commit on the next run.
+                if (
+                    exc.status in GITHUB_TRANSIENT_STATUSES
+                    and commit is not None
+                    and branch_head_matches(repo, repo.default_branch, commit.sha)
+                ):
+                    print(
+                        "GitHub confirmed submission "
+                        f"{first_value(submission, 'id', 'submission_id')} "
+                        "was committed despite the transient response."
+                    )
+                    return commit
+
+                if attempt < 5:
+                    continue
             if exc.status in (409, 422) and attempt < 5:
                 print("Default branch moved; refreshing its parent and retrying...")
                 time.sleep(attempt * 2)
