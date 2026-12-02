@@ -14237,6 +14237,17 @@
         ],
         "submitted_at": "2026-12-02T17:52:23+00:00"
       },
+      "488051119": {
+        "id": "488051119",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/chandrima-and-xor/488051119.py",
+        "rank": [
+          1796234009.0,
+          488051119,
+          "488051119"
+        ],
+        "submitted_at": "2026-12-02T17:53:29+00:00"
+      },
       "488051269": {
         "id": "488051269",
         "judge": "hackerrank",
