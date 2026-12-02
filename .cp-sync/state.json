@@ -13544,6 +13544,17 @@
         ],
         "submitted_at": "2026-12-02T16:43:30+00:00"
       },
+      "488047125": {
+        "id": "488047125",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/diwali-lights/488047125.py",
+        "rank": [
+          1796229846.0,
+          488047125,
+          "488047125"
+        ],
+        "submitted_at": "2026-12-02T16:44:06+00:00"
+      },
       "488047180": {
         "id": "488047180",
         "judge": "hackerrank",
