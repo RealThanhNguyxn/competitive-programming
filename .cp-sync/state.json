@@ -11949,6 +11949,17 @@
         ],
         "submitted_at": "2026-12-02T05:32:52+00:00"
       },
+      "488008109": {
+        "id": "488008109",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/the-strange-function/488008109.cpp",
+        "rank": [
+          1796189651.0,
+          488008109,
+          "488008109"
+        ],
+        "submitted_at": "2026-12-02T05:34:11+00:00"
+      },
       "488008172": {
         "id": "488008172",
         "judge": "hackerrank",
@@ -16622,6 +16633,18 @@
       "[\"master\", \"487999227\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050642
+      },
+      "[\"master\", \"488000067\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050654
+      },
+      "[\"master\", \"488002032\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050660
+      },
+      "[\"master\", \"488005582\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050666
       }
     }
   },
