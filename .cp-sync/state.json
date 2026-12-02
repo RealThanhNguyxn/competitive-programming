@@ -13423,6 +13423,17 @@
         ],
         "submitted_at": "2026-12-02T16:37:04+00:00"
       },
+      "488046744": {
+        "id": "488046744",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/lowest-triangle/488046744.py",
+        "rank": [
+          1796229467.0,
+          488046744,
+          "488046744"
+        ],
+        "submitted_at": "2026-12-02T16:37:47+00:00"
+      },
       "488046786": {
         "id": "488046786",
         "judge": "hackerrank",
@@ -16645,6 +16656,30 @@
       "[\"master\", \"488005582\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050666
+      },
+      "[\"master\", \"488013491\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050679
+      },
+      "[\"master\", \"488020478\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050685
+      },
+      "[\"master\", \"488020707\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050691
+      },
+      "[\"master\", \"488020807\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050697
+      },
+      "[\"master\", \"488024577\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050703
+      },
+      "[\"master\", \"488032232\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050709
       }
     }
   },
