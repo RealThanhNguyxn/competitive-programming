@@ -11234,6 +11234,17 @@
         ],
         "submitted_at": "2026-12-02T00:31:24+00:00"
       },
+      "487999617": {
+        "id": "487999617",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/liars/487999617.cpp",
+        "rank": [
+          1796171641.0,
+          487999617,
+          "487999617"
+        ],
+        "submitted_at": "2026-12-02T00:34:01+00:00"
+      },
       "487999687": {
         "id": "487999687",
         "judge": "hackerrank",
@@ -16603,6 +16614,14 @@
       "[\"master\", \"487994814\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050621
+      },
+      "[\"master\", \"487998240\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050635
+      },
+      "[\"master\", \"487999227\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050642
       }
     }
   },
