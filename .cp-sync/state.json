@@ -13863,6 +13863,17 @@
         ],
         "submitted_at": "2026-12-02T17:07:08+00:00"
       },
+      "488048581": {
+        "id": "488048581",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/akhil-and-gf/488048581.py",
+        "rank": [
+          1796231260.0,
+          488048581,
+          "488048581"
+        ],
+        "submitted_at": "2026-12-02T17:07:40+00:00"
+      },
       "488048620": {
         "id": "488048620",
         "judge": "hackerrank",
@@ -16713,6 +16724,10 @@
       "[\"master\", \"488032232\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050709
+      },
+      "[\"master\", \"488048455\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050743
       }
     }
   },
