@@ -8,7 +8,7 @@ A single GitHub repository for solutions solved on coding platforms. Synchroniza
 |---|---|---|
 | [LeetCode](https://leetcode.com/) | Active | Daily historical + incremental sync |
 | [Codeforces](https://codeforces.com/) | Active | Daily historical + incremental sync |
-| [HackerRank](https://www.hackerrank.com/) | Planned | Cloud adapter not implemented yet |
+| [HackerRank](https://www.hackerrank.com/) | Implemented (verification pending) | Cookie-authenticated full/incremental importer |
 
 ## Repository layout
 
@@ -18,7 +18,7 @@ A single GitHub repository for solutions solved on coding platforms. Synchroniza
 │   ├── leetcode/       # Managed by LeetCode Sync
 │   ├── codeforces/     # Managed by Codeforces sync
 │   │   └── contests/
-│   └── hackerrank/     # Reserved for a future cloud adapter
+│   └── hackerrank/     # Managed by HackerRank Sync
 ├── metadata/
 │   └── codeforces-sync.json
 ├── scripts/
@@ -38,6 +38,7 @@ A single GitHub repository for solutions solved on coding platforms. Synchroniza
 |---|---:|---|
 | LeetCode Daily Sync | 00:05 | Sync Accepted solutions |
 | Codeforces Daily Sync | 01:30 | Import Accepted submissions and source code |
+| HackerRank Daily Sync | 03:00 | Import Accepted submissions after initial archive is started |
 
 Both workflows also support manual runs from the **Actions** tab. The workflows share a concurrency group so they do not write to the default branch at the same time.
 
@@ -94,4 +95,4 @@ For Codeforces, configure its two secrets and handle variable before starting th
 - The Codeforces API limits requests to one call per two seconds; the importer respects that limit.
 - GitHub writes are paced because each individual submission requires its own Git commit.
 - GitHub Actions schedules can start a little later than the exact cron minute.
-- HackerRank is intentionally marked as planned; this repository does not claim to sync it yet.
+- HackerRank uses observed, undocumented community REST endpoints; live behavior remains subject to upstream changes.
