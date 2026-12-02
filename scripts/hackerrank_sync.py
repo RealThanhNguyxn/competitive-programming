@@ -841,9 +841,16 @@ def main() -> None:
             f"ownership-verified submissions feed: {exc}"
         )
     if solved_challenges is None:
-        print("Practice challenge probe: inconclusive (first page empty with more pages).")
+        print(
+            "Practice challenge probe: unavailable or inconclusive; "
+            "the submissions feed will be validated independently."
+        )
     else:
-        suffix = " (more history exists; intentionally not paginated)" if practice_history_has_more else ""
+        suffix = (
+            " (more history exists; intentionally not paginated)"
+            if practice_history_has_more
+            else ""
+        )
         print(
             f"Practice challenges observed on first page: {solved_challenges}{suffix}"
         )
