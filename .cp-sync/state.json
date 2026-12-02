@@ -14732,6 +14732,17 @@
         ],
         "submitted_at": "2026-12-02T21:55:34+00:00"
       },
+      "488057229": {
+        "id": "488057229",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/itertools-permutations/488057229.py",
+        "rank": [
+          1796248594.0,
+          488057229,
+          "488057229"
+        ],
+        "submitted_at": "2026-12-02T21:56:34+00:00"
+      },
       "488058183": {
         "id": "488058183",
         "judge": "hackerrank",
