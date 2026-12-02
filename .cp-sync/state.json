@@ -14325,6 +14325,17 @@
         ],
         "submitted_at": "2026-12-02T18:25:50+00:00"
       },
+      "488052636": {
+        "id": "488052636",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/ajob-subsequence/488052636.py",
+        "rank": [
+          1796236004.0,
+          488052636,
+          "488052636"
+        ],
+        "submitted_at": "2026-12-02T18:26:44+00:00"
+      },
       "488052679": {
         "id": "488052679",
         "judge": "hackerrank",
@@ -16772,6 +16783,10 @@
       "[\"master\", \"488048455\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050743
+      },
+      "[\"master\", \"488051218\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050785
       }
     }
   },
