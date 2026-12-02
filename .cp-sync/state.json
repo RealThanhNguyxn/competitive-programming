@@ -13753,6 +13753,17 @@
         ],
         "submitted_at": "2026-12-02T16:59:24+00:00"
       },
+      "488048120": {
+        "id": "488048120",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/identify-smith-numbers/488048120.py",
+        "rank": [
+          1796230793.0,
+          488048120,
+          "488048120"
+        ],
+        "submitted_at": "2026-12-02T16:59:53+00:00"
+      },
       "488048150": {
         "id": "488048150",
         "judge": "hackerrank",
