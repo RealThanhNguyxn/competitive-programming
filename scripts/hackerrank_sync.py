@@ -34,7 +34,6 @@ STATE_PATH = "metadata/hackerrank-sync.json"
 PAGE_SIZE = 100
 SUBMISSION_PAGE_SIZE = 10
 MAX_PAGES_PER_ENDPOINT = 1000
-MAX_RECENT_CHALLENGE_PAGES = 25
 API_MIN_INTERVAL_SECONDS = 1.25
 GITHUB_MUTATION_INTERVAL_SECONDS = 7.3
 GITHUB_AUTHOR_NAME = "RealThanhNguyxnn"
@@ -302,57 +301,38 @@ class HackerRankClient:
             "contest participation",
         )
 
-    def recent_challenges(self, username: str) -> list[dict[str, Any]]:
-        """Read the complete solved-challenge history using cursor pagination."""
+    def recent_challenges_probe(self, username: str) -> tuple[int | None, bool]:
+        """Probe one page only; the full solved-history feed is not needed for archiving.
+
+        The observed community endpoint can expose a long cursor history. Draining it
+        on every import adds many upstream calls, while this importer only uses it as
+        a non-empty sanity signal. The offset-paginated submissions feed is authoritative.
+        """
         path = f"/rest/hackers/{quote(username, safe='')}/recent_challenges"
-        collected: list[dict[str, Any]] = []
-        seen_cursors: set[str] = set()
-        seen_slugs: set[str] = set()
-        cursor: str | None = None
+        payload = self.get_json(path, {"limit": 100, "response_version": "v2"})
+        if not isinstance(payload, dict):
+            raise HackerRankError("recent challenges returned a non-object response.")
 
-        for _page_number in range(1, MAX_RECENT_CHALLENGE_PAGES + 1):
-            params: dict[str, Any] = {"limit": 100, "response_version": "v2"}
-            if cursor:
-                params["cursor"] = cursor
-            payload = self.get_json(path, params)
-            if not isinstance(payload, dict):
-                raise HackerRankError("recent challenges returned a non-object response.")
-            models = payload.get("models")
-            if not isinstance(models, list) or any(not isinstance(item, dict) for item in models):
-                raise HackerRankError("recent challenges response has no valid models array.")
+        models = payload.get("models")
+        if not isinstance(models, list) or any(not isinstance(item, dict) for item in models):
+            raise HackerRankError("recent challenges response has no valid models array.")
 
-            for item in models:
-                slug = first_value(item, "ch_slug", "challenge_slug", "slug")
-                if slug:
-                    normalized_slug = str(slug)
-                    if normalized_slug in seen_slugs:
-                        continue
-                    seen_slugs.add(normalized_slug)
-                collected.append(item)
+        next_cursor = first_value(payload, "cursor", "next_cursor", "nextCursor")
+        has_more = bool(next_cursor) or payload.get("last_page") is False
+        if not models and has_more:
+            # An empty first page with a cursor is not evidence that the account solved
+            # nothing; leave the signal unknown and rely on the submissions feed.
+            return None, True
 
-            if payload.get("last_page") is True:
-                return collected
-
-            next_cursor = first_value(payload, "cursor", "next_cursor", "nextCursor")
-            if not next_cursor:
-                if payload.get("last_page") is False:
-                    raise HackerRankError(
-                        "recent challenges reported more pages but omitted its cursor."
-                    )
-                return collected
-
-            next_cursor = str(next_cursor)
-            if next_cursor in seen_cursors or next_cursor == cursor:
-                raise HackerRankError(
-                    "recent challenges repeated a cursor; refusing an incomplete history."
-                )
-            seen_cursors.add(next_cursor)
-            cursor = next_cursor
-
-        raise HackerRankError(
-            f"recent challenges exceeded {MAX_RECENT_CHALLENGE_PAGES} pages; "
-            "refusing an incomplete history."
-        )
+        slugs = {
+            str(slug)
+            for item in models
+            if (slug := first_value(item, "ch_slug", "challenge_slug", "slug"))
+        }
+        # Some response versions omit slugs. A non-empty models page is still a
+        # positive signal, but a complete exact count is deliberately not claimed.
+        observed = len(slugs) if slugs else len(models)
+        return observed, has_more
 
     def submissions_for_contest(self, contest_slug: str) -> list[dict[str, Any]]:
         """Fetch the bulk submission history recorded by HackerRank's submissions page.
@@ -423,27 +403,32 @@ def is_safe_submission_scope(record: dict[str, Any], requested_contest: str) -> 
 
 
 def ensure_submission_discovery_is_consistent(
-    solved_challenges: int,
+    solved_challenges: int | None,
     records_returned: int,
     owned_records: int,
     accepted_records: int,
 ) -> None:
-    """Fail closed instead of initializing a sync after an implausible empty feed."""
-    if solved_challenges > 0 and records_returned == 0:
-        raise HackerRankError(
-            f"HackerRank reports {solved_challenges} solved challenges, but the "
-            "bulk submissions feed returned zero records. HackerRank returns HTTP 200 "
-            "with an empty list instead of 401 when '_hrank_session' is expired, "
-            "invalidated, or belongs to a different account. Refresh HR_COOKIE from "
-            "a signed-in browser session (DevTools -> Application -> Cookies -> "
-            "'_hrank_session') and re-run."
-        )
+    """Fail closed when the submission feed cannot be validated as an archive source."""
     if records_returned > 0 and owned_records == 0:
         raise HackerRankError(
             "The bulk submissions feed returned records, but none matched the "
             "authenticated HackerRank account. Refusing to archive another user's submissions."
         )
-    if solved_challenges > 0 and owned_records > 0 and accepted_records == 0:
+    if solved_challenges is None and accepted_records == 0:
+        raise HackerRankError(
+            "The optional Practice-history probe was unavailable or incomplete, and "
+            "the bulk feed contained no Accepted submissions. Refusing to initialize "
+            "an unverified empty archive; rerun after the endpoints are available."
+        )
+    if solved_challenges is not None and solved_challenges > 0 and records_returned == 0:
+        raise HackerRankError(
+            f"HackerRank reports at least {solved_challenges} solved challenges on the "
+            "first Practice-history page, but the bulk submissions feed returned zero "
+            "records. HackerRank may return HTTP 200 with an empty list when "
+            "'_hrank_session' is expired, invalidated, or belongs to another account. "
+            "Refresh HR_COOKIE from a signed-in browser session and re-run."
+        )
+    if solved_challenges is not None and solved_challenges > 0 and accepted_records == 0:
         raise HackerRankError(
             "Solved challenge history exists, but the account submission feed "
             "contains no Accepted records. Refusing to mark the initial import complete."
@@ -842,13 +827,26 @@ def main() -> None:
             contest_names[str(slug)] = str(first_value(item, "name", "contest_name") or slug)
 
     print(f"Contest scopes discovered: {len(contest_names)}")
-    practice_history = client.recent_challenges(HR_USERNAME)
-    solved_challenges = len({
-        str(first_value(item, "ch_slug", "challenge_slug", "slug"))
-        for item in practice_history
-        if first_value(item, "ch_slug", "challenge_slug", "slug")
-    })
-    print(f"Practice challenges discovered: {solved_challenges}")
+    try:
+        solved_challenges, practice_history_has_more = client.recent_challenges_probe(
+            HR_USERNAME
+        )
+    except HackerRankError as exc:
+        # This endpoint is a sanity signal only. The per-account, offset-paginated
+        # submissions feed remains the source of truth for the archive.
+        solved_challenges = None
+        practice_history_has_more = False
+        print(
+            "WARNING: Practice-history probe unavailable; continuing with the "
+            f"ownership-verified submissions feed: {exc}"
+        )
+    if solved_challenges is None:
+        print("Practice challenge probe: inconclusive (first page empty with more pages).")
+    else:
+        suffix = " (more history exists; intentionally not paginated)" if practice_history_has_more else ""
+        print(
+            f"Practice challenges observed on first page: {solved_challenges}{suffix}"
+        )
 
     all_records: dict[str, tuple[str, dict[str, Any]]] = {}
     raw_records_returned = 0
