@@ -14028,6 +14028,17 @@
         ],
         "submitted_at": "2026-12-02T17:23:06+00:00"
       },
+      "488049590": {
+        "id": "488049590",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/binomial-coefficients/488049590.py",
+        "rank": [
+          1796232219.0,
+          488049590,
+          "488049590"
+        ],
+        "submitted_at": "2026-12-02T17:23:39+00:00"
+      },
       "488049653": {
         "id": "488049653",
         "judge": "hackerrank",
