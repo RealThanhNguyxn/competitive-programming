@@ -4,7 +4,7 @@
 
 The GitHub Actions workflow **HackerRank Daily Sync** supports a full initial backfill and idempotent incremental updates. Manual runs default to dry-run; a daily schedule at 03:00 UTC becomes active after the first real import starts:
 
-- It uses cursor-paginated `recent_challenges` as a sanity check for solved Practice challenge history.
+- It probes only the first `recent_challenges` page as an optional sanity check; it deliberately does not drain the potentially long cursor history. The offset-paginated submissions feed, account-ownership checks, and per-submission detail requests are the archive source of truth.
 - It fetches the observed bulk submissions history at `/rest/contests/master/submissions` with `offset` pagination (`limit=10`), filters records by the authenticated account's `hacker_id`, then fetches real source only for missing Accepted submission IDs.
 - Other participated contests are attempted through the same bulk route but are skipped with a warning if that unverified route is unavailable.
 - It keeps only Accepted submissions belonging to the configured HackerRank account.

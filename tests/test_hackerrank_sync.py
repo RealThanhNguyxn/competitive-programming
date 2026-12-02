@@ -61,8 +61,15 @@ class HackerRankSyncTests(unittest.TestCase):
         self.assertFalse(is_safe_submission_scope({"custom": "true"}, "master"))
 
     def test_empty_bulk_feed_with_solved_challenges_fails_closed(self):
-        with self.assertRaisesRegex(HackerRankError, "reports 12 solved challenges"):
+        with self.assertRaisesRegex(HackerRankError, "at least 12 solved challenges"):
             ensure_submission_discovery_is_consistent(12, 0, 0, 0)
+
+    def test_empty_bulk_feed_with_unavailable_practice_probe_fails_closed(self):
+        with self.assertRaisesRegex(HackerRankError, "unverified empty archive"):
+            ensure_submission_discovery_is_consistent(None, 0, 0, 0)
+
+    def test_unavailable_practice_probe_does_not_block_verified_accepted_feed(self):
+        ensure_submission_discovery_is_consistent(None, 469, 469, 292)
 
     def test_bulk_feed_without_matching_account_records_fails_closed(self):
         with self.assertRaisesRegex(HackerRankError, "none matched"):
@@ -139,35 +146,45 @@ class HackerRankSyncTests(unittest.TestCase):
         )
 
     @patch("scripts.hackerrank_sync.sleep_for_api_slot")
-    def test_recent_challenges_uses_cursor_pagination_and_deduplicates(self, _sleep):
-        payloads = [
-            {
-                "models": [{"ch_slug": "two-sum"}, {"ch_slug": "array-left-rotation"}],
-                "cursor": "older-page",
-                "last_page": False,
-            },
-            {
-                "models": [{"ch_slug": "two-sum"}, {"ch_slug": "flipping-bits"}],
-                "cursor": None,
-                "last_page": True,
-            },
-        ]
+    def test_recent_challenges_probe_reads_only_first_page_even_when_cursor_exists(self, _sleep):
         urls = []
 
         def opener(request, timeout=30):
             urls.append(request.full_url)
-            return FakeResponse(payloads.pop(0))
+            return FakeResponse({
+                "models": [
+                    {"ch_slug": "two-sum"},
+                    {"ch_slug": "array-left-rotation"},
+                    {"ch_slug": "two-sum"},
+                ],
+                "cursor": "older-page",
+                "last_page": False,
+            })
 
         client = HackerRankClient("session=cookie", opener=opener)
-        history = client.recent_challenges("thanhnguyxn")
+        observed, has_more = client.recent_challenges_probe("thanhnguyxn")
 
+        self.assertEqual(observed, 2)
+        self.assertTrue(has_more)
+        self.assertEqual(len(urls), 1, "the optional probe must not drain cursor history")
+        parsed = urlparse(urls[0])
+        self.assertEqual(parsed.path, "/rest/hackers/thanhnguyxn/recent_challenges")
         self.assertEqual(
-            [item["ch_slug"] for item in history],
-            ["two-sum", "array-left-rotation", "flipping-bits"],
+            parse_qs(parsed.query),
+            {"limit": ["100"], "response_version": ["v2"]},
         )
-        self.assertIn("/rest/hackers/thanhnguyxn/recent_challenges?", urls[0])
-        self.assertEqual(parse_qs(urlparse(urls[0]).query)["response_version"], ["v2"])
-        self.assertEqual(parse_qs(urlparse(urls[1]).query)["cursor"], ["older-page"])
+
+    @patch("scripts.hackerrank_sync.sleep_for_api_slot")
+    def test_recent_challenges_probe_marks_empty_first_page_with_cursor_unknown(self, _sleep):
+        def opener(_request, timeout=30):
+            return FakeResponse({
+                "models": [],
+                "cursor": "older-page",
+                "last_page": False,
+            })
+
+        client = HackerRankClient("session=cookie", opener=opener)
+        self.assertEqual(client.recent_challenges_probe("thanhnguyxn"), (None, True))
 
     @patch("scripts.hackerrank_sync.sleep_for_api_slot")
     def test_bulk_submissions_uses_observed_no_trailing_slash_endpoint_and_limit_10(self, _sleep):
@@ -194,18 +211,6 @@ class HackerRankSyncTests(unittest.TestCase):
         self.assertIn("chrome/124.0.0.0", headers["user-agent"].lower())
         self.assertEqual(headers["referer"], "https://www.hackerrank.com/submissions/all")
 
-
-    @patch("scripts.hackerrank_sync.sleep_for_api_slot")
-    def test_recent_challenges_fails_closed_when_next_cursor_is_missing(self, _sleep):
-        def opener(_request, timeout=30):
-            return FakeResponse({
-                "models": [{"ch_slug": "two-sum"}],
-                "last_page": False,
-            })
-
-        client = HackerRankClient("session=cookie", opener=opener)
-        with self.assertRaisesRegex(HackerRankError, "omitted its cursor"):
-            client.recent_challenges("thanhnguyxn")
 
     @patch("scripts.hackerrank_sync.sleep_for_api_slot")
     def test_incomplete_pagination_fails_closed(self, _sleep):

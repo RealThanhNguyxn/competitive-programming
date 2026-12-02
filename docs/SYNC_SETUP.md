@@ -121,7 +121,7 @@ Never paste the cookie into chat, workflow inputs, source files, or logs. The wo
 4. Confirm the log reports the expected account-owned records, contests, Accepted submissions, and number of new source files.
 5. Run it again with dry run disabled to import every missing Accepted submission. This starts the initial backfill and arms the scheduled incremental runs.
 
-The importer scans the `master` Practice scope plus every contest in the account's participation history. It pages through each contest's submission list and checks the authenticated account ID before accepting a record. Each submission ID is stored at:
+The importer scans the `master` Practice scope plus every contest in the account's participation history. It probes only the first `recent_challenges` page as an optional sanity signal; it does not drain the potentially long cursor history. The offset-paginated submissions feed is the archive source of truth, and every record is checked against the authenticated account ID before acceptance. Each submission ID is stored at:
 
 `platforms/hackerrank/<contest>/<challenge>/<submission-id>.<ext>`
 
