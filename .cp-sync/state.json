@@ -13665,6 +13665,17 @@
         ],
         "submitted_at": "2026-12-02T16:50:06+00:00"
       },
+      "488047546": {
+        "id": "488047546",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/most-distant/488047546.py",
+        "rank": [
+          1796230248.0,
+          488047546,
+          "488047546"
+        ],
+        "submitted_at": "2026-12-02T16:50:48+00:00"
+      },
       "488047590": {
         "id": "488047590",
         "judge": "hackerrank",
