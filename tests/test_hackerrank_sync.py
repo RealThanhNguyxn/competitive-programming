@@ -1,5 +1,7 @@
 import json
 import unittest
+
+from github import GithubException
 from unittest.mock import MagicMock, patch
 from urllib.parse import parse_qs, urlparse
 
@@ -10,6 +12,7 @@ from scripts.hackerrank_sync import (
     commit_sync_state,
     extension_for,
     existing_submission_ids,
+    github_retry_delay,
     ensure_submission_discovery_is_consistent,
     is_accepted_submission,
     is_safe_submission_scope,
@@ -337,6 +340,107 @@ class HackerRankSyncTests(unittest.TestCase):
         ids, paths = existing_submission_ids(repo, "main")
         self.assertEqual(ids, {"123", "456"})
         self.assertEqual(len(paths), 2)
+
+
+    def test_github_retry_delay_handles_transient_server_errors(self):
+        self.assertEqual(
+            github_retry_delay(
+                GithubException(500, {"message": "Internal Server Error"}, {}),
+                attempt=3,
+            ),
+            20.0,
+        )
+        self.assertEqual(
+            github_retry_delay(
+                GithubException(503, {"message": "Service Unavailable"}, {"Retry-After": "17"}),
+                attempt=1,
+            ),
+            17.0,
+        )
+        self.assertIsNone(
+            github_retry_delay(
+                GithubException(404, {"message": "Not Found"}, {}),
+                attempt=1,
+            )
+        )
+
+    @patch("scripts.hackerrank_sync.time.sleep")
+    @patch("scripts.hackerrank_sync.wait_for_github_mutation_slot")
+    def test_submission_commit_retries_github_500_when_ref_did_not_move(
+        self, _wait, sleep
+    ):
+        repo = MagicMock()
+        parent = repo.get_git_commit.return_value
+        parent.tree = MagicMock()
+        parent.sha = "parent-sha"
+        repo.create_git_commit.return_value.sha = "new-sha"
+        repo.get_git_ref.return_value.object.sha = "parent-sha"
+        ref = MagicMock()
+        ref.edit.side_effect = [
+            GithubException(500, {"message": "Internal Server Error"}, {}),
+            None,
+        ]
+        submission = {
+            "id": 123,
+            "created_at": 1594567081,
+            "status": "Accepted",
+            "language": "python3",
+            "challenge": {"slug": "flipping-bits", "name": "Flipping bits"},
+        }
+
+        commit = commit_submission(
+            repo=repo,
+            ref=ref,
+            parent=parent,
+            path="platforms/hackerrank/master/flipping-bits/123.py",
+            source="print('ok')\\n",
+            submission=submission,
+            contest_slug="master",
+            state={"schema_version": 1, "username": "thanhnguyxn"},
+        )
+
+        self.assertEqual(commit.sha, "new-sha")
+        self.assertEqual(ref.edit.call_count, 2)
+        sleep.assert_called_once_with(5.0)
+
+    @patch("scripts.hackerrank_sync.time.sleep")
+    @patch("scripts.hackerrank_sync.wait_for_github_mutation_slot")
+    def test_submission_commit_confirms_success_after_ambiguous_github_500(
+        self, _wait, sleep
+    ):
+        repo = MagicMock()
+        parent = repo.get_git_commit.return_value
+        parent.tree = MagicMock()
+        parent.sha = "parent-sha"
+        created_commit = repo.create_git_commit.return_value
+        created_commit.sha = "new-sha"
+        repo.get_git_ref.return_value.object.sha = "new-sha"
+        ref = MagicMock()
+        ref.edit.side_effect = GithubException(
+            500, {"message": "Internal Server Error"}, {}
+        )
+        submission = {
+            "id": 123,
+            "created_at": 1594567081,
+            "status": "Accepted",
+            "language": "python3",
+            "challenge": {"slug": "flipping-bits", "name": "Flipping bits"},
+        }
+
+        commit = commit_submission(
+            repo=repo,
+            ref=ref,
+            parent=parent,
+            path="platforms/hackerrank/master/flipping-bits/123.py",
+            source="print('ok')\\n",
+            submission=submission,
+            contest_slug="master",
+            state={"schema_version": 1, "username": "thanhnguyxn"},
+        )
+
+        self.assertIs(commit, created_commit)
+        ref.edit.assert_called_once_with("new-sha")
+        sleep.assert_called_once_with(5.0)
 
     @patch("scripts.hackerrank_sync.wait_for_github_mutation_slot")
     def test_one_submission_commit_uses_original_time_and_atomic_state(self, _wait):
