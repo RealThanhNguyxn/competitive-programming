@@ -695,7 +695,8 @@ def get_branch_parent(repo: Any, branch: str) -> tuple[Any, Any]:
             delay = github_retry_delay(exc, attempt)
             if delay is None or attempt == 5:
                 raise
-            print(f"GitHub rate limit; waiting {delay:.0f}s ({attempt}/5)...")
+            message = "rate limit" if exc.status in (403, 429) else f"HTTP {exc.status}"
+            print(f"GitHub {message}; waiting {delay:.0f}s ({attempt}/5)...")
             time.sleep(delay)
     raise RuntimeError("Unable to read GitHub branch parent after retries.")
 
