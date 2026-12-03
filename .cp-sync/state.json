@@ -16008,6 +16008,17 @@
         ],
         "submitted_at": "2026-12-03T05:38:36+00:00"
       },
+      "488067613": {
+        "id": "488067613",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/demidenko-farmer/488067613.cpp",
+        "rank": [
+          1796276479.0,
+          488067613,
+          "488067613"
+        ],
+        "submitted_at": "2026-12-03T05:41:19+00:00"
+      },
       "488067732": {
         "id": "488067732",
         "judge": "hackerrank",
