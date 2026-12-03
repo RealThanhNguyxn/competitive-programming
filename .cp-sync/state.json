@@ -15216,6 +15216,17 @@
         ],
         "submitted_at": "2026-12-03T03:07:37+00:00"
       },
+      "488061941": {
+        "id": "488061941",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/ncr-table/488061941.cpp",
+        "rank": [
+          1796267498.0,
+          488061941,
+          "488061941"
+        ],
+        "submitted_at": "2026-12-03T03:11:38+00:00"
+      },
       "488061978": {
         "id": "488061978",
         "judge": "hackerrank",
@@ -16875,6 +16886,10 @@
       "[\"master\", \"488051218\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050785
+      },
+      "[\"master\", \"488061192\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050855
       }
     }
   },
