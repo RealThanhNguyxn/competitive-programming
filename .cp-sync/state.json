@@ -15590,6 +15590,17 @@
         ],
         "submitted_at": "2026-12-03T03:58:06+00:00"
       },
+      "488063271": {
+        "id": "488063271",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/number-list/488063271.cpp",
+        "rank": [
+          1796270368.0,
+          488063271,
+          "488063271"
+        ],
+        "submitted_at": "2026-12-03T03:59:28+00:00"
+      },
       "488063405": {
         "id": "488063405",
         "judge": "hackerrank",
