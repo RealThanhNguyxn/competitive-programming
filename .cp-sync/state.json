@@ -15469,6 +15469,17 @@
         ],
         "submitted_at": "2026-12-03T03:45:16+00:00"
       },
+      "488062863": {
+        "id": "488062863",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/hex-color-code/488062863.py",
+        "rank": [
+          1796269556.0,
+          488062863,
+          "488062863"
+        ],
+        "submitted_at": "2026-12-03T03:45:56+00:00"
+      },
       "488062893": {
         "id": "488062893",
         "judge": "hackerrank",
