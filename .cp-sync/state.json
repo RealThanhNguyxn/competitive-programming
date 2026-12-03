@@ -14985,6 +14985,17 @@
         ],
         "submitted_at": "2026-12-03T01:35:23+00:00"
       },
+      "488060113": {
+        "id": "488060113",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/python-mod-divmod/488060113.py",
+        "rank": [
+          1796261772.0,
+          488060113,
+          "488060113"
+        ],
+        "submitted_at": "2026-12-03T01:36:12+00:00"
+      },
       "488060122": {
         "id": "488060122",
         "judge": "hackerrank",
