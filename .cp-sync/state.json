@@ -15799,6 +15799,17 @@
         ],
         "submitted_at": "2026-12-03T04:21:41+00:00"
       },
+      "488064280": {
+        "id": "488064280",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/picking-cards/488064280.cpp",
+        "rank": [
+          1796272022.0,
+          488064280,
+          "488064280"
+        ],
+        "submitted_at": "2026-12-03T04:27:02+00:00"
+      },
       "488064329": {
         "id": "488064329",
         "judge": "hackerrank",
