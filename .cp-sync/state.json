@@ -15106,6 +15106,17 @@
         ],
         "submitted_at": "2026-12-03T02:00:34+00:00"
       },
+      "488060539": {
+        "id": "488060539",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/parity-party/488060539.py",
+        "rank": [
+          1796263309.0,
+          488060539,
+          "488060539"
+        ],
+        "submitted_at": "2026-12-03T02:01:49+00:00"
+      },
       "488060672": {
         "id": "488060672",
         "judge": "hackerrank",
