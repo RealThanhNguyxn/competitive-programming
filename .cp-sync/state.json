@@ -16283,6 +16283,17 @@
         ],
         "submitted_at": "2026-12-03T06:52:44+00:00"
       },
+      "488071887": {
+        "id": "488071887",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/sherlock-and-square/488071887.cpp",
+        "rank": [
+          1796280834.0,
+          488071887,
+          "488071887"
+        ],
+        "submitted_at": "2026-12-03T06:53:54+00:00"
+      },
       "488072088": {
         "id": "488072088",
         "judge": "hackerrank",
@@ -17004,6 +17015,10 @@
       "[\"master\", \"488065615\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050910
+      },
+      "[\"master\", \"488071070\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050945
       }
     }
   },
