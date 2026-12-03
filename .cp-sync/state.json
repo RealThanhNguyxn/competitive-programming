@@ -15304,6 +15304,17 @@
         ],
         "submitted_at": "2026-12-03T03:34:13+00:00"
       },
+      "488062562": {
+        "id": "488062562",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/input/488062562.py",
+        "rank": [
+          1796268899.0,
+          488062562,
+          "488062562"
+        ],
+        "submitted_at": "2026-12-03T03:34:59+00:00"
+      },
       "488062565": {
         "id": "488062565",
         "judge": "hackerrank",
