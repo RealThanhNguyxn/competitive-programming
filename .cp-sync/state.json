@@ -14941,6 +14941,17 @@
         ],
         "submitted_at": "2026-12-03T01:31:20+00:00"
       },
+      "488060062": {
+        "id": "488060062",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/py-set-discard-remove-pop/488060062.py",
+        "rank": [
+          1796261570.0,
+          488060062,
+          "488060062"
+        ],
+        "submitted_at": "2026-12-03T01:32:50+00:00"
+      },
       "488060076": {
         "id": "488060076",
         "judge": "hackerrank",
