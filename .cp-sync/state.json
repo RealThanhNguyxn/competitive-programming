@@ -16876,6 +16876,17 @@
           "488118958"
         ],
         "submitted_at": "2026-12-04T04:24:44+00:00"
+      },
+      "488120136": {
+        "id": "488120136",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/elastic-rope/488120136.cpp",
+        "rank": [
+          1796360196.0,
+          488120136,
+          "488120136"
+        ],
+        "submitted_at": "2026-12-04T04:56:36+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
