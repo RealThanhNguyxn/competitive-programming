@@ -16920,6 +16920,17 @@
           "488120937"
         ],
         "submitted_at": "2026-12-04T05:18:06+00:00"
+      },
+      "488121072": {
+        "id": "488121072",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/normal-distribution-2/488121072.cpp",
+        "rank": [
+          1796361689.0,
+          488121072,
+          "488121072"
+        ],
+        "submitted_at": "2026-12-04T05:21:29+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
