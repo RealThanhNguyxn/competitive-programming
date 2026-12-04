@@ -17151,6 +17151,17 @@
           "488144372"
         ],
         "submitted_at": "2026-12-04T14:05:26+00:00"
+      },
+      "488144947": {
+        "id": "488144947",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/colorful-polygon/488144947.cpp",
+        "rank": [
+          1796393847.0,
+          488144947,
+          "488144947"
+        ],
+        "submitted_at": "2026-12-04T14:17:27+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
