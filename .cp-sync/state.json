@@ -17239,6 +17239,17 @@
           "488145992"
         ],
         "submitted_at": "2026-12-04T14:37:58+00:00"
+      },
+      "488146131": {
+        "id": "488146131",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/linear-algebra-fundamentals-8-systems-of-equations/488146131.cpp",
+        "rank": [
+          1796395242.0,
+          488146131,
+          "488146131"
+        ],
+        "submitted_at": "2026-12-04T14:40:42+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
