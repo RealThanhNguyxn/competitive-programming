@@ -16898,6 +16898,17 @@
           "488120483"
         ],
         "submitted_at": "2026-12-04T05:06:25+00:00"
+      },
+      "488120699": {
+        "id": "488120699",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/sherlock-and-probability/488120699.cpp",
+        "rank": [
+          1796361124.0,
+          488120699,
+          "488120699"
+        ],
+        "submitted_at": "2026-12-04T05:12:04+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
