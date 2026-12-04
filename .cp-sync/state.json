@@ -17206,6 +17206,17 @@
           "488145616"
         ],
         "submitted_at": "2026-12-04T14:30:46+00:00"
+      },
+      "488145758": {
+        "id": "488145758",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/linear-algebra-foundations-5-the-100th-power-of-a-matrix/488145758.cpp",
+        "rank": [
+          1796394797.0,
+          488145758,
+          "488145758"
+        ],
+        "submitted_at": "2026-12-04T14:33:17+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
