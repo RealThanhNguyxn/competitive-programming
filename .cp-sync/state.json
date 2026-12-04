@@ -16723,6 +16723,17 @@
         ],
         "submitted_at": "2026-12-04T02:32:49+00:00"
       },
+      "488116164": {
+        "id": "488116164",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/solve-equations/488116164.cpp",
+        "rank": [
+          1796351808.0,
+          488116164,
+          "488116164"
+        ],
+        "submitted_at": "2026-12-04T02:36:48+00:00"
+      },
       "488116248": {
         "id": "488116248",
         "judge": "hackerrank",
