@@ -17096,6 +17096,17 @@
           "488129512"
         ],
         "submitted_at": "2026-12-04T08:37:02+00:00"
+      },
+      "488129778": {
+        "id": "488129778",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/james-tree/488129778.cpp",
+        "rank": [
+          1796373748.0,
+          488129778,
+          "488129778"
+        ],
+        "submitted_at": "2026-12-04T08:42:28+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
