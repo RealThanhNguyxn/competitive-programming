@@ -16986,6 +16986,17 @@
           "488121942"
         ],
         "submitted_at": "2026-12-04T05:40:30+00:00"
+      },
+      "488126790": {
+        "id": "488126790",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/palindromes/488126790.cpp",
+        "rank": [
+          1796369522.0,
+          488126790,
+          "488126790"
+        ],
+        "submitted_at": "2026-12-04T07:32:02+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
