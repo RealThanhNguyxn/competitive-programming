@@ -16931,6 +16931,17 @@
           "488121072"
         ],
         "submitted_at": "2026-12-04T05:21:29+00:00"
+      },
+      "488121261": {
+        "id": "488121261",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/vertical-sticks/488121261.cpp",
+        "rank": [
+          1796361949.0,
+          488121261,
+          "488121261"
+        ],
+        "submitted_at": "2026-12-04T05:25:49+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
