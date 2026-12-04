@@ -16887,6 +16887,17 @@
           "488120136"
         ],
         "submitted_at": "2026-12-04T04:56:36+00:00"
+      },
+      "488120483": {
+        "id": "488120483",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/random-number-generator/488120483.cpp",
+        "rank": [
+          1796360785.0,
+          488120483,
+          "488120483"
+        ],
+        "submitted_at": "2026-12-04T05:06:25+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
@@ -17104,6 +17115,10 @@
       "[\"master\", \"488116548\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050999
+      },
+      "[\"master\", \"488120368\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051019
       }
     }
   },
