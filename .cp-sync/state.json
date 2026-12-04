@@ -17085,6 +17085,17 @@
           "488129258"
         ],
         "submitted_at": "2026-12-04T08:32:09+00:00"
+      },
+      "488129512": {
+        "id": "488129512",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dice-stats/488129512.cpp",
+        "rank": [
+          1796373422.0,
+          488129512,
+          "488129512"
+        ],
+        "submitted_at": "2026-12-04T08:37:02+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
