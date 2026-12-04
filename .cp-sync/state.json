@@ -17305,6 +17305,17 @@
           "488146873"
         ],
         "submitted_at": "2026-12-04T14:54:33+00:00"
+      },
+      "488146981": {
+        "id": "488146981",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/eigenvalue-of-matrix-1/488146981.cpp",
+        "rank": [
+          1796396228.0,
+          488146981,
+          "488146981"
+        ],
+        "submitted_at": "2026-12-04T14:57:08+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
