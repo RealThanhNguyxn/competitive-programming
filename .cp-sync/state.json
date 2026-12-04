@@ -16865,6 +16865,17 @@
           "488117696"
         ],
         "submitted_at": "2026-12-04T03:47:33+00:00"
+      },
+      "488118958": {
+        "id": "488118958",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/isosceles-triangles/488118958.cpp",
+        "rank": [
+          1796358284.0,
+          488118958,
+          "488118958"
+        ],
+        "submitted_at": "2026-12-04T04:24:44+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
@@ -17078,6 +17089,10 @@
       "[\"master\", \"488074331\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799050965
+      },
+      "[\"master\", \"488116548\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799050999
       }
     }
   },
