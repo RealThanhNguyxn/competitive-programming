@@ -17008,6 +17008,17 @@
           "488126974"
         ],
         "submitted_at": "2026-12-04T07:36:18+00:00"
+      },
+      "488127347": {
+        "id": "488127347",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/binomial-distribution-1/488127347.cpp",
+        "rank": [
+          1796370333.0,
+          488127347,
+          "488127347"
+        ],
+        "submitted_at": "2026-12-04T07:45:33+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
