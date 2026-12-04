@@ -17052,6 +17052,17 @@
           "488127909"
         ],
         "submitted_at": "2026-12-04T08:00:11+00:00"
+      },
+      "488128237": {
+        "id": "488128237",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/the-white-lotus-and-caterpillar-game/488128237.cpp",
+        "rank": [
+          1796371712.0,
+          488128237,
+          "488128237"
+        ],
+        "submitted_at": "2026-12-04T08:08:32+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
