@@ -17261,6 +17261,17 @@
           "488146275"
         ],
         "submitted_at": "2026-12-04T14:42:57+00:00"
+      },
+      "488146414": {
+        "id": "488146414",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/linear-algebra-fundamentals-10-eigenvectors/488146414.cpp",
+        "rank": [
+          1796395532.0,
+          488146414,
+          "488146414"
+        ],
+        "submitted_at": "2026-12-04T14:45:32+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
