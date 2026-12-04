@@ -17250,6 +17250,17 @@
           "488146131"
         ],
         "submitted_at": "2026-12-04T14:40:42+00:00"
+      },
+      "488146275": {
+        "id": "488146275",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/linear-algebra-fundamentals-9-eigenvalues/488146275.cpp",
+        "rank": [
+          1796395377.0,
+          488146275,
+          "488146275"
+        ],
+        "submitted_at": "2026-12-04T14:42:57+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
