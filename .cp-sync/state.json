@@ -17173,6 +17173,17 @@
           "488145178"
         ],
         "submitted_at": "2026-12-04T14:22:48+00:00"
+      },
+      "488145339": {
+        "id": "488145339",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/linear-algebra-foundations-1-matrix-subtraction/488145339.cpp",
+        "rank": [
+          1796394345.0,
+          488145339,
+          "488145339"
+        ],
+        "submitted_at": "2026-12-04T14:25:45+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
