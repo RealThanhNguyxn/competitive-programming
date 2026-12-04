@@ -17382,6 +17382,17 @@
           "488152831"
         ],
         "submitted_at": "2026-12-04T16:56:36+00:00"
+      },
+      "488152932": {
+        "id": "488152932",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/correlation-and-regression-lines-4/488152932.cpp",
+        "rank": [
+          1796403545.0,
+          488152932,
+          "488152932"
+        ],
+        "submitted_at": "2026-12-04T16:59:05+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
