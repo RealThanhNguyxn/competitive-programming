@@ -17162,6 +17162,17 @@
           "488144947"
         ],
         "submitted_at": "2026-12-04T14:17:27+00:00"
+      },
+      "488145178": {
+        "id": "488145178",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/linear-algebra-foundations-1/488145178.cpp",
+        "rank": [
+          1796394168.0,
+          488145178,
+          "488145178"
+        ],
+        "submitted_at": "2026-12-04T14:22:48+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
