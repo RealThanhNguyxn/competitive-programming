@@ -17294,6 +17294,17 @@
           "488146729"
         ],
         "submitted_at": "2026-12-04T14:51:47+00:00"
+      },
+      "488146873": {
+        "id": "488146873",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/determinant-of-the-matrix-3/488146873.cpp",
+        "rank": [
+          1796396073.0,
+          488146873,
+          "488146873"
+        ],
+        "submitted_at": "2026-12-04T14:54:33+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
