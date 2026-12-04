@@ -16964,6 +16964,17 @@
           "488121568"
         ],
         "submitted_at": "2026-12-04T05:32:19+00:00"
+      },
+      "488121707": {
+        "id": "488121707",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/extremely-dangerous-virus/488121707.cpp",
+        "rank": [
+          1796362531.0,
+          488121707,
+          "488121707"
+        ],
+        "submitted_at": "2026-12-04T05:35:31+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
