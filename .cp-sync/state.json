@@ -17217,6 +17217,17 @@
           "488145758"
         ],
         "submitted_at": "2026-12-04T14:33:17+00:00"
+      },
+      "488145867": {
+        "id": "488145867",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/linear-algebra-foundations-6-the-nsupthsup-power-of-a-matrix/488145867.cpp",
+        "rank": [
+          1796394938.0,
+          488145867,
+          "488145867"
+        ],
+        "submitted_at": "2026-12-04T14:35:38+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
