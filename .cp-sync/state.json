@@ -16953,6 +16953,17 @@
           "488121398"
         ],
         "submitted_at": "2026-12-04T05:28:59+00:00"
+      },
+      "488121568": {
+        "id": "488121568",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/bday-gift/488121568.cpp",
+        "rank": [
+          1796362339.0,
+          488121568,
+          "488121568"
+        ],
+        "submitted_at": "2026-12-04T05:32:19+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
