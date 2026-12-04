@@ -16602,6 +16602,17 @@
         ],
         "submitted_at": "2026-12-04T01:36:23+00:00"
       },
+      "488115223": {
+        "id": "488115223",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/rectangular-game/488115223.cpp",
+        "rank": [
+          1796348424.0,
+          488115223,
+          "488115223"
+        ],
+        "submitted_at": "2026-12-04T01:40:24+00:00"
+      },
       "488115265": {
         "id": "488115265",
         "judge": "hackerrank",
