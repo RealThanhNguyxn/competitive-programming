@@ -17140,6 +17140,17 @@
           "488143798"
         ],
         "submitted_at": "2026-12-04T13:55:03+00:00"
+      },
+      "488144372": {
+        "id": "488144372",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/mathematical-expectation/488144372.cpp",
+        "rank": [
+          1796393126.0,
+          488144372,
+          "488144372"
+        ],
+        "submitted_at": "2026-12-04T14:05:26+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
@@ -17369,6 +17380,10 @@
       "[\"master\", \"488134124\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799051188
+      },
+      "[\"master\", \"488144052\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051201
       }
     }
   },
