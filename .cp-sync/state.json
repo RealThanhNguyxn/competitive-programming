@@ -17118,6 +17118,17 @@
           "488129991"
         ],
         "submitted_at": "2026-12-04T08:46:22+00:00"
+      },
+      "488133774": {
+        "id": "488133774",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/zombie-march/488133774.cpp",
+        "rank": [
+          1796378118.0,
+          488133774,
+          "488133774"
+        ],
+        "submitted_at": "2026-12-04T09:55:18+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
