@@ -39,3 +39,8 @@ jobs:
           CF_API_SECRET: ${{ secrets.CF_API_SECRET }}
           HR_USERNAME: ${{ vars.HR_USERNAME }}
           HR_COOKIE: ${{ secrets.HR_COOKIE }}
+      - name: Archive AtCoder submissions
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-atcoder.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
