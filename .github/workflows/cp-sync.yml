@@ -44,3 +44,5 @@ jobs:
         with:
           config: cp-sync-atcoder.yml
           dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          ATCODER_HANDLE: ${{ vars.ATCODER_HANDLE }}
