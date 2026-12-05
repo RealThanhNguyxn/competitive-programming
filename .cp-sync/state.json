@@ -48564,6 +48564,21 @@
       }
     },
     "[\"spoj\", \"https://www.spoj.com\", \"thanhnguyxn\", \"best\"]": {
+      "[\"BAC\"]": {
+        "id": "36132423",
+        "judge": "spoj",
+        "path": "platforms/spoj/bac-bacterial/solution.cpp",
+        "problem_id": "bac",
+        "rank": [
+          -1,
+          -0.22,
+          -1e+100,
+          1796488841.0,
+          36132423,
+          "36132423"
+        ],
+        "submitted_at": "2026-12-05T16:40:41+00:00"
+      },
       "[\"SBSTR1\"]": {
         "id": "36132419",
         "judge": "spoj",
