@@ -12091,6 +12091,21 @@
           "8024157"
         ],
         "submitted_at": "2026-12-05T16:14:12+00:00"
+      },
+      "[\"andpassword\"]": {
+        "id": "8024171",
+        "judge": "dmoj",
+        "path": "platforms/dmoj/andpassword-and-password/solution.cpp",
+        "problem_id": "andpassword",
+        "rank": [
+          -1,
+          -2.3591654139999996,
+          -4220.0,
+          1796487707.0,
+          8024171,
+          "8024171"
+        ],
+        "submitted_at": "2026-12-05T16:21:47+00:00"
       }
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"all-accepted\"]": {
