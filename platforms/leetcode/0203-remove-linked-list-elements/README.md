@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/06/removelinked-list.jpg" style="width: 500px; height: 142px;" />
+<img alt="" src="images/d35336fbd47dfd298779f6e8a63ef8bdadfbfba4440b7f27b08967df7c5cb5aa.jpg" style="width: 500px; height: 142px;" />
 <pre>
 <strong>Input:</strong> head = [1,2,6,3,4,5,6], val = 6
 <strong>Output:</strong> [1,2,3,4,5]

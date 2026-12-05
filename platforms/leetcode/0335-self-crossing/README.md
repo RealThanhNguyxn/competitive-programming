@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/21/11.jpg" style="width: 400px; height: 413px;" />
+<img alt="" src="images/4aef4c6d3b703fa799914b821f42f48ef1437b7c75b4faf888d24081bf73e5d8.jpg" style="width: 400px; height: 413px;" />
 <pre>
 <strong>Input:</strong> distance = [2,1,1,2]
 <strong>Output:</strong> true
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/21/22.jpg" style="width: 400px; height: 413px;" />
+<img alt="" src="images/da8c98d354ab9014cb0830fd3618a9611ce1d2851bdde70960c1b66ae4ba2240.jpg" style="width: 400px; height: 413px;" />
 <pre>
 <strong>Input:</strong> distance = [1,2,3,4]
 <strong>Output:</strong> false
@@ -22,7 +22,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/21/33.jpg" style="width: 400px; height: 413px;" />
+<img alt="" src="images/2ca6c5d9092b7e86d878517a8d048a8edf888fc56fe715abfe640fe47ceca336.jpg" style="width: 400px; height: 413px;" />
 <pre>
 <strong>Input:</strong> distance = [1,1,1,2,1]
 <strong>Output:</strong> true

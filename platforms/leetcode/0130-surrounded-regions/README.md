@@ -17,7 +17,7 @@
 <p><strong>Output:</strong> <span class="example-io">[[&quot;X&quot;,&quot;X&quot;,&quot;X&quot;,&quot;X&quot;],[&quot;X&quot;,&quot;X&quot;,&quot;X&quot;,&quot;X&quot;],[&quot;X&quot;,&quot;X&quot;,&quot;X&quot;,&quot;X&quot;],[&quot;X&quot;,&quot;O&quot;,&quot;X&quot;,&quot;X&quot;]]</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/19/xogrid.jpg" style="width: 367px; height: 158px;" />
+<img alt="" src="images/3d7e931c49c268dcb23efe277549661c5caa6f8880e5b26fbd01ace4dc7ad996.jpg" style="width: 367px; height: 158px;" />
 <p>In the above diagram, the bottom region is not captured because it is on the edge of the board and cannot be surrounded.</p>
 </div>
 

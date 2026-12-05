@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/10/graph.png" style="width: 505px; height: 388px;" />
+<img alt="" src="images/781f92453644b89e331477e6754889c609be538aaafb9f8a16df9cb912a1eaa8.png" style="width: 505px; height: 388px;" />
 <pre>
 <strong>Input:</strong> n = 10
 <strong>Output:</strong> 16

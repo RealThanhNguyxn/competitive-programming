@@ -17,14 +17,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/12/18/e1.png" style="width: 700px; height: 142px;" />
+<img alt="" src="images/fbaaa1177b5822dffbc432c38e86e2915622661427c6710cf1a1d315b4eb5583.png" style="width: 700px; height: 142px;" />
 <pre>
 <strong>Input:</strong> head = [[7,null],[13,0],[11,4],[10,2],[1,0]]
 <strong>Output:</strong> [[7,null],[13,0],[11,4],[10,2],[1,0]]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/12/18/e2.png" style="width: 700px; height: 114px;" />
+<img alt="" src="images/0976f258daf2b2a54c0a8160b5c38cf23a4d804bde462930ebdee78e8a780fe2.png" style="width: 700px; height: 114px;" />
 <pre>
 <strong>Input:</strong> head = [[1,1],[2,1]]
 <strong>Output:</strong> [[1,1],[2,1]]
@@ -32,7 +32,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2019/12/18/e3.png" style="width: 700px; height: 122px;" /></strong></p>
+<p><strong><img alt="" src="images/2b825a8b0e4ed32c98b0c9e74d8b0bd0cf1caa1af6f906a6e1a6f198be811fb9.png" style="width: 700px; height: 122px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> head = [[3,null],[3,0],[3,null]]

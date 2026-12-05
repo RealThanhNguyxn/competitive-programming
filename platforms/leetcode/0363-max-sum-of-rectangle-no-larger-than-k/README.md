@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/18/sum-grid.jpg" style="width: 255px; height: 176px;" />
+<img alt="" src="images/91b2466115283cf1210276ffb35474a7836cd95fe25d31a3b77f445db89e8d78.jpg" style="width: 255px; height: 176px;" />
 <pre>
 <strong>Input:</strong> matrix = [[1,0,1],[0,-2,3]], k = 2
 <strong>Output:</strong> 2

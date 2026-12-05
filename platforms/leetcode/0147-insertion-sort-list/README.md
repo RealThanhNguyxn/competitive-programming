@@ -9,17 +9,17 @@
 </ol>
 
 <p>The following is a graphical example of the insertion sort algorithm. The partially sorted list (black) initially contains only the first element in the list. One element (red) is removed from the input data and inserted in-place into the sorted list with each iteration.</p>
-<img alt="" src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Insertion-sort-example-300px.gif" style="height:180px; width:300px" />
+<img alt="" src="images/7016a1adb268e72970adef82b8f6472ad358fd325f6baa77b3e9391abb3a40f3.gif" style="height:180px; width:300px" />
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/04/sort1linked-list.jpg" style="width: 422px; height: 222px;" />
+<img alt="" src="images/bca971b2c013916213f079f286cc6417b856799516cd158bb86a48129b7591ad.jpg" style="width: 422px; height: 222px;" />
 <pre>
 <strong>Input:</strong> head = [4,2,1,3]
 <strong>Output:</strong> [1,2,3,4]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/04/sort2linked-list.jpg" style="width: 542px; height: 222px;" />
+<img alt="" src="images/c038b7851f041a1151fcc1541c829c461f04f59ccce5fdc5cc67458bc587f98e.jpg" style="width: 542px; height: 222px;" />
 <pre>
 <strong>Input:</strong> head = [-1,5,3,4,0]
 <strong>Output:</strong> [-1,0,3,4,5]

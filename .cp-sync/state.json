@@ -25739,18 +25739,6 @@
         ],
         "submitted_at": "2026-12-05T05:40:48+00:00"
       },
-      "488168669": {
-        "id": "488168669",
-        "judge": "hackerrank",
-        "path": "platforms/hackerrank/master/dip-image-segmentation-1/solution-488168669.txt",
-        "problem_id": "dip-image-segmentation-1",
-        "rank": [
-          1796449385.0,
-          488168669,
-          "488168669"
-        ],
-        "submitted_at": "2026-12-05T05:43:05+00:00"
-      },
       "488168724": {
         "id": "488168724",
         "judge": "hackerrank",
@@ -48522,6 +48510,6 @@
       "match": "platforms/leetcode/4220-minimum-operations-to-sort-a-string"
     }
   },
-  "statement_image_cursor": "platforms/leetcode/0100-same-tree/README.md",
+  "statement_image_cursor": "platforms/leetcode/0391-perfect-rectangle/README.md",
   "version": 1
 }

@@ -3,7 +3,7 @@
 <p>Return the first <code>numRows</code> of <strong>Pascal&#39;s triangle</strong>.</p>
 
 <p>In <strong>Pascal&#39;s triangle</strong>, each number is the sum of the two numbers directly above it and the first and last number on each row must be equal to 1, as shown below:</p>
-<img alt="" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/PascalTriangleAnimated2.gif" style="height:240px; width:260px" />
+<img alt="" src="images/d54f3ab6962f87e227fc77619d86a0208feb795dc2a17a7543ee93fbf634c624.gif" style="height:240px; width:260px" />
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 <pre><strong>Input:</strong> numRows = 5

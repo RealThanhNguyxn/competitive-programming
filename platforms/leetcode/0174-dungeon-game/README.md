@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/13/dungeon-grid-1.jpg" style="width: 253px; height: 253px;" />
+<img alt="" src="images/eed359eb3e19b692605a7c240ba5a658da519a24ff5c512481251b1614d9bca3.jpg" style="width: 253px; height: 253px;" />
 <pre>
 <strong>Input:</strong> dungeon = [[-2,-3,3],[-5,-10,1],[10,30,-5]]
 <strong>Output:</strong> 7

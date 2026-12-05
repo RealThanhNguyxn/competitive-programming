@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/19/num1tree.jpg" style="width: 212px; height: 182px;" />
+<img alt="" src="images/530a65cffbd20c57a1ce8dbe5eb401d3f49c19c210f146f896da6f04c27a8c71.jpg" style="width: 212px; height: 182px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3]
 <strong>Output:</strong> 25
@@ -23,7 +23,7 @@ Therefore, sum = 12 + 13 = <code>25</code>.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/19/num2tree.jpg" style="width: 292px; height: 302px;" />
+<img alt="" src="images/7881c41ee57c1df89e8f16c3832c740c9bdfa107073bd2a4b1e9c1dfaeadde4a.jpg" style="width: 292px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [4,9,0,5,1]
 <strong>Output:</strong> 1026

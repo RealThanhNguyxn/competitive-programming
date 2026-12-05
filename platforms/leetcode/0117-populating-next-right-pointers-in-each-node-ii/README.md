@@ -15,7 +15,7 @@ struct Node {
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/02/15/117_sample.png" style="width: 500px; height: 171px;" />
+<img alt="" src="images/ab1aa1e9391706b44d6df069117b7d60db061add60c03a6390099fb06b2a25ad.png" style="width: 500px; height: 171px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4,5,null,7]
 <strong>Output:</strong> [1,#,2,3,#,4,5,7,#]

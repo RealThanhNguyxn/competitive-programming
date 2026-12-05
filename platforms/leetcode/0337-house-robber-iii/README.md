@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/10/rob1-tree.jpg" style="width: 277px; height: 293px;" />
+<img alt="" src="images/310bb641972e332bbe1b906a57dd5eee22134670d2d4ccbf387af3e472208b0a.jpg" style="width: 277px; height: 293px;" />
 <pre>
 <strong>Input:</strong> root = [3,2,3,null,3,null,1]
 <strong>Output:</strong> 7
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/10/rob2-tree.jpg" style="width: 357px; height: 293px;" />
+<img alt="" src="images/7a68b5df0a2b12e76f9f68eb6d8beed17fda414aa8e708a793a56563020895f8.jpg" style="width: 357px; height: 293px;" />
 <pre>
 <strong>Input:</strong> root = [3,4,5,1,3,null,1]
 <strong>Output:</strong> 9

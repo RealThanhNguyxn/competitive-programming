@@ -10,7 +10,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/29/screenshot-2024-08-29-202743.png" style="width: 200px; height: 264px;" /></p>
+<p><img alt="" src="images/5a16da4cb2647424eef84a810a4776e27f84f6d0b1822e01a15c527fdc8f08b9.png" style="width: 200px; height: 264px;" /></p>
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
@@ -22,7 +22,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/29/tree_2.png" style="width: 350px; height: 286px;" /></p>
+<p><img alt="" src="images/8aa6d57e639930cfb1de9c0337c7b71dbd03c52f08bce71ae3f6ba74271994d9.png" style="width: 350px; height: 286px;" /></p>
 </div>
 
 <p><strong class="example">Example 3:</strong></p>

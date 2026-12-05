@@ -23,7 +23,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/01/node1.jpg" style="width: 400px; height: 286px;" />
+<img alt="" src="images/1698c32b34412f6f0c9e94f1ee80925b8d509f75cfc73f623895a1938a2ed254.jpg" style="width: 400px; height: 286px;" />
 <pre>
 <strong>Input:</strong> head = [4,5,1,9], node = 5
 <strong>Output:</strong> [4,1,9]
@@ -31,7 +31,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/01/node2.jpg" style="width: 400px; height: 315px;" />
+<img alt="" src="images/f8d3692a92e1631808f18e88f351f91520abf12755dcf17c572f74c4272e94c7.jpg" style="width: 400px; height: 315px;" />
 <pre>
 <strong>Input:</strong> head = [4,5,1,9], node = 1
 <strong>Output:</strong> [4,5,9]
