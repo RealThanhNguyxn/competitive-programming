@@ -11982,6 +11982,21 @@
           "19525755"
         ],
         "submitted_at": "2026-12-05T14:55:15+00:00"
+      },
+      "[\"1083\"]": {
+        "id": "19525774",
+        "judge": "cses",
+        "path": "platforms/cses/1083-missing-number/solution.cpp",
+        "problem_id": "1083",
+        "rank": [
+          -1,
+          -1e+100,
+          -1e+100,
+          1796482587.0,
+          19525774,
+          "19525774"
+        ],
+        "submitted_at": "2026-12-05T14:56:27+00:00"
       }
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"all-accepted\"]": {
