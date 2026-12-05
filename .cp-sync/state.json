@@ -11967,6 +11967,23 @@
         "submitted_at": "2026-12-01T09:59:17+00:00"
       }
     },
+    "[\"cses\", \"https://cses.fi\", \"396628\", \"best\"]": {
+      "[\"1068\"]": {
+        "id": "19525755",
+        "judge": "cses",
+        "path": "platforms/cses/1068-weird-algorithm/solution.cpp",
+        "problem_id": "1068",
+        "rank": [
+          -1,
+          -1e+100,
+          -1e+100,
+          1796482515.0,
+          19525755,
+          "19525755"
+        ],
+        "submitted_at": "2026-12-05T14:55:15+00:00"
+      }
+    },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"all-accepted\"]": {
       "1402770012": {
         "id": "1402770012",
