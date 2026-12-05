@@ -16,6 +16,7 @@ For SPOJ and VNOJ, use the [one-time Windows import](docs/SYNC_SETUP.md#one-time
 | SPOJ | `platforms/spoj/<problem-folder>/solution.<ext>` | One best Accepted solution per problem when source is accessible. |
 | VNOJ | `platforms/vnoj/<problem-folder>/solution.<ext>` | One best Accepted solution per problem when source is accessible. |
 | Kattis | `platforms/kattis/<problem-folder>/solution.<ext>` | Best Accepted solution per problem, with a single accessible source file. |
+| Timus | `platforms/timus/<problem-id>-<slug>/solution.<ext>` | One best Accepted submission with accessible code per problem. See [Timus setup](docs/SYNC_SETUP.md#timus). |
 
 Each saved submission gets its own commit with the original submission date for both the author and committer. The workflow adds a problem `README.md` when available and never replaces one that is already present.
 
