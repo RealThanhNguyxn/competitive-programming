@@ -66,7 +66,7 @@ curl -fsSLo import-once.sh https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-s
 bash import-once.sh --archive RealThanhNguyxn/competitive-programming --spoj-handle thanhnguyxn --vnoj-handle vnoj-username
 ```
 
-Add `-DmojHandle dmoj-username` (PowerShell) or `--dmoj-handle dmoj-username` (Bash) to include DMOJ. SPOJ and VNOJ use dedicated local browser profiles. For DMOJ, enter your account's [API token](https://dmoj.ca/edit/profile/) at the masked prompt without the `Bearer` prefix; no browser sign-in is needed.
+Add `-DmojHandle dmoj-username` (PowerShell) or `--dmoj-handle dmoj-username` (Bash) to include DMOJ. Use a cp-sync checkout or a release that includes the DMOJ option in PowerShell. SPOJ and VNOJ use dedicated local browser profiles. For DMOJ, enter your account's [API token](https://dmoj.ca/edit/profile/) at the masked prompt without the `Bearer` prefix; no browser sign-in is needed.
 
 Both scripts work in a local clone, preview access, and ask before creating commits and publishing. They push only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and use authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, they print a link to open it yourself. Use `-NoPush` (PowerShell) or `--no-push` (Bash) to keep the commits local. If the preview reports a Cloudflare challenge or HTTP 403, stop automated import for that judge and archive its submissions manually through the official site.
 
