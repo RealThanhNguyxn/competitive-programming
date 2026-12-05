@@ -44,9 +44,13 @@ To preview Kattis, use the existing **Competitive Programming Sync** workflow wi
 2. Inspect the relevant judge step (for DMOJ, **Archive DMOJ submissions**) for the expected paths and any authentication or source warnings. A successful run with zero matching submissions does not establish that every credential worked; there may be nothing new to import.
 3. Run again with preview unchecked to enable writes for that run. The workflow also runs daily at **00:20 UTC** on the default branch (without preview). The built-in Actions token needs `contents: write` and must be allowed to push to the selected branch.
 
-## One-time Windows import for SPOJ and VNOJ
+<a id="one-time-windows-import-for-spoj-and-vnoj"></a>
 
-Use this option to archive existing submissions without setting up a daily job or adding repository secrets. Install Python 3.11 or later with the `py` launcher and Git for Windows, and configure your Git author name and email. In PowerShell, download the script from the stable `v1` tag. Replace `<vnoj-username>` with your VNOJ profile username before running the command:
+## One-time local import
+
+Use this option to archive existing SPOJ, VNOJ, or DMOJ submissions without setting up a daily job or adding repository secrets. Install Python 3.11 or later and Git, and configure your Git author name and email. Replace the example VNOJ username before running a command, and pass only the handles you want to import.
+
+**Windows:** Install Python with the `py` launcher and use Git for Windows. In PowerShell:
 
 ```powershell
 Invoke-WebRequest 'https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-sync/v1/scripts/import-once.ps1' -OutFile import-once.ps1
@@ -56,7 +60,16 @@ powershell -ExecutionPolicy Bypass -File .\import-once.ps1 `
   -VnojHandle <vnoj-username>
 ```
 
-The script works in a local clone. It signs in through dedicated local browser profiles, shows a dry-run preview, and asks before creating commits and before publishing. It pushes only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and uses authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, it prints a link to open one manually. Review the changes and checks before merging. Append `-NoPush` to keep the commits local, or omit either judge's handle argument to import only the other judge. If the preview reports a Cloudflare challenge or HTTP 403, stop automated import for that judge and archive its submissions manually through the official site.
+**macOS or Linux:** After the cp-sync release that includes the Bash importer:
+
+```bash
+curl -fsSLo import-once.sh https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-sync/v1/scripts/import-once.sh
+bash import-once.sh --archive RealThanhNguyxn/competitive-programming --spoj-handle thanhnguyxn --vnoj-handle vnoj-username
+```
+
+Add `-DmojHandle dmoj-username` (PowerShell) or `--dmoj-handle dmoj-username` (Bash) to include DMOJ. Use a cp-sync checkout or a release that includes the DMOJ option in PowerShell. SPOJ and VNOJ use dedicated local browser profiles. For DMOJ, enter your account's [API token](https://dmoj.ca/edit/profile/) at the masked prompt without the `Bearer` prefix; no browser sign-in is needed.
+
+Both scripts work in a local clone, preview access, and ask before creating commits and publishing. They push only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and use authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, they print a link to open it yourself. Use `-NoPush` (PowerShell) or `--no-push` (Bash) to keep the commits local. If the preview reports a Cloudflare challenge or HTTP 403, stop automated import for that judge and archive its submissions manually through the official site.
 
 ## Optional daily runner for SPOJ and VNOJ
 
