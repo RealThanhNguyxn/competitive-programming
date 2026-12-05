@@ -11,6 +11,10 @@ on:
         description: Also run the existing archive layout and image backfill
         type: boolean
         default: true
+      verify_vnoj_profile:
+        description: Verify the VNOJ session username without writing
+        type: boolean
+        default: false
   schedule:
     - cron: '20 0 * * *'
 
@@ -29,6 +33,33 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
+      - name: Verify VNOJ session username
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.verify_vnoj_profile }}
+        env:
+          VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          import urllib.error
+          import urllib.request
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          request = urllib.request.Request("https://oj.vnoi.info/user", headers={"Cookie": os.environ["VNOJ_COOKIE"]})
+          try:
+              with urllib.request.build_opener(NoRedirect).open(request, timeout=20) as response:
+                  match = re.search(rb'href="/submissions/user/([a-zA-Z0-9_.-]+)/"', response.read(2_000_000))
+          except urllib.error.HTTPError as error:
+              challenge = error.headers.get("CF-Mitigated") == "challenge"
+              raise SystemExit(f"VNOJ profile returned HTTP {error.code}; Cloudflare challenge: {challenge}") from None
+
+          if not match:
+              raise SystemExit("VNOJ profile did not identify the authenticated username")
+          print("VNOJ authenticated username:", match[1].decode())
+          PY
       - name: Competitive Programming Sync
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.run_migration }}
         uses: ThanhNguyxnOrg/cp-sync@v1
@@ -95,3 +126,12 @@ jobs:
           dmoj-handle: ${{ vars.DMOJ_HANDLE }}
           dmoj-token: ${{ secrets.DMOJ_TOKEN }}
           dmoj-cookie: ${{ secrets.DMOJ_COOKIE }}
+      - name: Archive VNOJ submissions
+        if: ${{ vars.VNOJ_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-vnoj.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          VNOJ_HANDLE: ${{ vars.VNOJ_HANDLE }}
+          VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
