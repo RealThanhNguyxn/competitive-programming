@@ -7,6 +7,10 @@ on:
         description: Preview without committing
         type: boolean
         default: true
+      run_migration:
+        description: Also run the existing archive layout and image backfill
+        type: boolean
+        default: true
   schedule:
     - cron: '20 0 * * *'
 
@@ -26,6 +30,7 @@ jobs:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
       - name: Competitive Programming Sync
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.run_migration }}
         uses: ThanhNguyxnOrg/cp-sync@v1
         with:
           config: cp-sync.yml
@@ -46,3 +51,12 @@ jobs:
           dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         env:
           ATCODER_HANDLE: ${{ vars.ATCODER_HANDLE }}
+      - name: Archive CSES submissions
+        if: ${{ vars.CSES_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-cses.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          CSES_HANDLE: ${{ vars.CSES_HANDLE }}
+          CSES_COOKIE: ${{ secrets.CSES_COOKIE }}
