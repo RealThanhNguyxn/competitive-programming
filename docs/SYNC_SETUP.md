@@ -7,9 +7,16 @@ This repository follows the [Competitive Programming Sync action](https://github
 | LeetCode | `LEETCODE_HANDLE`: the username on the LeetCode profile, not the display name. The old workflow did not need this variable. | `LEETCODE_SESSION` and `LEETCODE_CSRF_TOKEN`: the values of the `LEETCODE_SESSION` and `csrftoken` cookies from the same signed-in session. |
 | Codeforces | `CF_HANDLE`: the handle from the Codeforces profile. | `CF_API_KEY` and `CF_API_SECRET`: obtain both from [API settings](https://codeforces.com/settings/api) for the account being archived. |
 | HackerRank | `HR_USERNAME`: the community username, not the display name. | `HR_COOKIE`: the value of `_hrank_session` or the signed-in browser's full Cookie header value containing it. |
+| DMOJ | `DMOJ_HANDLE`: username from the URL of the DMOJ account whose submissions you want to archive. | `DMOJ_TOKEN`: generate an API token in [Edit Profile](https://dmoj.ca/edit/profile/) and save the value without a `Bearer` prefix. Alternatively set `DMOJ_COOKIE` to the signed-in Cookie header value containing `sessionid`. A token takes precedence. |
 | CodeChef | `CODECHEF_HANDLE`: the username in the submitting account's `https://www.codechef.com/users/<username>` URL. | `CODECHEF_COOKIE`: the full signed-in Cookie request header value from `www.codechef.com`. |
 
 See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. Never paste credentials into the configuration, workflow, or logs.
+
+### DMOJ
+
+Set `DMOJ_HANDLE` to enable **Archive DMOJ submissions** in the daily workflow. Preview first with **Preview without committing** checked and the migration and VNOJ verification inputs unchecked. Only run with writes enabled once the preview shows the expected DMOJ path.
+
+If the hosted runner reports a Cloudflare challenge on DMOJ source, the preview cannot verify the source or statement and has not validated the token. The existing `CP_SYNC_SELF_HOSTED` option (runner label `cp-sync`) currently routes SPOJ and VNOJ only; enabling it does not move DMOJ.
 
 ### CodeChef
 
@@ -24,7 +31,7 @@ The CodeChef-only preview can run independently of other judges. Write runs use 
 ## First run
 
 1. Open **Actions → Competitive Programming Sync → Run workflow** and leave **Preview without committing** checked.
-2. Inspect the **Competitive Programming Sync** step for the expected judge paths and any authentication or source warnings. A successful run with zero matching submissions does not establish that every credential worked; there may be nothing new to import.
+2. Inspect the relevant judge step (for DMOJ, **Archive DMOJ submissions**) for the expected paths and any authentication or source warnings. A successful run with zero matching submissions does not establish that every credential worked; there may be nothing new to import.
 3. Run again with preview unchecked to enable writes for that run. The workflow also runs daily at **00:20 UTC** on the default branch (without preview). The built-in Actions token needs `contents: write` and must be allowed to push to the selected branch.
 
 ## Existing files and checkpoints
