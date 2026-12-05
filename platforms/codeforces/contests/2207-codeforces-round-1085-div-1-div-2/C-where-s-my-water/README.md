@@ -41,53 +41,17 @@ For each test case, output a single integer — the maximum number of water til
 
 ```
 6
-
-
-
 7 4
-
-
-
 1 3 1 2 3 1 1
-
-
-
 8 10
-
-
-
 7 5 1 3 2 5 6 8
-
-
-
 1 1
-
-
-
 1
-
-
-
 10 20
-
-
-
 5 2 1 2 1 3 6 7 1 1
-
-
-
 5 1000000000
-
-
-
 1 420420420 1 420420420 1
-
-
-
 1 1000000000
-
-
-
 1
 ```
 
@@ -95,25 +59,10 @@ For each test case, output a single integer — the maximum number of water til
 
 ```
 14
-
-
-
 43
-
-
-
 0
-
-
-
 170
-
-
-
 3738738738
-
-
-
 999999999
 ```
 

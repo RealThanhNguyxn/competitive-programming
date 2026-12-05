@@ -43,53 +43,17 @@ For each test case, output a single integer — the number of satisfying arrays
 
 ```
 6
-
-
-
 3
-
-
-
 3 3 1
-
-
-
 3
-
-
-
 2 1 3
-
-
-
 1
-
-
-
 0
-
-
-
 1
-
-
-
 2
-
-
-
 4
-
-
-
 7 5 2 2
-
-
-
 6
-
-
-
 6 6 6 4 3 3
 ```
 
@@ -97,25 +61,10 @@ For each test case, output a single integer — the number of satisfying arrays
 
 ```
 6
-
-
-
 0
-
-
-
 1
-
-
-
 0
-
-
-
 0
-
-
-
 360
 ```
 

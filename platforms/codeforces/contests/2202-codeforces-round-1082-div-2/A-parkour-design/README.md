@@ -45,49 +45,16 @@ You can output the answer in any case. For example, the strings "yEs", "yes", an
 
 ```
 11
-
-
-
 2 1
-
-
-
 3 0
-
-
-
 4 -1
-
-
-
 4 1
-
-
-
 14 1
-
-
-
 1 -4
-
-
-
 3 -1
-
-
-
 2 10
-
-
-
 24 -1
-
-
-
 24 -3
-
-
-
 8 4
 ```
 
@@ -95,45 +62,15 @@ You can output the answer in any case. For example, the strings "yEs", "yes", an
 
 ```
 YES
-
-
-
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 YES
 ```
 

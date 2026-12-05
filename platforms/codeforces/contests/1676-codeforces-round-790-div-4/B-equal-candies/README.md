@@ -31,45 +31,15 @@ For each test case, print a single integer denoting the minimum number of candie
 
 ```
 5
-
-
-
 5
-
-
-
 1 2 3 4 5
-
-
-
 6
-
-
-
 1000 1000 5 1000 1000 1000
-
-
-
 10
-
-
-
 1 2 3 5 1 2 7 9 13 5
-
-
-
 3
-
-
-
 8 8 8
-
-
-
 1
-
-
-
 10000000
 ```
 

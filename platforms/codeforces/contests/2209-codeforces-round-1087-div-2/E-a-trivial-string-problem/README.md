@@ -39,109 +39,31 @@ For each query, output an integer representing the value of the expression.
 
 ```
 6
-
-
-
 1 1
-
-
-
 a
-
-
-
 1 1
-
-
-
 5 2
-
-
-
 aaaaa
-
-
-
 1 5
-
-
-
 2 4
-
-
-
 6 2
-
-
-
 abcdef
-
-
-
 1 6
-
-
-
 3 5
-
-
-
 6 3
-
-
-
 abaaba
-
-
-
 1 6
-
-
-
 1 3
-
-
-
 2 6
-
-
-
 7 3
-
-
-
 abcabca
-
-
-
 1 7
-
-
-
 2 7
-
-
-
 4 7
-
-
-
 8 3
-
-
-
 aababaac
-
-
-
 1 8
-
-
-
 2 8
-
-
-
 3 7
 ```
 
@@ -149,57 +71,18 @@ aababaac
 
 ```
 1
-
-
-
 15
-
-
-
 6
-
-
-
 6
-
-
-
 3
-
-
-
 14
-
-
-
 4
-
-
-
 7
-
-
-
 12
-
-
-
 9
-
-
-
 5
-
-
-
 13
-
-
-
 14
-
-
-
 7
 ```
 

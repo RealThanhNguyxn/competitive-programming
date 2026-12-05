@@ -25,21 +25,9 @@ For each test case, print one integer — the result of the expression.
 
 ```
 4
-
-
-
 4+2
-
-
-
 0+0
-
-
-
 3+7
-
-
-
 8+9
 ```
 

@@ -52,117 +52,33 @@ You can output the answer in any case. For example, the strings "yEs", "yes", an
 
 ```
 2
-
-
-
 3 9
-
-
-
 2 2
-
-
-
 3 3
-
-
-
 2 3
-
-
-
 3 1
-
-
-
 3 2
-
-
-
 1 1
-
-
-
 1 2
-
-
-
 2 1
-
-
-
 1 3
-
-
-
 5 17
-
-
-
 2 1
-
-
-
 4 5
-
-
-
 4 1
-
-
-
 3 3
-
-
-
 3 1
-
-
-
 3 5
-
-
-
 1 3
-
-
-
 1 5
-
-
-
 1 1
-
-
-
 5 3
-
-
-
 5 5
-
-
-
 5 1
-
-
-
 1 4
-
-
-
 5 2
-
-
-
 5 4
-
-
-
 1 2
-
-
-
 2 5
 ```
 
@@ -170,105 +86,30 @@ You can output the answer in any case. For example, the strings "yEs", "yes", an
 
 ```
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 YES
-
-
-
 YES
 ```
 

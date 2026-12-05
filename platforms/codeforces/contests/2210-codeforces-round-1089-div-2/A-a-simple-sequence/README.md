@@ -35,21 +35,9 @@ If multiple valid permutations exist, you may output any of them.
 
 ```
 4
-
-
-
 2
-
-
-
 3
-
-
-
 4
-
-
-
 5
 ```
 

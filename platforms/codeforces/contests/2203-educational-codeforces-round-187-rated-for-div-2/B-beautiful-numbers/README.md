@@ -29,21 +29,9 @@ For each test case, print a single integer — the minimum number of moves (pos
 
 ```
 4
-
-
-
 1
-
-
-
 37
-
-
-
 645
-
-
-
 2374236843276813
 ```
 
@@ -51,17 +39,8 @@ For each test case, print a single integer — the minimum number of moves (pos
 
 ```
 0
-
-
-
 1
-
-
-
 2
-
-
-
 12
 ```
 

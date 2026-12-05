@@ -40,37 +40,13 @@ If there are multiple possible solutions, you may output any.
 
 ```
 4
-
-
-
 3
-
-
-
 101
-
-
-
 3
-
-
-
 100
-
-
-
 4
-
-
-
 0000
-
-
-
 4
-
-
-
 1010
 ```
 
@@ -78,25 +54,10 @@ If there are multiple possible solutions, you may output any.
 
 ```
 1
-
-
-
 2
-
-
-
 -1
-
-
-
 0
-
-
-
 2
-
-
-
 1 3
 ```
 

@@ -36,53 +36,17 @@ For each test case, output $n$ numbers on a new line: the answer for $i=1,2,\ldo
 
 ```
 6
-
-
-
 1
-
-
-
 1
-
-
-
 4
-
-
-
 4 2 1 3
-
-
-
 5
-
-
-
 4 1 3 5 2
-
-
-
 6
-
-
-
 1 4 3 5 2 6
-
-
-
 6
-
-
-
 1 5 3 4 2 6
-
-
-
 8
-
-
-
 4 3 7 5 1 6 8 2
 ```
 
@@ -90,25 +54,10 @@ For each test case, output $n$ numbers on a new line: the answer for $i=1,2,\ldo
 
 ```
 1
-
-
-
 2 4 2 3
-
-
-
 3 2 5 2 3
-
-
-
 2 3 3 3 3 2
-
-
-
 2 3 5 5 3 2
-
-
-
 3 3 3 5 2 5 2 3
 ```
 

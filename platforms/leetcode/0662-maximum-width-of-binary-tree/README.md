@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/03/width1-tree.jpg" style="width: 359px; height: 302px;" />
+<img alt="" src="images/2b55c9f2c3d8336055fe6fdc0fa70a7c2a365e29308b47314cc0b82598dc6b8f.jpg" style="width: 359px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [1,3,2,5,3,null,9]
 <strong>Output:</strong> 4
@@ -16,7 +16,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/14/maximum-width-of-binary-tree-v3.jpg" style="width: 442px; height: 422px;" />
+<img alt="" src="images/49eb7f3401911683de1ce272f60df1588cdb50352e5899cf6523b4e7bd08f4ca.jpg" style="width: 442px; height: 422px;" />
 <pre>
 <strong>Input:</strong> root = [1,3,2,5,null,null,9,6,null,7]
 <strong>Output:</strong> 7
@@ -24,7 +24,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/03/width3-tree.jpg" style="width: 289px; height: 299px;" />
+<img alt="" src="images/e7f84500d8c813aaf384deecb029b2a0ddbfdf6432883c5f651e19ba563d3d58.jpg" style="width: 289px; height: 299px;" />
 <pre>
 <strong>Input:</strong> root = [1,3,2,5]
 <strong>Output:</strong> 2

@@ -21,7 +21,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/06/01/flood1-grid.jpg" style="width: 613px; height: 253px;" /></p>
+<p><img alt="" src="images/6a937e53663c948def36020f3d0d73d94eec4ebb5ea8a80f19779cd199fddaaa.jpg" style="width: 613px; height: 253px;" /></p>
 
 <p>From the center of the image with position <code>(sr, sc) = (1, 1)</code> (i.e., the red pixel), all pixels connected by a path of the same color as the starting pixel (i.e., the blue pixels) are colored with the new color.</p>
 

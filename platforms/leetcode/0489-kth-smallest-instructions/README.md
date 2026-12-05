@@ -16,7 +16,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/10/12/ex1.png" style="width: 300px; height: 229px;" /></p>
+<p><img alt="" src="images/44a6f430b45793eb9f658d8ed54b6b829859c3306b0458dc6c21bafb038bff6c.png" style="width: 300px; height: 229px;" /></p>
 
 <pre>
 <strong>Input:</strong> destination = [2,3], k = 1
@@ -27,7 +27,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/10/12/ex2.png" style="width: 300px; height: 229px;" /></strong></p>
+<p><strong><img alt="" src="images/fef349fa6119dd461eaca5fee6fbb7a542ee5b555cd285146bd1f657c43578cb.png" style="width: 300px; height: 229px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> destination = [2,3], k = 2
@@ -36,7 +36,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/10/12/ex3.png" style="width: 300px; height: 229px;" /></strong></p>
+<p><strong><img alt="" src="images/2dff1ea154a0962b640bebfbfba13af553c4b78698f5b5a6930659e6a8c5f725.png" style="width: 300px; height: 229px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> destination = [2,3], k = 3

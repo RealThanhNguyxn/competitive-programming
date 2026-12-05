@@ -45,53 +45,17 @@ For each test case, output the maximum number of operations that can be done on 
 
 ```
 4
-
-
-
 7
-
-
-
 1 2 3 4 5 6 7
-
-
-
 1 2 3 4 5 6 7
-
-
-
 3
-
-
-
 67 67 67
-
-
-
 67 67 67
-
-
-
 6
-
-
-
 8 10 10 12 12 14
-
-
-
 8 10 10 12 12 14
-
-
-
 8
-
-
-
 2 4 8 16 32 64 128 256
-
-
-
 2 4 8 16 32 64 128 256
 ```
 
@@ -99,17 +63,8 @@ For each test case, output the maximum number of operations that can be done on 
 
 ```
 6
-
-
-
 0
-
-
-
 2
-
-
-
 1
 ```
 

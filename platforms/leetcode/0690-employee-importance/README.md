@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/31/emp1-tree.jpg" style="width: 400px; height: 258px;" />
+<img alt="" src="images/5f07a9ebdd704bb441622c649f6deef1f8befb0cd48ffd92052dc02f6d32888b.jpg" style="width: 400px; height: 258px;" />
 <pre>
 <strong>Input:</strong> employees = [[1,5,[2,3]],[2,3,[]],[3,3,[]]], id = 1
 <strong>Output:</strong> 11
@@ -22,7 +22,7 @@ Thus, the total importance value of employee 1 is 5 + 3 + 3 = 11.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/31/emp2-tree.jpg" style="width: 362px; height: 361px;" />
+<img alt="" src="images/1cf1ebdc893a37d02422314351768d049984533c1e85f4aa13ee310313fc8138.jpg" style="width: 362px; height: 361px;" />
 <pre>
 <strong>Input:</strong> employees = [[1,2,[5]],[5,-3,[]]], id = 5
 <strong>Output:</strong> -3

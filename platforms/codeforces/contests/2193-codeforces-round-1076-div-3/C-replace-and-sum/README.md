@@ -38,81 +38,24 @@ For each test case, output $q$ numbers separated by spaces — the maximum value
 
 ```
 4
-
-
-
 3 1
-
-
-
 3 2 1
-
-
-
 1 2 3
-
-
-
 1 3
-
-
-
 1 1
-
-
-
 1
-
-
-
 2
-
-
-
 1 1
-
-
-
 3 2
-
-
-
 6 7 5
-
-
-
 9 6 8
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 4 3
-
-
-
 4 3 2 1
-
-
-
 5 1 3 1
-
-
-
 1 2
-
-
-
 2 4
-
-
-
 3 4
 ```
 
@@ -120,17 +63,8 @@ For each test case, output $q$ numbers separated by spaces — the maximum value
 
 ```
 9
-
-
-
 2
-
-
-
 17 16
-
-
-
 8 7 4
 ```
 

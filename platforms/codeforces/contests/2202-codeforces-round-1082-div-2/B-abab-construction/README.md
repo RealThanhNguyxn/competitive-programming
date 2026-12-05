@@ -50,37 +50,13 @@ You can output the answer in any case. For example, the strings "yEs", "yes", "Y
 
 ```
 4
-
-
-
 5
-
-
-
 ababa
-
-
-
 5
-
-
-
 baaba
-
-
-
 5
-
-
-
 ?b?ab
-
-
-
 6
-
-
-
 aa?b?b
 ```
 
@@ -88,17 +64,8 @@ aa?b?b
 
 ```
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
 ```
 

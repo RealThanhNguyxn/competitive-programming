@@ -51,45 +51,15 @@ For each test case, print a single integer — the sum of the scores of all sub
 
 ```
 5
-
-
-
 1
-
-
-
 (
-
-
-
 6
-
-
-
 ()()()
-
-
-
 6
-
-
-
 (())()
-
-
-
 8
-
-
-
 (())()()
-
-
-
 22
-
-
-
 ()()())()()(()()()((()
 ```
 
@@ -97,21 +67,9 @@ For each test case, print a single integer — the sum of the scores of all sub
 
 ```
 0
-
-
-
 4
-
-
-
 0
-
-
-
 22
-
-
-
 563070
 ```
 

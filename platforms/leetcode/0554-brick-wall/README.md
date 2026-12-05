@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2025/01/17/a.png" style="width: 400px; height: 384px;" />
+<img alt="" src="images/0ad3ae9b11abea830d678af07762c2853bfd04279fea7a4d05e655cc389137e9.png" style="width: 400px; height: 384px;" />
 <pre>
 <strong>Input:</strong> wall = [[1,2,2,1],[3,1,2],[1,3,2],[2,4],[3,1,2],[1,3,1,1]]
 <strong>Output:</strong> 2

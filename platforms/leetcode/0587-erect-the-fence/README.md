@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/erect2-plane.jpg" style="width: 400px; height: 393px;" />
+<img alt="" src="images/a85979ce2dd60eadecd296d1901e881e37f6f8b119212b9d20c6c6a6055e5d70.jpg" style="width: 400px; height: 393px;" />
 <pre>
 <strong>Input:</strong> trees = [[1,1],[2,2],[2,0],[2,4],[3,3],[4,2]]
 <strong>Output:</strong> [[1,1],[2,0],[4,2],[3,3],[2,4]]
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/erect1-plane.jpg" style="width: 400px; height: 393px;" />
+<img alt="" src="images/6a8042d10c114ba105f4aef2edc5c8dc1091cc47b4bdcfbfb68611219b9ea4d5.jpg" style="width: 400px; height: 393px;" />
 <pre>
 <strong>Input:</strong> trees = [[1,2],[2,2],[4,2]]
 <strong>Output:</strong> [[4,2],[2,2],[1,2]]

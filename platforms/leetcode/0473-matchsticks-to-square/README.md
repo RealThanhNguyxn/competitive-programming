@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/09/matchsticks1-grid.jpg" style="width: 253px; height: 253px;" />
+<img alt="" src="images/cc65cf77c81d167ed5834042bd2b301f49dde04422457a6aef7e09e163164474.jpg" style="width: 253px; height: 253px;" />
 <pre>
 <strong>Input:</strong> matchsticks = [1,1,2,2,2]
 <strong>Output:</strong> true

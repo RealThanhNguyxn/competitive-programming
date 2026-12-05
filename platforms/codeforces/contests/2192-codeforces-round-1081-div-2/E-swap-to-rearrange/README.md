@@ -40,53 +40,17 @@ If there are multiple possible answers, you many output any.
 
 ```
 4
-
-
-
 4
-
-
-
 1 1 3 3
-
-
-
 2 2 4 4
-
-
-
 3
-
-
-
 1 2 1
-
-
-
 3 3 1
-
-
-
 3
-
-
-
 1 2 3
-
-
-
 2 3 1
-
-
-
 4
-
-
-
 1 2 2 4
-
-
-
 3 1 4 3
 ```
 

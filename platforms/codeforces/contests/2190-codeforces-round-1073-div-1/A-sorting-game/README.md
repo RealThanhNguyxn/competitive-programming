@@ -42,29 +42,11 @@ The sequence of indices you print must form a valid move according to the rules 
 
 ```
 3
-
-
-
 3
-
-
-
 000
-
-
-
 2
-
-
-
 10
-
-
-
 3
-
-
-
 101
 ```
 
@@ -72,29 +54,11 @@ The sequence of indices you print must form a valid move according to the rules 
 
 ```
 Bob
-
-
-
 Alice
-
-
-
 2
-
-
-
 1 2
-
-
-
 Alice
-
-
-
 2
-
-
-
 1 2
 ```
 

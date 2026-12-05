@@ -41,37 +41,13 @@ Output the minimum number of operations needed to make the array not sorted.
 
 ```
 4
-
-
-
 2
-
-
-
 1 1
-
-
-
 4
-
-
-
 1 8 10 13
-
-
-
 3
-
-
-
 1 3 2
-
-
-
 3
-
-
-
 1 9 14
 ```
 

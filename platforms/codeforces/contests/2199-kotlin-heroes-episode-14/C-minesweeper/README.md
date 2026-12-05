@@ -36,25 +36,10 @@ For each test case, output the answer as follows:
 
 ```
 5
-
-
-
 1
-
-
-
 4
-
-
-
 8
-
-
-
 10
-
-
-
 9
 ```
 

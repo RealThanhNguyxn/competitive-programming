@@ -43,13 +43,7 @@ Your output will be accepted if it satisfies all conditions and the maximum size
 
 ```
 2
-
-
-
 1
-
-
-
 2
 ```
 

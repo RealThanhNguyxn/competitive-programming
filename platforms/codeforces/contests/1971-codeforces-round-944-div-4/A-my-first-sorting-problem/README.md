@@ -27,45 +27,15 @@ For each test case, output two integers: the minimum of $x$ and $y$, followed by
 
 ```
 10
-
-
-
 1 9
-
-
-
 8 4
-
-
-
 1 4
-
-
-
 3 4
-
-
-
 2 0
-
-
-
 2 4
-
-
-
 6 9
-
-
-
 3 3
-
-
-
 0 0
-
-
-
 9 9
 ```
 

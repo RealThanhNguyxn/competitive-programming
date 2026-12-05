@@ -16,7 +16,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/26/trees1.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/49696ada2519a8f01a9b5f9e7ff99b689c35fd932d94fe6fc1d8bc7d05e4b969.jpg" style="width: 242px; height: 242px;" />
 <pre>
 <strong>Input:</strong> forest = [[1,2,3],[0,0,4],[7,6,5]]
 <strong>Output:</strong> 6
@@ -24,7 +24,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/26/trees2.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/f26f6744b906562145e9fd1dc36ba7fd9f84fb573c53eba9d408343b9c0f5056.jpg" style="width: 242px; height: 242px;" />
 <pre>
 <strong>Input:</strong> forest = [[1,2,3],[0,0,0],[7,6,5]]
 <strong>Output:</strong> -1

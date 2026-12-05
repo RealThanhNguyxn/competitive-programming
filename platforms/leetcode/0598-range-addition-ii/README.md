@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/02/ex1.jpg" style="width: 750px; height: 176px;" />
+<img alt="" src="images/651783e78774e02be6cb2fc4047c8bb316d4e65c7df18f894863396bf4175bde.jpg" style="width: 750px; height: 176px;" />
 <pre>
 <strong>Input:</strong> m = 3, n = 3, ops = [[2,2],[3,3]]
 <strong>Output:</strong> 4

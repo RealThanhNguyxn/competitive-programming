@@ -32,9 +32,6 @@ For each $i$ from $1$ to $n$, output a single integer — $f([a_1, a_2, \dots, a
 
 ```
 5
-
-
-
 -1 1 -1 3 -1
 ```
 
@@ -48,9 +45,6 @@ For each $i$ from $1$ to $n$, output a single integer — $f([a_1, a_2, \dots, a
 
 ```
 7
-
-
-
 3 5 -1 -1 -1 -1 1
 ```
 
@@ -64,9 +58,6 @@ For each $i$ from $1$ to $n$, output a single integer — $f([a_1, a_2, \dots, a
 
 ```
 10
-
-
-
 3 8 5 1 0 0 7 2 2 8
 ```
 

@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/15/smbt1.jpg" style="width: 431px; height: 302px;" />
+<img alt="" src="images/f178bc20b7304ce7b3fcc08d215b5b5d1ac2a565624753a4d1b6d2b7156e1934.jpg" style="width: 431px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [2,2,5,null,null,5,7]
 <strong>Output:</strong> 5
@@ -16,7 +16,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/15/smbt2.jpg" style="width: 321px; height: 182px;" />
+<img alt="" src="images/154e06efb140aeabb2025b57f4db6271d5fbf96fd69a0ecf989e3170298f07ee.jpg" style="width: 321px; height: 182px;" />
 <pre>
 <strong>Input:</strong> root = [2,2,2]
 <strong>Output:</strong> -1

@@ -35,29 +35,11 @@ For each test case, print one integer  — the minimum number of operations to 
 
 ```
 3
-
-
-
 6
-
-
-
 3 4 2 4 1 2
-
-
-
 3
-
-
-
 1000 1002 998
-
-
-
 2
-
-
-
 12 11
 ```
 

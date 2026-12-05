@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/09/arrangecoins1-grid.jpg" style="width: 253px; height: 253px;" />
+<img alt="" src="images/25968e2c9313a52c667ae4fdcbf9bad7535d20927cc99288adda00f1c53fe581.jpg" style="width: 253px; height: 253px;" />
 <pre>
 <strong>Input:</strong> n = 5
 <strong>Output:</strong> 2
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/09/arrangecoins2-grid.jpg" style="width: 333px; height: 333px;" />
+<img alt="" src="images/96f22013d543e05858cc8d1ee2bd5a34a3f1c52c6c1b6eef79f00e2e2a24e58b.jpg" style="width: 333px; height: 333px;" />
 <pre>
 <strong>Input:</strong> n = 8
 <strong>Output:</strong> 3

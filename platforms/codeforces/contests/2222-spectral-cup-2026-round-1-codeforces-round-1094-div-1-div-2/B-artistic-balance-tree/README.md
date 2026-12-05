@@ -40,77 +40,23 @@ For each test case, output a single integer — the minimum possible sum of the 
 
 ```
 6
-
-
-
 7 4
-
-
-
 1 2 3 4 5 6 7
-
-
-
 1 2 3 4
-
-
-
 7 4
-
-
-
 1 -2 3 4 -5 -6 -7
-
-
-
 7 6 5 4
-
-
-
 7 5
-
-
-
 21 -45 234 -8 423 12 -987
-
-
-
 6 6 6 6 6
-
-
-
 7 5
-
-
-
 -21 45 -234 8 -423 -12 987
-
-
-
 7 7 7 7 7
-
-
-
 7 3
-
-
-
 -1 2 -3 4 5 6 7
-
-
-
 1 2 3
-
-
-
 7 3
-
-
-
 -1 -2 -3 -4 -5 -6 -7
-
-
-
 1 2 3
 ```
 
@@ -118,25 +64,10 @@ For each test case, output a single integer — the minimum possible sum of the 
 
 ```
 6
-
-
-
 -20
-
-
-
 -362
-
-
-
 -637
-
-
-
 2
-
-
-
 -25
 ```
 

@@ -29,17 +29,8 @@ For each test case, output one integer — the answer to the problem.
 
 ```
 3
-
-
-
 1
-
-
-
 18
-
-
-
 998244360
 ```
 
@@ -47,13 +38,7 @@ For each test case, output one integer — the answer to the problem.
 
 ```
 0
-
-
-
 10
-
-
-
 10
 ```
 

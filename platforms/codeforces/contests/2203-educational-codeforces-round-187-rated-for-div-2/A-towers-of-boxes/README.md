@@ -31,17 +31,8 @@ For each test case, print one integer — the minimum number of towers.
 
 ```
 3
-
-
-
 8 10 20
-
-
-
 8 1 20
-
-
-
 5 3 2
 ```
 
@@ -49,13 +40,7 @@ For each test case, print one integer — the minimum number of towers.
 
 ```
 3
-
-
-
 1
-
-
-
 5
 ```
 

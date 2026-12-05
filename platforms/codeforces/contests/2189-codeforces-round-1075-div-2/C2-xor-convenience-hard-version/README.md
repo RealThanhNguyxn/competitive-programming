@@ -35,13 +35,7 @@ If multiple solutions exist, output any of them.
 
 ```
 2
-
-
-
 3
-
-
-
 4
 ```
 

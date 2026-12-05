@@ -44,77 +44,23 @@ Then $m$ lines follow, each line containing three distinct positive integers $a_
 
 ```
 2
-
-
-
 8
-
-
-
 -10 1
-
-
-
 -2 6
-
-
-
 5 10
-
-
-
 8 -9
-
-
-
 -1 -2
-
-
-
 3 0
-
-
-
 0 3
-
-
-
 1 -8
-
-
-
 8
-
-
-
 8 8
-
-
-
 -5 3
-
-
-
 -4 1
-
-
-
 5 7
-
-
-
 10 10
-
-
-
 -3 5
-
-
-
 -8 -10
-
-
-
 -7 -1
 ```
 
@@ -122,49 +68,16 @@ Then $m$ lines follow, each line containing three distinct positive integers $a_
 
 ```
 8
-
-
-
 6 5 8
-
-
-
 6 8 4
-
-
-
 1 6 5
-
-
-
 7 1 6
-
-
-
 2 7 1
-
-
-
 3 2 7
-
-
-
 3 7 6
-
-
-
 3 6 4
-
-
-
 2
-
-
-
 2 3 8
-
-
-
 6 2 3
 ```
 

@@ -38,53 +38,17 @@ For each test cases, output a single integer denoting the number of arrays $X'$ 
 
 ```
 6
-
-
-
 3
-
-
-
 -1 0 -1
-
-
-
 4
-
-
-
 -1 -1 1 -1
-
-
-
 5
-
-
-
 -1 -1 -1 -1 -1
-
-
-
 4
-
-
-
 -1 0 2 3
-
-
-
 4
-
-
-
 1 1 2 3
-
-
-
 4
-
-
-
 0 0 0 1
 ```
 
@@ -92,25 +56,10 @@ For each test cases, output a single integer denoting the number of arrays $X'$ 
 
 ```
 2
-
-
-
 3
-
-
-
 42
-
-
-
 1
-
-
-
 0
-
-
-
 0
 ```
 

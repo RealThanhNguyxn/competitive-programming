@@ -29,29 +29,11 @@ For each test case, output a single integer — the value of $f(x, k)$.
 
 ```
 6
-
-
-
 67 1
-
-
-
 7 3
-
-
-
 100 12
-
-
-
 1 1043
-
-
-
 1526 1043
-
-
-
 88946092640567295 100000000000000000
 ```
 
@@ -59,25 +41,10 @@ For each test case, output a single integer — the value of $f(x, k)$.
 
 ```
 1
-
-
-
 7
-
-
-
 32
-
-
-
 3128
-
-
-
 4167
-
-
-
 398158383604301822
 ```
 

@@ -13,14 +13,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/15/addrow-tree.jpg" style="width: 500px; height: 231px;" />
+<img alt="" src="images/19aca508d2ed23d66e0762c233cbfaff8ea14d7478df8da7b260c665ed49dd2f.jpg" style="width: 500px; height: 231px;" />
 <pre>
 <strong>Input:</strong> root = [4,2,6,3,1,5], val = 1, depth = 2
 <strong>Output:</strong> [4,1,1,2,null,null,6,3,1,5]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/11/add2-tree.jpg" style="width: 500px; height: 277px;" />
+<img alt="" src="images/b7de8a0dbe9d74ac7ed9558a8344cad4de8775a993aa16bd118b08146bbd9159.jpg" style="width: 500px; height: 277px;" />
 <pre>
 <strong>Input:</strong> root = [4,2,null,3,1], val = 1, depth = 3
 <strong>Output:</strong> [4,2,null,1,1,3,null,null,1]

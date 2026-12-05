@@ -35,25 +35,10 @@ For each test case, output a single integer — the minimum possible value of $n
 
 ```
 5
-
-
-
 1 1 1
-
-
-
 2 0 0
-
-
-
 1 1 0
-
-
-
 0 0 1000000000
-
-
-
 1000000000 1000000000 1000000000
 ```
 
@@ -61,21 +46,9 @@ For each test case, output a single integer — the minimum possible value of $n
 
 ```
 7
-
-
-
 5
-
-
-
 5
-
-
-
 3000000000
-
-
-
 7000000000
 ```
 

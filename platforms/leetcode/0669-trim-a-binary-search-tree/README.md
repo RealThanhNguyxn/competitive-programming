@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/09/trim1.jpg" style="width: 450px; height: 126px;" />
+<img alt="" src="images/68de718553c6edfdfb4d5d6038098f29150e21e9052c3820b5b2f6377ed59dca.jpg" style="width: 450px; height: 126px;" />
 <pre>
 <strong>Input:</strong> root = [1,0,2], low = 1, high = 2
 <strong>Output:</strong> [1,null,2]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/09/trim2.jpg" style="width: 450px; height: 277px;" />
+<img alt="" src="images/d92f5e3ff9110982f9b692cf77c10fefafa21638ad2c2749ddae3cb9a585dd63.jpg" style="width: 450px; height: 277px;" />
 <pre>
 <strong>Input:</strong> root = [3,0,4,null,2,null,null,1], low = 1, high = 3
 <strong>Output:</strong> [3,2,null,1]

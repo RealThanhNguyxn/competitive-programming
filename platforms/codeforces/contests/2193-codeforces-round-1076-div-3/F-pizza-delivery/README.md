@@ -37,53 +37,17 @@ For each test case, output a single integer on a separate line — the minimum t
 
 ```
 4
-
-
-
 1 2 3 5 2
-
-
-
 4
-
-
-
 4
-
-
-
 3 1 3 5 2
-
-
-
 3 4 3
-
-
-
 5 4 1
-
-
-
 6 1 2 7 3
-
-
-
 5 2 3 5 5 3
-
-
-
 6 4 3 1 4 1
-
-
-
 5 6 9 8 6
-
-
-
 7 7 7 7 7
-
-
-
 3 1 8 8 3
 ```
 
@@ -91,17 +55,8 @@ For each test case, output a single integer on a separate line — the minimum t
 
 ```
 6
-
-
-
 13
-
-
-
 19
-
-
-
 15
 ```
 

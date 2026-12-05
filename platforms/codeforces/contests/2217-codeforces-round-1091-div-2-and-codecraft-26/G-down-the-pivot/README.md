@@ -35,29 +35,11 @@ For each test case, output a single integer on a new line — the number of lab
 
 ```
 6
-
-
-
 2 0
-
-
-
 2 1
-
-
-
 1 1
-
-
-
 7 6
-
-
-
 69 67
-
-
-
 314159 42
 ```
 
@@ -65,25 +47,10 @@ For each test case, output a single integer on a new line — the number of lab
 
 ```
 2
-
-
-
 4
-
-
-
 1
-
-
-
 2016
-
-
-
 382216284
-
-
-
 559671824
 ```
 

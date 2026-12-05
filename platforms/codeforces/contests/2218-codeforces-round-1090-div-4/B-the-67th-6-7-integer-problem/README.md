@@ -29,21 +29,9 @@ For each test case, output the maximum sum of $a$ after negating $6$ out of the 
 
 ```
 4
-
-
-
 41 41 41 41 41 41 41
-
-
-
 6 9 4 20 6 7 67
-
-
-
 1 2 3 4 5 6 7
-
-
-
 6 7 6 7 6 7 6
 ```
 
@@ -51,17 +39,8 @@ For each test case, output the maximum sum of $a$ after negating $6$ out of the 
 
 ```
 -205
-
-
-
 15
-
-
-
 -14
-
-
-
 -31
 ```
 

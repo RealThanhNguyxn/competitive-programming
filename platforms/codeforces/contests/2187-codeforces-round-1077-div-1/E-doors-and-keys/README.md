@@ -55,65 +55,20 @@ For each test case, output $n$ integers, where the $i$-th integer represents the
 
 ```
 5
-
-
-
 1
-
-
-
 0
-
-
-
 0
-
-
-
 1
-
-
-
 2
-
-
-
 0
-
-
-
 1
-
-
-
 114514
-
-
-
 1
-
-
-
 4
-
-
-
 0 9 10 9
-
-
-
 1101
-
-
-
 10
-
-
-
 0 1 4 2 3 14 10 18 7 25
-
-
-
 1110000001
 ```
 
@@ -121,21 +76,9 @@ For each test case, output $n$ integers, where the $i$-th integer represents the
 
 ```
 1
-
-
-
 3
-
-
-
 1
-
-
-
 1 2 5 6
-
-
-
 1 2 3 4 5 8 11 17 18 19
 ```
 

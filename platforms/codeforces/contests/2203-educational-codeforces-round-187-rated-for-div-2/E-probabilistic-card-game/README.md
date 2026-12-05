@@ -44,9 +44,6 @@ Note that the players minimize or maximize the real value of the expected score,
 
 ```
 5
-
-
-
 1 10 3 11 7
 ```
 
@@ -62,9 +59,6 @@ Note that the players minimize or maximize the real value of the expected score,
 
 ```
 6
-
-
-
 23 7 11 24 10 28
 ```
 
@@ -81,9 +75,6 @@ Note that the players minimize or maximize the real value of the expected score,
 
 ```
 9
-
-
-
 4 10 7 1 16 5 9 12 2
 ```
 

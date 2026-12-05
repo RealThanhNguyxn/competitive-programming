@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/20/tilt1.jpg" style="width: 712px; height: 182px;" />
+<img alt="" src="images/a56a5f0614f76b3257b2a5ca792669e25484c7d1a75ed0cbf78eceac79520d81.jpg" style="width: 712px; height: 182px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3]
 <strong>Output:</strong> 1
@@ -16,7 +16,7 @@ Sum of every tilt : 0 + 0 + 1 = 1
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/20/tilt2.jpg" style="width: 800px; height: 203px;" />
+<img alt="" src="images/ed48eee71332ecd919ef96d9b578463b20023da2c67f74e7498b32d2419003f9.jpg" style="width: 800px; height: 203px;" />
 <pre>
 <strong>Input:</strong> root = [4,2,9,3,5,null,7]
 <strong>Output:</strong> 15
@@ -31,7 +31,7 @@ Sum of every tilt : 0 + 0 + 0 + 2 + 7 + 6 = 15
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/20/tilt3.jpg" style="width: 800px; height: 293px;" />
+<img alt="" src="images/416f2199110737e6a796479b7977644694e87af8adffffe49ea00fff57a36d12.jpg" style="width: 800px; height: 293px;" />
 <pre>
 <strong>Input:</strong> root = [21,7,14,1,1,2,2,3,3]
 <strong>Output:</strong> 9

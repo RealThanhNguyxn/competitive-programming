@@ -33,45 +33,15 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 5
-
-
-
 2
-
-
-
 8 9
-
-
-
 3
-
-
-
 1 1 2
-
-
-
 4
-
-
-
 1 1 4 5
-
-
-
 5
-
-
-
 2 3 3 3 3
-
-
-
 4
-
-
-
 100000 100000 100000 100000
 ```
 

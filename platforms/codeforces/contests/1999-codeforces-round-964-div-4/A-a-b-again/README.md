@@ -25,37 +25,13 @@ For each test case, output a single integer — the sum of the digits of $n$.
 
 ```
 8
-
-
-
 77
-
-
-
 21
-
-
-
 40
-
-
-
 34
-
-
-
 19
-
-
-
 84
-
-
-
 10
-
-
-
 99
 ```
 

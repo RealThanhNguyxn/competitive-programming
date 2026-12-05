@@ -41,33 +41,12 @@ For each test case, output a single integer — the minimum pleasure Michelangel
 
 ```
 2
-
-
-
 3 3
-
-
-
 1 -2 3
-
-
-
 4 -5 2
-
-
-
 1 6 -1
-
-
-
 2 4
-
-
-
 -1 -1 -1 1
-
-
-
 -1 -1 -1 -1
 ```
 
@@ -75,9 +54,6 @@ For each test case, output a single integer — the minimum pleasure Michelangel
 
 ```
 3
-
-
-
 -5
 ```
 

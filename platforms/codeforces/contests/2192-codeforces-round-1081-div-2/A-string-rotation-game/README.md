@@ -39,37 +39,13 @@ For each testcase, output a single integer denoting the maximum score you can ac
 
 ```
 4
-
-
-
 4
-
-
-
 abcd
-
-
-
 4
-
-
-
 abbc
-
-
-
 4
-
-
-
 abba
-
-
-
 6
-
-
-
 abbccc
 ```
 
@@ -77,17 +53,8 @@ abbccc
 
 ```
 4
-
-
-
 4
-
-
-
 3
-
-
-
 4
 ```
 

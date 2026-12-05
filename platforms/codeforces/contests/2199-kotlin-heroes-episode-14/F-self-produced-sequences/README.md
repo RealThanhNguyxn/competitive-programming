@@ -36,45 +36,15 @@ For each test case, print a single integer — the number of self-produced subs
 
 ```
 5
-
-
-
 3
-
-
-
 1 1 2
-
-
-
 2
-
-
-
 0 0
-
-
-
 5
-
-
-
 0 1 0 1 0
-
-
-
 6
-
-
-
 1 0 2 2 1 1
-
-
-
 11
-
-
-
 2 0 3 1 0 0 2 3 0 3 2
 ```
 
@@ -82,20 +52,8 @@ For each test case, print a single integer — the number of self-produced subs
 
 ```
 2
-
-
-
 4
-
-
-
 12
-
-
-
 8
-
-
-
 41
 ```

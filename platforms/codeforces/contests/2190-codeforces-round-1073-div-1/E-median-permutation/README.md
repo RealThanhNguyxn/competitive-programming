@@ -42,45 +42,15 @@ For each test case, print a single integer — the number of permutations $p$ s
 
 ```
 5
-
-
-
 3
-
-
-
 1 3 2
-
-
-
 5
-
-
-
 0 5 4 1 0
-
-
-
 7
-
-
-
 0 0 1 0 0 7 0
-
-
-
 10
-
-
-
 1 10 0 0 0 0 0 0 0 0
-
-
-
 15
-
-
-
 0 0 10 0 0 15 0 0 6 7 0 1 0 0 3
 ```
 
@@ -88,21 +58,9 @@ For each test case, print a single integer — the number of permutations $p$ s
 
 ```
 1
-
-
-
 0
-
-
-
 10
-
-
-
 1
-
-
-
 4
 ```
 

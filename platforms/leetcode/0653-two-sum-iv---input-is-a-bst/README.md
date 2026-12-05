@@ -2,14 +2,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/21/sum_tree_1.jpg" style="width: 400px; height: 229px;" />
+<img alt="" src="images/21f17c255d7818fd1833b30d59cd691a7bf484c7a737ea6bad5722360e835ec3.jpg" style="width: 400px; height: 229px;" />
 <pre>
 <strong>Input:</strong> root = [5,3,6,2,4,null,7], k = 9
 <strong>Output:</strong> true
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/21/sum_tree_2.jpg" style="width: 400px; height: 229px;" />
+<img alt="" src="images/7cd990e0a043adddfa77b7bc7ee1d1ec5989762c2c4a03793ed5db1b3c43db2d.jpg" style="width: 400px; height: 229px;" />
 <pre>
 <strong>Input:</strong> root = [5,3,6,2,4,null,7], k = 28
 <strong>Output:</strong> false

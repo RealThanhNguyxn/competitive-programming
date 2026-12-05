@@ -60,121 +60,34 @@ For each test case, output the answers to the $q$ queries on a separate line.
 
 ```
 3
-
-
-
 1 1
-
-
-
 0 0
-
-
-
 1 0
-
-
-
 5 5
-
-
-
 2 3
-
-
-
 0 0
-
-
-
 4 5
-
-
-
 0 0
-
-
-
 0 0
-
-
-
 3 6
-
-
-
 3 8
-
-
-
 3 11
-
-
-
 4 7
-
-
-
 5 8
-
-
-
 7 7
-
-
-
 2 3
-
-
-
 4 5
-
-
-
 0 0
-
-
-
 6 7
-
-
-
 0 0
-
-
-
 0 0
-
-
-
 0 0
-
-
-
 1 9
-
-
-
 2 18
-
-
-
 3 11
-
-
-
 3 12
-
-
-
 3 13
-
-
-
 5 7
-
-
-
 7 17
 ```
 
@@ -182,13 +95,7 @@ For each test case, output the answers to the $q$ queries on a separate line.
 
 ```
 1
-
-
-
 2 3 5 2 1
-
-
-
 2 2 1 3 1 2 4
 ```
 

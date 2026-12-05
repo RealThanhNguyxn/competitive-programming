@@ -45,41 +45,14 @@ For each test case, output YES if it is possible to make the arrays equal, or NO
 
 ```
 3
-
-
-
 5 3
-
-
-
 1 2 3 4 5
-
-
-
 1 3 7
-
-
-
 3 5
-
-
-
 11 17 19
-
-
-
 19 20 26 29 37
-
-
-
 1 7
-
-
-
 11
-
-
-
 1 2 7 9 11 15 17
 ```
 
@@ -87,13 +60,7 @@ For each test case, output YES if it is possible to make the arrays equal, or NO
 
 ```
 YES
-
-
-
 NO
-
-
-
 YES
 ```
 

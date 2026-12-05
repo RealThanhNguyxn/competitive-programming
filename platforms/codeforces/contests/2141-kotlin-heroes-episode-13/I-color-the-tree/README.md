@@ -36,13 +36,7 @@ Print two integers — the minimum number of operations and the number of distin
 
 ```
 3
-
-
-
 1 2
-
-
-
 2 3
 ```
 
@@ -56,21 +50,9 @@ Print two integers — the minimum number of operations and the number of distin
 
 ```
 5
-
-
-
 1 3
-
-
-
 2 1
-
-
-
 5 1
-
-
-
 1 4
 ```
 
@@ -84,17 +66,8 @@ Print two integers — the minimum number of operations and the number of distin
 
 ```
 4
-
-
-
 1 4
-
-
-
 2 4
-
-
-
 4 3
 ```
 
@@ -108,21 +81,9 @@ Print two integers — the minimum number of operations and the number of distin
 
 ```
 5
-
-
-
 4 2
-
-
-
 1 5
-
-
-
 3 4
-
-
-
 4 1
 ```
 
@@ -136,41 +97,14 @@ Print two integers — the minimum number of operations and the number of distin
 
 ```
 10
-
-
-
 7 9
-
-
-
 9 3
-
-
-
 4 2
-
-
-
 8 7
-
-
-
 7 10
-
-
-
 8 5
-
-
-
 4 1
-
-
-
 8 2
-
-
-
 6 8
 ```
 

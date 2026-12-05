@@ -51,53 +51,17 @@ For each test case, output one integer — the number of different common trees
 
 ```
 4
-
-
-
 2
-
-
-
 1 2
-
-
-
 1 2
-
-
-
 2
-
-
-
 1 2
-
-
-
 2 1
-
-
-
 5
-
-
-
 3 5 1 2 4
-
-
-
 3 1 5 4 2
-
-
-
 5
-
-
-
 2 1 4 5 3
-
-
-
 2 4 1 5 3
 ```
 
@@ -105,17 +69,8 @@ For each test case, output one integer — the number of different common trees
 
 ```
 2
-
-
-
 1
-
-
-
 3
-
-
-
 7
 ```
 

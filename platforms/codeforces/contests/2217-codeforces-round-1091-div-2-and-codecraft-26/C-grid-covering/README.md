@@ -38,45 +38,15 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 10
-
-
-
 1 1 1 1
-
-
-
 2 2 1 1
-
-
-
 4 2 2 1
-
-
-
 6 9 6 7
-
-
-
 67 42 42 67
-
-
-
 3411 4134 32 23
-
-
-
 90234 143124 232 323
-
-
-
 69387963 98793214 9791 4324786
-
-
-
 985865 578977 899368 447605
-
-
-
 1000000000 1000000000 1000000000 1000000000
 ```
 
@@ -84,41 +54,14 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
 ```
 

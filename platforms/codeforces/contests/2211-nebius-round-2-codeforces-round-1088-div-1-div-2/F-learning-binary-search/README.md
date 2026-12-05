@@ -49,33 +49,12 @@ For each test case, output the requested sum modulo $676\,767\,677$ on a new lin
 
 ```
 7
-
-
-
 3 3
-
-
-
 3 4
-
-
-
 3 5
-
-
-
 4 3
-
-
-
 4 5
-
-
-
 999967 99967
-
-
-
 15 876543
 ```
 
@@ -83,29 +62,11 @@ For each test case, output the requested sum modulo $676\,767\,677$ on a new lin
 
 ```
 26
-
-
-
 60
-
-
-
 115
-
-
-
 50
-
-
-
 315
-
-
-
 93903683
-
-
-
 322710644
 ```
 

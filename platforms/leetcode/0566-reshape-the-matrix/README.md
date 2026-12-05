@@ -8,14 +8,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/reshape1-grid.jpg" style="width: 613px; height: 173px;" />
+<img alt="" src="images/e46b89739fb7fc5751e5435ec61592b291b39c46709881f7c6162cb229525821.jpg" style="width: 613px; height: 173px;" />
 <pre>
 <strong>Input:</strong> mat = [[1,2],[3,4]], r = 1, c = 4
 <strong>Output:</strong> [[1,2,3,4]]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/reshape2-grid.jpg" style="width: 453px; height: 173px;" />
+<img alt="" src="images/a539664fd7fe702c3d20cc2237596fe27f6b8683013b9230bc8bfa54bff6f1f0.jpg" style="width: 453px; height: 173px;" />
 <pre>
 <strong>Input:</strong> mat = [[1,2],[3,4]], r = 2, c = 4
 <strong>Output:</strong> [[1,2],[3,4]]

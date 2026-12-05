@@ -41,45 +41,15 @@ If there are multiple possible permutations, you may output any.
 
 ```
 5
-
-
-
 2
-
-
-
 1 2
-
-
-
 4
-
-
-
 2 3 1 4
-
-
-
 5
-
-
-
 3 2 4 5 1
-
-
-
 1
-
-
-
 1
-
-
-
 8
-
-
-
 4 1 3 2 6 7 8 5
 ```
 
@@ -87,21 +57,9 @@ If there are multiple possible permutations, you may output any.
 
 ```
 2 1
-
-
-
 2 4 1 3
-
-
-
 3 2 4 5 1
-
-
-
 1
-
-
-
 4 1 3 8 6 7 2 5
 ```
 

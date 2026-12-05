@@ -36,25 +36,10 @@ For each test case, output a single integer — the number of ordered tuples $(i
 
 ```
 5
-
-
-
 3 2
-
-
-
 4 6
-
-
-
 1 1
-
-
-
 7 20
-
-
-
 720 2025
 ```
 
@@ -62,21 +47,9 @@ For each test case, output a single integer — the number of ordered tuples $(i
 
 ```
 18
-
-
-
 254
-
-
-
 6
-
-
-
 5558
-
-
-
 7864357450
 ```
 

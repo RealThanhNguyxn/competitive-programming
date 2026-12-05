@@ -37,49 +37,16 @@ For each test, output $\mathtt{Bug}$ if Bug wins, and $\mathtt{Feature}$ if Feat
 
 ```
 5
-
-
-
 1
-
-
-
 1 3 5 5 6
-
-
-
 1
-
-
-
 2 4 6 8 10
-
-
-
 2
-
-
-
 4 6 8 10 11
-
-
-
 4 8 12 16 19
-
-
-
 1
-
-
-
 1 2 3 3 3
-
-
-
 1
-
-
-
 1000000000000 2000000000000 3000000000000 4000000000000 5000000000000
 ```
 
@@ -87,21 +54,9 @@ For each test, output $\mathtt{Bug}$ if Bug wins, and $\mathtt{Feature}$ if Feat
 
 ```
 Bug
-
-
-
 Bug
-
-
-
 Feature
-
-
-
 Feature
-
-
-
 Feature
 ```
 

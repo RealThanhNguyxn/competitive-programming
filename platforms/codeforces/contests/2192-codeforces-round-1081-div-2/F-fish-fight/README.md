@@ -41,101 +41,29 @@ For each test case output a single integer which is the probability that Alice w
 
 ```
 6
-
-
-
 2
-
-
-
 1 2
-
-
-
 1 2
-
-
-
 1 1
-
-
-
 2
-
-
-
 1 2
-
-
-
 2 1
-
-
-
 1 1
-
-
-
 3
-
-
-
 2 3
-
-
-
 1 4 4
-
-
-
 0 1 1
-
-
-
 5
-
-
-
 4 2
-
-
-
 2 6 5 5 3
-
-
-
 1 2 1 3 2
-
-
-
 7
-
-
-
 3 5
-
-
-
 1 1 1 1 1 1 1
-
-
-
 0 0 0 0 0 0 1
-
-
-
 10
-
-
-
 8 3
-
-
-
 2 5 9 3 8 4 5 6 2 7
-
-
-
 1 3 5 2 7 3 4 2 2 3
 ```
 
@@ -143,25 +71,10 @@ For each test case output a single integer which is the probability that Alice w
 
 ```
 0
-
-
-
 1
-
-
-
 500000004
-
-
-
 750000006
-
-
-
 375000003
-
-
-
 687500005
 ```
 

@@ -46,93 +46,27 @@ For each test case, output a single integer — the maximum total earning after 
 
 ```
 3
-
-
-
 2
-
-
-
 10 3
-
-
-
 1 2 2 1
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 3
-
-
-
 8 7 1
-
-
-
 3 1 2 3 1 2
-
-
-
 1 2
-
-
-
 1 3
-
-
-
 1 4
-
-
-
 1 5
-
-
-
 1 6
-
-
-
 3
-
-
-
 4 9 7
-
-
-
 1 2 3 1 2 3
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 4 5
-
-
-
 5 6
 ```
 
@@ -140,13 +74,7 @@ For each test case, output a single integer — the maximum total earning after 
 
 ```
 10
-
-
-
 8
-
-
-
 11
 ```
 

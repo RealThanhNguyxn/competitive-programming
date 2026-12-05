@@ -31,29 +31,11 @@ Output "YES" if you can reorder $a$ so that the condition from the statement is 
 
 ```
 3
-
-
-
 2
-
-
-
 1 0
-
-
-
 3
-
-
-
 0 3 0
-
-
-
 6
-
-
-
 1 0 5 0 6 1
 ```
 
@@ -61,13 +43,7 @@ Output "YES" if you can reorder $a$ so that the condition from the statement is 
 
 ```
 YES
-
-
-
 NO
-
-
-
 YES
 ```
 

@@ -61,21 +61,9 @@ All $t_i$ must satisfy $0 \leq t_i \leq 10^7$. It can be proved that, if there e
 
 ```
 4 6
-
-
-
 #\###.
-
-
-
 #./S##
-
-
-
 #\\..#
-
-
-
 ######
 ```
 
@@ -93,17 +81,8 @@ L
 
 ```
 3 3
-
-
-
 ###
-
-
-
 .S.
-
-
-
 ###
 ```
 

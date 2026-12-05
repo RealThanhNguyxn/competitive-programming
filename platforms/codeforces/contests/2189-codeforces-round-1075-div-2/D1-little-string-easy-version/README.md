@@ -38,77 +38,23 @@ For each test case, if there exists such a string $w$ that can be obtained from 
 
 ```
 9
-
-
-
 3 3
-
-
-
 001
-
-
-
 3 1
-
-
-
 111
-
-
-
 4 100
-
-
-
 1001
-
-
-
 6 100
-
-
-
 111001
-
-
-
 6 100
-
-
-
 111101
-
-
-
 5 8
-
-
-
 10001
-
-
-
 4 100
-
-
-
 1110
-
-
-
 21 123456789
-
-
-
 111000111000111000111
-
-
-
 3 4
-
-
-
 101
 ```
 
@@ -116,37 +62,13 @@ For each test case, if there exists such a string $w$ that can be obtained from 
 
 ```
 -1
-
-
-
 -1
-
-
-
 4
-
-
-
 96
-
-
-
 64
-
-
-
 12
-
-
-
 -1
-
-
-
 336892528
-
-
-
 2
 ```
 

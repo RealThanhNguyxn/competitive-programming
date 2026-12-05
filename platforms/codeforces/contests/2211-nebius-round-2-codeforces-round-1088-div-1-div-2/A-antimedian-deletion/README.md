@@ -37,21 +37,9 @@ For each test case, output $n$ numbers on a new line: the answer for $i=1,2,\ldo
 
 ```
 2
-
-
-
 1
-
-
-
 1
-
-
-
 3
-
-
-
 2 1 3
 ```
 
@@ -59,9 +47,6 @@ For each test case, output $n$ numbers on a new line: the answer for $i=1,2,\ldo
 
 ```
 1
-
-
-
 2 2 2
 ```
 

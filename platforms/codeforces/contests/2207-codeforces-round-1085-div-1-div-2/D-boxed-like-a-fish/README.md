@@ -49,157 +49,43 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 6
-
-
-
 6 2 1
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 2 4
-
-
-
 1 5
-
-
-
 5 6
-
-
-
 7 1 4
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 4 5
-
-
-
 5 6
-
-
-
 6 7
-
-
-
 3 1 3
-
-
-
 1 3
-
-
-
 2 3
-
-
-
 4 1 4
-
-
-
 1 3
-
-
-
 3 4
-
-
-
 4 2
-
-
-
 9 3 5
-
-
-
 4 5
-
-
-
 5 6
-
-
-
 4 7
-
-
-
 9 8
-
-
-
 8 7
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 9 4 5
-
-
-
 4 5
-
-
-
 5 6
-
-
-
 4 7
-
-
-
 9 8
-
-
-
 8 7
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
 ```
 
@@ -207,25 +93,10 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
 ```
 

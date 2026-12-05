@@ -36,37 +36,13 @@ For each test case, output the lexicographically maximum permutation that can be
 
 ```
 4
-
-
-
 4
-
-
-
 3 2 1 4
-
-
-
 3
-
-
-
 3 1 2
-
-
-
 4
-
-
-
 4 3 2 1
-
-
-
 2
-
-
-
 2 1
 ```
 
@@ -74,17 +50,8 @@ For each test case, output the lexicographically maximum permutation that can be
 
 ```
 4 1 2 3
-
-
-
 3 2 1
-
-
-
 4 3 2 1
-
-
-
 2 1
 ```
 

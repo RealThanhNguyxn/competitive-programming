@@ -29,21 +29,9 @@ For each test case, print three integers — the number of liters of water that 
 
 ```
 4
-
-
-
 2 1 3 10
-
-
-
 1 1 8 5
-
-
-
 6 20 15 1000
-
-
-
 650650 1092 157437 100000000000000000
 ```
 
@@ -51,17 +39,8 @@ For each test case, print three integers — the number of liters of water that 
 
 ```
 14 38 8
-
-
-
 15 15 0
-
-
-
 881 236 281
-
-
-
 845294870595 549337065358857 3774389867286
 ```
 

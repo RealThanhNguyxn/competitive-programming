@@ -36,33 +36,12 @@ Formally, let your answer be $a$, and the jury's answer be $b$. Your answer is a
 
 ```
 2
-
-
-
 2
-
-
-
 10 0
-
-
-
 20 5
-
-
-
 3
-
-
-
 10 5
-
-
-
 10 80
-
-
-
 20 5
 ```
 
@@ -70,9 +49,6 @@ Formally, let your answer be $a$, and the jury's answer be $b$. Your answer is a
 
 ```
 30.0000000000
-
-
-
 29.0000000000
 ```
 

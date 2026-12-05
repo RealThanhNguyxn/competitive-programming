@@ -35,37 +35,13 @@ For each test case, output a line containing "Alice" if Alice wins or "Bob" if B
 
 ```
 4
-
-
-
 10
-
-
-
 10 9 8 7 6 5 4 3 2 1
-
-
-
 3
-
-
-
 1 8192 677
-
-
-
 2
-
-
-
 6 5
-
-
-
 2
-
-
-
 6 7
 ```
 
@@ -73,17 +49,8 @@ For each test case, output a line containing "Alice" if Alice wins or "Bob" if B
 
 ```
 Alice
-
-
-
 Bob
-
-
-
 Alice
-
-
-
 Bob
 ```
 

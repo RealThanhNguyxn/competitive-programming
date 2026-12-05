@@ -8,14 +8,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/20/graph1.jpg" style="width: 222px; height: 222px;" />
+<img alt="" src="images/89db1a380c21cd8a591ed9ca37b63c7da8eae6b335a1fa052391a88e16b60228.jpg" style="width: 222px; height: 222px;" />
 <pre>
 <strong>Input:</strong> edges = [[1,2],[1,3],[2,3]]
 <strong>Output:</strong> [2,3]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/20/graph2.jpg" style="width: 222px; height: 382px;" />
+<img alt="" src="images/f74c525e4793a9543d807c190c381210da250854b6e7feff3bad105944c92a75.jpg" style="width: 222px; height: 382px;" />
 <pre>
 <strong>Input:</strong> edges = [[1,2],[2,3],[3,4],[4,1],[1,5]]
 <strong>Output:</strong> [4,1]

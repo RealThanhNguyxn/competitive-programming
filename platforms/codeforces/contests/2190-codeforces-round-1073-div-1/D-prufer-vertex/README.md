@@ -40,45 +40,15 @@ For each test case, print $n - 1$ integers on a single line. The $i$-th integer 
 
 ```
 3
-
-
-
 3 0
-
-
-
 5 4
-
-
-
 4 2
-
-
-
 3 4
-
-
-
 1 2
-
-
-
 4 5
-
-
-
 6 3
-
-
-
 1 6
-
-
-
 6 4
-
-
-
 2 1
 ```
 
@@ -86,13 +56,7 @@ For each test case, print $n - 1$ integers on a single line. The $i$-th integer 
 
 ```
 1 2
-
-
-
 0 0 0 1
-
-
-
 12 0 1 6 5
 ```
 

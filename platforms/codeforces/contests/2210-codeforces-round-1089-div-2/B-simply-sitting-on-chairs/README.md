@@ -43,37 +43,13 @@ Output a single integer — the maximum number of chairs you can sit on.
 
 ```
 4
-
-
-
 3
-
-
-
 3 2 1
-
-
-
 5
-
-
-
 4 3 2 5 1
-
-
-
 4
-
-
-
 4 2 1 3
-
-
-
 4
-
-
-
 2 3 4 1
 ```
 
@@ -81,17 +57,8 @@ Output a single integer — the maximum number of chairs you can sit on.
 
 ```
 2
-
-
-
 2
-
-
-
 3
-
-
-
 1
 ```
 

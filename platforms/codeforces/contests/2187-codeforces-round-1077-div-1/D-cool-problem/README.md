@@ -42,37 +42,13 @@ For each test case, output a single integer — the sum of all cool integers mod
 
 ```
 4
-
-
-
 1 1 2
-
-
-
 0
-
-
-
 1 1 2
-
-
-
 ?
-
-
-
 3 7 5
-
-
-
 ?0?
-
-
-
 7 114514 191981
-
-
-
 ?1?????
 ```
 
@@ -80,17 +56,8 @@ For each test case, output a single integer — the sum of all cool integers mod
 
 ```
 1
-
-
-
 3
-
-
-
 100
-
-
-
 8039591
 ```
 

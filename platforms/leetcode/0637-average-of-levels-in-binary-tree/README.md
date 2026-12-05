@@ -1,7 +1,7 @@
 Given the <code>root</code> of a binary tree, return <em>the average value of the nodes on each level in the form of an array</em>. Answers within <code>10<sup>-5</sup></code> of the actual answer will be accepted.
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/09/avg1-tree.jpg" style="width: 277px; height: 302px;" />
+<img alt="" src="images/3eb710807f6f5b8c8d0d8b09c12c866b6eacfa56614aea0f48c062dc78ff0817.jpg" style="width: 277px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [3,9,20,null,null,15,7]
 <strong>Output:</strong> [3.00000,14.50000,11.00000]
@@ -10,7 +10,7 @@ Hence return [3, 14.5, 11].
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/09/avg2-tree.jpg" style="width: 292px; height: 302px;" />
+<img alt="" src="images/c1e57196932dc070c3b509b69cc856d0b3d96e3ea2d9436b33d909aca80367e9.jpg" style="width: 292px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [3,9,20,15,7]
 <strong>Output:</strong> [3.00000,14.50000,11.00000]

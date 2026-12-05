@@ -47,29 +47,11 @@ For each test case, print a single integer — the maximum possible length of a
 
 ```
 3
-
-
-
 2
-
-
-
 ()
-
-
-
 8
-
-
-
 (()(()))
-
-
-
 6
-
-
-
 (())()
 ```
 
@@ -77,13 +59,7 @@ For each test case, print a single integer — the maximum possible length of a
 
 ```
 -1
-
-
-
 6
-
-
-
 -1
 ```
 

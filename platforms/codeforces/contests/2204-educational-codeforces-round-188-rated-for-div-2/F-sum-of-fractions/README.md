@@ -47,13 +47,7 @@ It can be proven that the answer can be represented as an irreducible fraction $
 
 ```
 5 4
-
-
-
 2 3 5 2 3
-
-
-
 0 1 2 10
 ```
 

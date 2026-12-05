@@ -40,33 +40,12 @@ If you output "YES", output $x+y-1$ lines, each containing two space-separated i
 
 ```
 7
-
-
-
 1 1
-
-
-
 2 1
-
-
-
 0 3
-
-
-
 3 4
-
-
-
 0 2
-
-
-
 1 0
-
-
-
 4 7
 ```
 

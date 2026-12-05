@@ -33,37 +33,13 @@ For each test case, output a single integer: the minimum number of operations to
 
 ```
 4
-
-
-
 3
-
-
-
 1 2 3
-
-
-
 2
-
-
-
 25 67
-
-
-
 8
-
-
-
 6 6 12 18 24 36 42 84
-
-
-
 1
-
-
-
 9557351
 ```
 
@@ -71,17 +47,8 @@ For each test case, output a single integer: the minimum number of operations to
 
 ```
 -1
-
-
-
 5
-
-
-
 12
-
-
-
 7
 ```
 

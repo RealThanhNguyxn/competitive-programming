@@ -47,29 +47,11 @@ If there are multiple optimal intervals, you may output any one of them.
 
 ```
 6
-
-
-
 1 1
-
-
-
 1 10
-
-
-
 2 1
-
-
-
 2 2
-
-
-
 20 64578
-
-
-
 185367 133524
 ```
 

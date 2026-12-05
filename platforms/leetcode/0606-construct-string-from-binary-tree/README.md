@@ -21,7 +21,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/03/cons1-tree.jpg" style="padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/f6efc7ec8ddae873302b11010e5da0fb55fede0b005f64236e6d0386006405b5.jpg" style="padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4]
 <strong>Output:</strong> &quot;1(2(4))(3)&quot;
@@ -29,7 +29,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/03/cons2-tree.jpg" style="padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/72028d466694da84708493570f63e8b9f22b67fed1739018119d7934eea0a774.jpg" style="padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,null,4]
 <strong>Output:</strong> &quot;1(2()(4))(3)&quot;

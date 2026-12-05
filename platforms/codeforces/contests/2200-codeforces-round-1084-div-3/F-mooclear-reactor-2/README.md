@@ -37,65 +37,20 @@ For each test case, print $m$ integers. The $i$-th integer should be the maximum
 
 ```
 3
-
-
-
 3 3
-
-
-
 67 0
-
-
-
 6 1
-
-
-
 7 1
-
-
-
 1 0
-
-
-
 100 0
-
-
-
 62 1
-
-
-
 2 1
-
-
-
 2 2
-
-
-
 4 2
-
-
-
 3 1
-
-
-
 1 2
-
-
-
 6 1
-
-
-
 7 0
-
-
-
 8 1
 ```
 
@@ -103,13 +58,7 @@ For each test case, print $m$ integers. The $i$-th integer should be the maximum
 
 ```
 67 100 69
-
-
-
 7
-
-
-
 7 14
 ```
 

@@ -42,45 +42,15 @@ For each test case, output a single integer — the answer to the problem.
 
 ```
 5
-
-
-
 2
-
-
-
 [)
-
-
-
 4
-
-
-
 [)[(
-
-
-
 4
-
-
-
 ))[[
-
-
-
 4
-
-
-
 ([)]
-
-
-
 6
-
-
-
 [)]](]
 ```
 
@@ -88,21 +58,9 @@ For each test case, output a single integer — the answer to the problem.
 
 ```
 1
-
-
-
 2
-
-
-
 2
-
-
-
 0
-
-
-
 2
 ```
 

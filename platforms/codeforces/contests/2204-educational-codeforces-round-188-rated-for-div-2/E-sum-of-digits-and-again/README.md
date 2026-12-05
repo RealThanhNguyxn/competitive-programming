@@ -42,25 +42,10 @@ For each test case, output one string — $s$ after rearranging the characters. 
 
 ```
 5
-
-
-
 12735
-
-
-
 1
-
-
-
 011
-
-
-
 99999299999999299959999999999999
-
-
-
 4621467
 ```
 
@@ -68,20 +53,8 @@ For each test case, output one string — $s$ after rearranging the characters. 
 
 ```
 75123
-
-
-
 1
-
-
-
 101
-
-
-
 99999999999999999999999999992529
-
-
-
 6442167
 ```

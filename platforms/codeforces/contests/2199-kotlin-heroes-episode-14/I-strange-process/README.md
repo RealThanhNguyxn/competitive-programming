@@ -38,9 +38,6 @@ Print one integer — the number of achievable arrays, taken modulo $998244353$.
 
 ```
 4 3
-
-
-
 4 2 3
 ```
 
@@ -54,9 +51,6 @@ Print one integer — the number of achievable arrays, taken modulo $998244353$.
 
 ```
 2 4
-
-
-
 1 2 3 4
 ```
 
@@ -70,9 +64,6 @@ Print one integer — the number of achievable arrays, taken modulo $998244353$.
 
 ```
 1 2
-
-
-
 47 34
 ```
 

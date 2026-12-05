@@ -52,69 +52,21 @@ Here, $\tau_k$ denotes the total time it takes to reach vertex $0$ if Bob starte
 
 ```
 3
-
-
-
 1
-
-
-
 0 0
-
-
-
 5
-
-
-
 2 3
-
-
-
 0 0
-
-
-
 4 5
-
-
-
 0 0
-
-
-
 0 0
-
-
-
 7
-
-
-
 2 3
-
-
-
 4 5
-
-
-
 0 0
-
-
-
 6 7
-
-
-
 0 0
-
-
-
 0 0
-
-
-
 0 0
 ```
 
@@ -122,13 +74,7 @@ Here, $\tau_k$ denotes the total time it takes to reach vertex $0$ if Bob starte
 
 ```
 1
-
-
-
 9 10 14 15 15
-
-
-
 13 22 14 27 23 28 28
 ```
 

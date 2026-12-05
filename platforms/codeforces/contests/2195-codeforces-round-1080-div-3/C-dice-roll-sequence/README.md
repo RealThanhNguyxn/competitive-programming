@@ -45,29 +45,11 @@ For each test case, output the minimum number of operations required to make $a$
 
 ```
 3
-
-
-
 3
-
-
-
 1 4 2
-
-
-
 4
-
-
-
 3 4 6 3
-
-
-
 10
-
-
-
 6 1 4 3 1 3 2 5 4 4
 ```
 
@@ -75,13 +57,7 @@ For each test case, output the minimum number of operations required to make $a$
 
 ```
 0
-
-
-
 1
-
-
-
 4
 ```
 

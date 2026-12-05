@@ -34,29 +34,11 @@ For each test case, output an integer: the minimum possible number of elements l
 
 ```
 3
-
-
-
 4
-
-
-
 1 4 2 3
-
-
-
 1
-
-
-
 100
-
-
-
 2
-
-
-
 6 7
 ```
 
@@ -64,13 +46,7 @@ For each test case, output an integer: the minimum possible number of elements l
 
 ```
 1
-
-
-
 1
-
-
-
 2
 ```
 

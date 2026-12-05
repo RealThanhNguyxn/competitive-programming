@@ -25,17 +25,8 @@ For each test case, output the number of ordered pairs $(a, b)$ on a new line.
 
 ```
 3
-
-
-
 2
-
-
-
 4
-
-
-
 6
 ```
 

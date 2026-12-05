@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/01-1-grid.jpg" style="width: 253px; height: 253px;" />
+<img alt="" src="images/a990ad66ec5a506c134a97bee37bbd43574e8fa76add90f22ab1ea20332a52d2.jpg" style="width: 253px; height: 253px;" />
 <pre>
 <strong>Input:</strong> mat = [[0,0,0],[0,1,0],[0,0,0]]
 <strong>Output:</strong> [[0,0,0],[0,1,0],[0,0,0]]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/01-2-grid.jpg" style="width: 253px; height: 253px;" />
+<img alt="" src="images/2e3bcd1eaaff0122ee1dd3549d6b60a92558db23798d3b03f72a83c4407237f0.jpg" style="width: 253px; height: 253px;" />
 <pre>
 <strong>Input:</strong> mat = [[0,0,0],[0,1,0],[1,1,1]]
 <strong>Output:</strong> [[0,0,0],[0,1,0],[1,2,1]]

@@ -38,25 +38,10 @@ If there are multiple answers, output any.
 
 ```
 5
-
-
-
 0 0 1
-
-
-
 1 1 1
-
-
-
 0 3 0
-
-
-
 2 2 2
-
-
-
 2 7 3
 ```
 
@@ -64,21 +49,9 @@ If there are multiple answers, output any.
 
 ```
 B
-
-
-
 RGB
-
-
-
 G
-
-
-
 GBRBRG
-
-
-
 GRGRGBGBGBG
 ```
 

@@ -24,9 +24,6 @@ Output the shortest path from node $1$ to each node $2, \dots, n$. If a node is 
 
 ```
 2 1
-
-
-
 1 2 1
 ```
 
@@ -40,25 +37,10 @@ Output the shortest path from node $1$ to each node $2, \dots, n$. If a node is 
 
 ```
 5 5
-
-
-
 1 2 7
-
-
-
 1 3 4
-
-
-
 1 4 9
-
-
-
 2 3 6
-
-
-
 3 4 2
 ```
 
@@ -75,29 +57,11 @@ Output the shortest path from node $1$ to each node $2, \dots, n$. If a node is 
 
 ```
 5 6
-
-
-
 1 5 2
-
-
-
 2 1 6
-
-
-
 3 4 2
-
-
-
 4 2 9
-
-
-
 5 3 7
-
-
-
 2 3 4
 ```
 

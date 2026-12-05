@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/24/tree1.jpg" style="width: 302px; height: 421px;" />
+<img alt="" src="images/0e03e017d62755be3f1d47ee53ed9d8b0154f9d64d1df0a5588965197d39096d.jpg" style="width: 302px; height: 421px;" />
 <pre>
 <strong>Input:</strong> nums = [3,2,1,6,0,5]
 <strong>Output:</strong> [6,3,5,null,2,0,null,null,1]
@@ -27,7 +27,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/24/tree2.jpg" style="width: 182px; height: 301px;" />
+<img alt="" src="images/a9d4576f2d29deaa07464527f822eea928bad9a9aa1ad5fcabef3c94782beffa.jpg" style="width: 182px; height: 301px;" />
 <pre>
 <strong>Input:</strong> nums = [3,2,1]
 <strong>Output:</strong> [3,null,2,null,1]

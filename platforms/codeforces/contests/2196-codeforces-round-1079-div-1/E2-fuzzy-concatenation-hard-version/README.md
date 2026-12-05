@@ -43,53 +43,17 @@ For each test case, output a single integer — the answer to the problem.
 
 ```
 4
-
-
-
 1 1
-
-
-
 a
-
-
-
 b
-
-
-
 5 5
-
-
-
 aaaaa
-
-
-
 abzba
-
-
-
 10 13
-
-
-
 dhhtyhwbsl
-
-
-
 htahbsehtyhzb
-
-
-
 7 2
-
-
-
 contest
-
-
-
 on
 ```
 
@@ -97,17 +61,8 @@ on
 
 ```
 1
-
-
-
 3
-
-
-
 3
-
-
-
 1
 ```
 

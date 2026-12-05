@@ -37,29 +37,11 @@ For each test case, print one integer — the number of students who will receiv
 
 ```
 3
-
-
-
 4
-
-
-
 RLRL
-
-
-
 6
-
-
-
 RRRRRL
-
-
-
 9
-
-
-
 RRLRRRRRL
 ```
 
@@ -67,13 +49,7 @@ RRLRRRRRL
 
 ```
 2
-
-
-
 6
-
-
-
 3
 ```
 

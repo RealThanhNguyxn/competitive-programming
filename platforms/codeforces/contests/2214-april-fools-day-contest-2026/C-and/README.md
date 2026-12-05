@@ -24,21 +24,9 @@ For each test case, output the answer.
 
 ```
 4
-
-
-
 1 2 6
-
-
-
 2 5 2
-
-
-
 19 6 4
-
-
-
 167 1 102
 ```
 
@@ -46,16 +34,7 @@ For each test case, output the answer.
 
 ```
 3
-
-
-
 3
-
-
-
 11
-
-
-
 90
 ```

@@ -39,65 +39,20 @@ For each test case, output YES if possible, and NO otherwise. You may print each
 
 ```
 5
-
-
-
 5 5
-
-
-
 1 2 3 4 5
-
-
-
 3 1 5 2 4
-
-
-
 5 2
-
-
-
 1 2 1 2 1
-
-
-
 2 -1 -1 -1 -1
-
-
-
 6 1
-
-
-
 5 6 2 2 4 3
-
-
-
 5 -1 -1 2 -1 3
-
-
-
 2 1
-
-
-
 1 2
-
-
-
 2 -1
-
-
-
 6 4
-
-
-
 1 2 3 4 1 2
-
-
-
 2 -1 3 -1 4 -1
 ```
 
@@ -105,21 +60,9 @@ For each test case, output YES if possible, and NO otherwise. You may print each
 
 ```
 YES
-
-
-
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
 ```
 

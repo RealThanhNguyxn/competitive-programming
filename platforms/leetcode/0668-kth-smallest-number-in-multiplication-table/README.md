@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/02/multtable1-grid.jpg" style="width: 500px; height: 254px;" />
+<img alt="" src="images/958a732a857d3d5a14b3643f0e15eab6b1c72b722061b6f4bab0450e3a92491e.jpg" style="width: 500px; height: 254px;" />
 <pre>
 <strong>Input:</strong> m = 3, n = 3, k = 5
 <strong>Output:</strong> 3
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/02/multtable2-grid.jpg" style="width: 493px; height: 293px;" />
+<img alt="" src="images/57c6d35a609cf02d6e47edcd9084a3ece667aa155df02c10fcc952823195f374.jpg" style="width: 493px; height: 293px;" />
 <pre>
 <strong>Input:</strong> m = 2, n = 3, k = 6
 <strong>Output:</strong> 6

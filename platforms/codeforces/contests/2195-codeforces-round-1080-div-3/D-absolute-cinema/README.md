@@ -39,37 +39,13 @@ It is guaranteed that the values $a_1,a_2,\ldots,a_n$ can be determined uniquely
 
 ```
 4
-
-
-
 4
-
-
-
 17 9 9 13
-
-
-
 6
-
-
-
 -37 -32 -15 4 27 42
-
-
-
 5
-
-
-
 -26 -32 -24 -4 2
-
-
-
 2
-
-
-
 420 -69
 ```
 
@@ -77,17 +53,8 @@ It is guaranteed that the values $a_1,a_2,\ldots,a_n$ can be determined uniquely
 
 ```
 1 4 2 3
-
-
-
 3 6 1 2 -4 -7
-
-
-
 -6 7 6 -7 -6
-
-
-
 -69 420
 ```
 

@@ -33,37 +33,13 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 4
-
-
-
 1 1
-
-
-
 1
-
-
-
 2 67
-
-
-
 67 67
-
-
-
 3 2
-
-
-
 3 3 3
-
-
-
 11 3
-
-
-
 1 2 3 4 5 6 7 8 9 10 11
 ```
 
@@ -71,17 +47,8 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 YES
-
-
-
 YES
-
-
-
 YES
-
-
-
 NO
 ```
 

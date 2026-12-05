@@ -32,25 +32,10 @@ For each test case, output one integer — the minimum number of actions that yo
 
 ```
 5
-
-
-
 1 2 3 5
-
-
-
 1 1 1 1
-
-
-
 2 6 3 8
-
-
-
 3 3 6 4
-
-
-
 2 4 7 7
 ```
 
@@ -58,21 +43,9 @@ For each test case, output one integer — the minimum number of actions that yo
 
 ```
 4
-
-
-
 0
-
-
-
 3
-
-
-
 3
-
-
-
 5
 ```
 

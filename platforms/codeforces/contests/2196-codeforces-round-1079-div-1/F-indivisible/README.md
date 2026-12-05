@@ -35,25 +35,10 @@ For each test case, output "No" if such a graph does not exist. Otherwise, outpu
 
 ```
 5
-
-
-
 12 7
-
-
-
 12 1
-
-
-
 90000 12
-
-
-
 30 434
-
-
-
 30 435
 ```
 
@@ -61,97 +46,28 @@ For each test case, output "No" if such a graph does not exist. Otherwise, outpu
 
 ```
 Yes
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 4 5
-
-
-
 5 1
-
-
-
 1 3
-
-
-
 2 4
-
-
-
 No
-
-
-
 Yes
-
-
-
 1 4
-
-
-
 1 5
-
-
-
 1 6
-
-
-
 2 4
-
-
-
 2 5
-
-
-
 2 6
-
-
-
 3 4
-
-
-
 3 5
-
-
-
 3 6
-
-
-
 4 5
-
-
-
 4 6
-
-
-
 5 6
-
-
-
 No
-
-
-
 No
 ```
 

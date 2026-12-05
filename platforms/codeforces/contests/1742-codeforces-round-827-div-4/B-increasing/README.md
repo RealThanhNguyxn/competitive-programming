@@ -29,29 +29,11 @@ You can output the answer in any case (for example, the strings "yEs", "yes", "Y
 
 ```
 3
-
-
-
 4
-
-
-
 1 1 1 1
-
-
-
 5
-
-
-
 8 7 1 3 4
-
-
-
 1
-
-
-
 5
 ```
 

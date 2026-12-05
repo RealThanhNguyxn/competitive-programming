@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img src="https://assets.leetcode.com/uploads/2018/10/22/ring.jpg" style="width: 450px; height: 450px;" />
+<img src="images/944b18879ab3e5bb716304478be52d4429b96e20aa337877ae94638c7b7d79f2.jpg" style="width: 450px; height: 450px;" />
 <pre>
 <strong>Input:</strong> ring = &quot;godding&quot;, key = &quot;gd&quot;
 <strong>Output:</strong> 4

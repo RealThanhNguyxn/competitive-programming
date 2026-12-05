@@ -29,37 +29,13 @@ For each test case, output one letter ($\texttt{A}$ or $\texttt{B}$) denoting th
 
 ```
 8
-
-
-
 ABABB
-
-
-
 ABABA
-
-
-
 BBBAB
-
-
-
 AAAAA
-
-
-
 BBBBB
-
-
-
 BABAA
-
-
-
 AAAAB
-
-
-
 BAAAA
 ```
 

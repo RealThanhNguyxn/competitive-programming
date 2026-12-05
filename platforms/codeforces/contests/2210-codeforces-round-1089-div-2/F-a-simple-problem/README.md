@@ -39,81 +39,24 @@ For each test case, output $q$ integers, where the $i$-th integer represents the
 
 ```
 4
-
-
-
 2 2
-
-
-
 1 2
-
-
-
 1 1
-
-
-
 1 2
-
-
-
 2 1
-
-
-
 2 1
-
-
-
 1 2
-
-
-
 5 2
-
-
-
 1 2 3 4 5
-
-
-
 1 4
-
-
-
 2 5
-
-
-
 10 6
-
-
-
 7 10 5 2 8 3 6 4 9 1
-
-
-
 1 6
-
-
-
 1 10
-
-
-
 6 9
-
-
-
 5 10
-
-
-
 2 8
-
-
-
 6 7
 ```
 
@@ -121,45 +64,15 @@ For each test case, output $q$ integers, where the $i$-th integer represents the
 
 ```
 0
-
-
-
 0
-
-
-
 1
-
-
-
 2
-
-
-
 2
-
-
-
 11
-
-
-
 31
-
-
-
 2
-
-
-
 11
-
-
-
 13
-
-
-
 0
 ```
 

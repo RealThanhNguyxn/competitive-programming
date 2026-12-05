@@ -29,21 +29,9 @@ For each test case, output a line containing an integer representing the efficie
 
 ```
 2
-
-
-
 4
-
-
-
 3 -4 5
-
-
-
 11
-
-
-
 -30 12 -57 7 0 -81 -68 41 -89 0
 ```
 

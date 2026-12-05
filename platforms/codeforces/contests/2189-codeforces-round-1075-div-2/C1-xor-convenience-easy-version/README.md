@@ -37,13 +37,7 @@ If there are multiple solutions, you may output any of them.
 
 ```
 2
-
-
-
 3
-
-
-
 6
 ```
 

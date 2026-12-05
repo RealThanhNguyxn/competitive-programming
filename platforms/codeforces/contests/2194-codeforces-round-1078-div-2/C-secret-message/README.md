@@ -37,41 +37,14 @@ For each test case, output a string of length $n$ — the decryption of the not
 
 ```
 3
-
-
-
 3 2
-
-
-
 abc
-
-
-
 baa
-
-
-
 9 2
-
-
-
 iiinnnfff
-
-
-
 nnfiffinn
-
-
-
 4 2
-
-
-
 acbd
-
-
-
 bdac
 ```
 
@@ -79,13 +52,7 @@ bdac
 
 ```
 aaa
-
-
-
 infinfinf
-
-
-
 acac
 ```
 

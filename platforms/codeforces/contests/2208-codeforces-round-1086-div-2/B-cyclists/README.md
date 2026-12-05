@@ -35,37 +35,13 @@ For each test case, output one integer in one line, denoting the maximum times t
 
 ```
 4
-
-
-
 2 1 2 42
-
-
-
 42 1
-
-
-
 3 3 2 6
-
-
-
 2 1 2
-
-
-
 3 2 2 6
-
-
-
 2 1 2
-
-
-
 8 4 7 10
-
-
-
 3 4 4 2 1 1 4 2
 ```
 
@@ -73,17 +49,8 @@ For each test case, output one integer in one line, denoting the maximum times t
 
 ```
 0
-
-
-
 6
-
-
-
 2
-
-
-
 1
 ```
 

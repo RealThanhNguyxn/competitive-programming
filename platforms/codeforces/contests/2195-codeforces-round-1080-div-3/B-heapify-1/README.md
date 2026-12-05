@@ -41,21 +41,9 @@ You can output the answer in any case. For example, the strings "yEs", "yes", an
 
 ```
 2
-
-
-
 5
-
-
-
 1 4 3 2 5
-
-
-
 5
-
-
-
 1 4 2 3 5
 ```
 
@@ -63,9 +51,6 @@ You can output the answer in any case. For example, the strings "yEs", "yes", an
 
 ```
 YES
-
-
-
 NO
 ```
 

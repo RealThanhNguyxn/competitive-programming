@@ -44,53 +44,17 @@ Then, if you responded with "YES", print a second line containing $n$ integers $
 
 ```
 6
-
-
-
 3
-
-
-
 3 3 1
-
-
-
 3
-
-
-
 2 1 3
-
-
-
 1
-
-
-
 0
-
-
-
 1
-
-
-
 2
-
-
-
 4
-
-
-
 7 5 2 2
-
-
-
 6
-
-
-
 6 6 6 4 3 3
 ```
 

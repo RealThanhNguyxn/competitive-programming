@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/freq1-tree.jpg" style="width: 207px; height: 183px;" />
+<img alt="" src="images/c63deac4e87e38506b1232fdc6e9e50104021638aa03d2bf2c434b73635b639f.jpg" style="width: 207px; height: 183px;" />
 <pre>
 <strong>Input:</strong> root = [5,2,-3]
 <strong>Output:</strong> [2,-3,4]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/24/freq2-tree.jpg" style="width: 207px; height: 183px;" />
+<img alt="" src="images/7b01a93275339ff27a701c6e95015842d6d8c544de7f45f7315213f412e268a7.jpg" style="width: 207px; height: 183px;" />
 <pre>
 <strong>Input:</strong> root = [5,2,-5]
 <strong>Output:</strong> [2]

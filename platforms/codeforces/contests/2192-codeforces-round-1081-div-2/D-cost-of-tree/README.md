@@ -49,85 +49,25 @@ For each test case, print $n$ numbers – the answers for $r=1,2,\ldots,n$.
 
 ```
 3
-
-
-
 5
-
-
-
 1 3 2 1 2
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 3 5
-
-
-
 7
-
-
-
 1 2 3 1 3 2 1
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 4 5
-
-
-
 4 6
-
-
-
 3 7
-
-
-
 5
-
-
-
 5 4 3 2 1
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 4 5
 ```
 
@@ -135,13 +75,7 @@ For each test case, print $n$ numbers – the answers for $r=1,2,\ldots,n$.
 
 ```
 18 10 5 0 0
-
-
-
 40 28 18 8 0 0 0
-
-
-
 20 10 4 1 0
 ```
 

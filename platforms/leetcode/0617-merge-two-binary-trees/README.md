@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/05/merge.jpg" style="width: 600px; height: 163px;" />
+<img alt="" src="images/4f6d9e7c9e3cf5d2d7b6b9aeb7c31f87bb0b91398f7dac0dfa16e286b553cd93.jpg" style="width: 600px; height: 163px;" />
 <pre>
 <strong>Input:</strong> root1 = [1,3,2,5], root2 = [2,1,3,null,4,null,7]
 <strong>Output:</strong> [3,4,5,5,4,null,7]

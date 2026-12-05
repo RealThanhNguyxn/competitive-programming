@@ -46,41 +46,14 @@ For each test case, output a single integer denoting a possible answer. If there
 
 ```
 3
-
-
-
 4
-
-
-
 1 2 3
-
-
-
 0 1 2
-
-
-
 5
-
-
-
 1 1 2 3
-
-
-
 0 1 2 2
-
-
-
 5
-
-
-
 1 1 2 2
-
-
-
 0 1 2 1
 ```
 
@@ -88,12 +61,6 @@ For each test case, output a single integer denoting a possible answer. If there
 
 ```
 4
-
-
-
 4
-
-
-
 4
 ```

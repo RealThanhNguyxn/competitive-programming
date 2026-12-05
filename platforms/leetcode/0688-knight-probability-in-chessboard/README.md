@@ -1,7 +1,7 @@
 <p>On an <code>n x n</code> chessboard, a knight starts at the cell <code>(row, column)</code> and attempts to make exactly <code>k</code> moves. The rows and columns are <strong>0-indexed</strong>, so the top-left cell is <code>(0, 0)</code>, and the bottom-right cell is <code>(n - 1, n - 1)</code>.</p>
 
 <p>A chess knight has eight possible moves it can make, as illustrated below. Each move is two cells in a cardinal direction, then one cell in an orthogonal direction.</p>
-<img src="https://assets.leetcode.com/uploads/2018/10/12/knight.png" style="width: 300px; height: 300px;" />
+<img src="images/7c95888cce19c6d296e62c7f9affd63f4cd7fccc707b6f6bc3a5cc643ce4df68.png" style="width: 300px; height: 300px;" />
 <p>Each time the knight is to move, it chooses one of eight possible moves uniformly at random (even if the piece would go off the chessboard) and moves there.</p>
 
 <p>The knight continues moving until it has made exactly <code>k</code> moves or has moved off the chessboard.</p>

@@ -37,37 +37,13 @@ For each test case, output two integers — the minimum and maximum number of 1
 
 ```
 4
-
-
-
 3
-
-
-
 111
-
-
-
 6
-
-
-
 011011
-
-
-
 7
-
-
-
 1011101
-
-
-
 9
-
-
-
 100101101
 ```
 
@@ -75,17 +51,8 @@ For each test case, output two integers — the minimum and maximum number of 1
 
 ```
 2 3
-
-
-
 3 5
-
-
-
 4 7
-
-
-
 5 7
 ```
 

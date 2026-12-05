@@ -33,21 +33,9 @@ For each test case, output a single integer — the minimum $k$ you found.
 
 ```
 4
-
-
-
 8
-
-
-
 12
-
-
-
 369
-
-
-
 55635800
 ```
 
@@ -55,17 +43,8 @@ For each test case, output a single integer — the minimum $k$ you found.
 
 ```
 2
-
-
-
 6
-
-
-
 123
-
-
-
 2090
 ```
 

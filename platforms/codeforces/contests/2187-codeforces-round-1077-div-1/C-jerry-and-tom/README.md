@@ -50,53 +50,17 @@ For each test case, output an integer representing the value of the expression.
 
 ```
 5
-
-
-
 2 0
-
-
-
 3 1
-
-
-
 1 3
-
-
-
 4 2
-
-
-
 2 4
-
-
-
 1 4
-
-
-
 5 1
-
-
-
 1 4
-
-
-
 8 3
-
-
-
 1 4
-
-
-
 5 8
-
-
-
 2 4
 ```
 
@@ -104,21 +68,9 @@ For each test case, output an integer representing the value of the expression.
 
 ```
 0
-
-
-
 2
-
-
-
 6
-
-
-
 3
-
-
-
 23
 ```
 

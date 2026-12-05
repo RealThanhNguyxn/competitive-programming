@@ -35,29 +35,11 @@ For each test case, output a single integer — the number of points suitable f
 
 ```
 6
-
-
-
 1 1 1
-
-
-
 10 5 3
-
-
-
 3 6 3
-
-
-
 4 2 3
-
-
-
 1000000000 1 2
-
-
-
 1 1000000000 499999999
 ```
 
@@ -65,25 +47,10 @@ For each test case, output a single integer — the number of points suitable f
 
 ```
 0
-
-
-
 16
-
-
-
 6
-
-
-
 0
-
-
-
 1999999992
-
-
-
 4
 ```
 

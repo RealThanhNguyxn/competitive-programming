@@ -40,41 +40,14 @@ For each testcase, print two lines — the states of the arrays $a_0, \ldots, a
 
 ```
 3
-
-
-
 2 3 5
-
-
-
 3 4
-
-
-
 1 5 2
-
-
-
 1 5 4
-
-
-
 6
-
-
-
 5 4 3 2 1
-
-
-
 3 3 0
-
-
-
 4 5 6
-
-
-
 1 2 3
 ```
 
@@ -82,25 +55,10 @@ For each testcase, print two lines — the states of the arrays $a_0, \ldots, a
 
 ```
 1 3
-
-
-
 4 5 2
-
-
-
 2
-
-
-
 6 5 4 3 1
-
-
-
 4 5 6
-
-
-
 1 2 3
 ```
 

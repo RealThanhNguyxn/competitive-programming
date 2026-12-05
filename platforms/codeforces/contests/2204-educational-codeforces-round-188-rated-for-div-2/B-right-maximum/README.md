@@ -37,37 +37,13 @@ For each test case, print one integer — the number of operations that will be 
 
 ```
 4
-
-
-
 5
-
-
-
 2 1 2 3 1
-
-
-
 6
-
-
-
 1 2 3 4 5 6
-
-
-
 3
-
-
-
 3 2 1
-
-
-
 4
-
-
-
 1 3 3 1
 ```
 
@@ -75,17 +51,8 @@ For each test case, print one integer — the number of operations that will be 
 
 ```
 3
-
-
-
 6
-
-
-
 1
-
-
-
 3
 ```
 

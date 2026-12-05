@@ -33,53 +33,17 @@ For each test case, output a single number — the maximum number of rubles tha
 
 ```
 6
-
-
-
 4 5 4
-
-
-
 10 9 8 7
-
-
-
 5 13 11
-
-
-
 47 52 64 13 91
-
-
-
 2 1 1
-
-
-
 1000 1000
-
-
-
 3 15 14
-
-
-
 34 43 52
-
-
-
 6 7 6
-
-
-
 15 17 14 15 12 16
-
-
-
 2 15 10
-
-
-
 45 44
 ```
 
@@ -87,25 +51,10 @@ For each test case, output a single number — the maximum number of rubles tha
 
 ```
 25
-
-
-
 229
-
-
-
 2000
-
-
-
 113
-
-
-
 72
-
-
-
 74
 ```
 

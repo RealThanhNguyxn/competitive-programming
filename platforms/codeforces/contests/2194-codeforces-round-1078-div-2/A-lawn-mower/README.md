@@ -27,25 +27,10 @@ For each test case, output a single number — the maximum number of boards tha
 
 ```
 5
-
-
-
 9 3
-
-
-
 13 4
-
-
-
 15 14
-
-
-
 20 1
-
-
-
 1000 42
 ```
 
@@ -53,21 +38,9 @@ For each test case, output a single number — the maximum number of boards tha
 
 ```
 6
-
-
-
 10
-
-
-
 14
-
-
-
 0
-
-
-
 977
 ```
 

@@ -30,7 +30,7 @@ The given structure is always a valid tree.
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/22/tree1.jpg" style="width: 304px; height: 224px;" />
+<img alt="" src="images/322898de33f6bbb63865615dee6fa6a37bf220675ad03af886e4c8b38dbe7627.jpg" style="width: 304px; height: 224px;" />
 <pre>
 <strong>Input:</strong> 
 Tree table:
@@ -60,7 +60,7 @@ Nodes 3, 4, and 5 are leaf nodes because they have parent nodes and they do not 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/22/tree2.jpg" style="width: 64px; height: 65px;" />
+<img alt="" src="images/a87ce00c9617441ff0fc0a9415909284aeefcd86b0578c6132dfe41b21ae105e.jpg" style="width: 64px; height: 65px;" />
 <pre>
 <strong>Input:</strong> 
 Tree table:

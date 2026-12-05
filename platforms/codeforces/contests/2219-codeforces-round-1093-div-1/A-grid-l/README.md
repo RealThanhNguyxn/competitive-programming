@@ -31,33 +31,12 @@ For each test case, print any valid $n$ and $m$ such that it's possible to const
 
 ```
 7
-
-
-
 1 2
-
-
-
 1 3
-
-
-
 5 1
-
-
-
 2 5
-
-
-
 2 10
-
-
-
 100000000 100000000
-
-
-
 1 1
 ```
 
@@ -65,29 +44,11 @@ For each test case, print any valid $n$ and $m$ such that it's possible to const
 
 ```
 -1
-
-
-
 1 2
-
-
-
 1 2
-
-
-
 2 2
-
-
-
 2 4
-
-
-
 -1
-
-
-
 -1
 ```
 

@@ -37,77 +37,23 @@ For each test case, output a single integer — the minimum number of operations
 
 ```
 6
-
-
-
 2 1
-
-
-
 1 0
-
-
-
 1
-
-
-
 3 2
-
-
-
 0 1 0
-
-
-
 1 3
-
-
-
 5 5
-
-
-
 1 1 1 1 1
-
-
-
 1 2 3 4 5
-
-
-
 9 5
-
-
-
 0 1 0 0 1 0 0 1 0
-
-
-
 3 4 6 7 9
-
-
-
 13 4
-
-
-
 1 0 0 1 0 1 0 1 1 0 1 0 1
-
-
-
 4 8 11 13
-
-
-
 15 3
-
-
-
 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1
-
-
-
 3 11 13
 ```
 
@@ -115,25 +61,10 @@ For each test case, output a single integer — the minimum number of operations
 
 ```
 2
-
-
-
 2
-
-
-
 0
-
-
-
 3
-
-
-
 5
-
-
-
 8
 ```
 

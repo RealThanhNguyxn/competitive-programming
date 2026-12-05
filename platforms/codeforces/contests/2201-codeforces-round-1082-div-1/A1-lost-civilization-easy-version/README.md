@@ -39,45 +39,15 @@ For each test case, output the length of the shortest sequence on a separate lin
 
 ```
 5
-
-
-
 5
-
-
-
 1 2 3 4 5
-
-
-
 5
-
-
-
 1 3 5 7 9
-
-
-
 5
-
-
-
 1 2 5 6 5
-
-
-
 7
-
-
-
 1 2 4 5 3 7 8
-
-
-
 9
-
-
-
 9 8 9 2 3 4 4 5 3
 ```
 
@@ -85,21 +55,9 @@ For each test case, output the length of the shortest sequence on a separate lin
 
 ```
 1
-
-
-
 5
-
-
-
 3
-
-
-
 4
-
-
-
 3
 ```
 

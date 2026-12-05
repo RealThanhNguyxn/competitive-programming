@@ -57,53 +57,17 @@ For each test case, output $n$ integers $q_1,q_2,\ldots,q_n$, representing the p
 
 ```
 3
-
-
-
 2
-
-
-
 01
-
-
-
 10
-
-
-
 3
-
-
-
 011
-
-
-
 100
-
-
-
 010
-
-
-
 4
-
-
-
 0101
-
-
-
 0010
-
-
-
 1001
-
-
-
 0110
 ```
 
@@ -111,13 +75,7 @@ For each test case, output $n$ integers $q_1,q_2,\ldots,q_n$, representing the p
 
 ```
 1 2
-
-
-
 2 1 3
-
-
-
 3 1 2 4
 ```
 

@@ -9,7 +9,7 @@
 	<li>the second row consists of the characters <code>&quot;asdfghjkl&quot;</code>, and</li>
 	<li>the third row consists of the characters <code>&quot;zxcvbnm&quot;</code>.</li>
 </ul>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/10/12/keyboard.png" style="width: 800px; max-width: 600px; height: 267px;" />
+<img alt="" src="images/38a0b5fbba2e44fb08e5c4f2167cc7ee20efc3d2093b6bfb801a6110e0c46b71.png" style="width: 800px; max-width: 600px; height: 267px;" />
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 

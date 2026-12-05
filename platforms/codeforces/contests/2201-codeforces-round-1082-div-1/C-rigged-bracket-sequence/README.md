@@ -47,37 +47,13 @@ For each test case, output the answer modulo $998\,244\,353$ on a separate line.
 
 ```
 4
-
-
-
 2
-
-
-
 ()
-
-
-
 4
-
-
-
 ()()
-
-
-
 6
-
-
-
 (()())
-
-
-
 10
-
-
-
 ()((())())
 ```
 
@@ -85,17 +61,8 @@ For each test case, output the answer modulo $998\,244\,353$ on a separate line.
 
 ```
 2
-
-
-
 8
-
-
-
 28
-
-
-
 312
 ```
 

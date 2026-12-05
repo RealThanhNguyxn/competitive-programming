@@ -41,61 +41,19 @@ Formally, let your answer be $x$, and the jury's answer be $y$. Your answer is a
 
 ```
 3
-
-
-
 3
-
-
-
 101
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 5
-
-
-
 10010
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 2 5
-
-
-
 3
-
-
-
 010
-
-
-
 1 2
-
-
-
 2 3
 ```
 
@@ -103,13 +61,7 @@ Formally, let your answer be $x$, and the jury's answer be $y$. Your answer is a
 
 ```
 1.00000000000000000000
-
-
-
 4.50000000000000000000
-
-
-
 2.00000000000000000000
 ```
 

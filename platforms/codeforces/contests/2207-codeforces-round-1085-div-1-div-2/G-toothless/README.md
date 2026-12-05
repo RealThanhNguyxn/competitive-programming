@@ -58,49 +58,16 @@ For each of the $op$ moves, print a line containing two integers $i, j$ ($1 \leq
 
 ```
 3
-
-
-
 3 3 1 5
-
-
-
 #..
-
-
-
 ...
-
-
-
 ..x
-
-
-
 2 3 1 2
-
-
-
 ...
-
-
-
 xxx
-
-
-
 3 5 8 9
-
-
-
 x.x.x
-
-
-
 .x.x.
-
-
-
 x.#.x
 ```
 

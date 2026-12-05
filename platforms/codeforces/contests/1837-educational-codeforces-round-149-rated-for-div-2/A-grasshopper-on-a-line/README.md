@@ -33,17 +33,8 @@ It can be shown that the answer always exists under the given constraints. If th
 
 ```
 3
-
-
-
 10 2
-
-
-
 10 3
-
-
-
 3 4
 ```
 

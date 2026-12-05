@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_1.png" style="width: 500px; height: 296px;" />
+<img alt="" src="images/a3f9cddd468b6c5fbedf3f19d04de1ab1860983ab8031bbdf09e8d8755033d0e.png" style="width: 500px; height: 296px;" />
 <pre>
 <strong>Input:</strong> m = 2, n = 2, maxMove = 2, startRow = 0, startColumn = 0
 <strong>Output:</strong> 6
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_2.png" style="width: 500px; height: 293px;" />
+<img alt="" src="images/7babe404741d135f17a72be8c473e580764389ecbde20d0be1f9dfb12258555b.png" style="width: 500px; height: 293px;" />
 <pre>
 <strong>Input:</strong> m = 1, n = 3, maxMove = 3, startRow = 0, startColumn = 1
 <strong>Output:</strong> 12

@@ -48500,7 +48500,8 @@
   },
   "migration": {
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"layout\"]": {
-      "statement": "platforms/codeforces/contests/619577-contest-619577/B-friends-and-subsequences/README.md"
+      "statement": "platforms/codeforces/contests/619577-contest-619577/B-friends-and-subsequences/README.md",
+      "statement_refresh": "platforms/codeforces/contests/2222-spectral-cup-2026-round-1-codeforces-round-1094-div-1-div-2/D-permutation-construction/README.md"
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"layout\"]": {
       "statement": "platforms/hackerrank/projecteuler/euler001/README.md",
@@ -48510,6 +48511,6 @@
       "match": "platforms/leetcode/4220-minimum-operations-to-sort-a-string"
     }
   },
-  "statement_image_cursor": "platforms/leetcode/0391-perfect-rectangle/README.md",
+  "statement_image_cursor": "platforms/leetcode/0733-flood-fill/README.md",
   "version": 1
 }

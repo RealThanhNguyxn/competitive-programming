@@ -33,53 +33,17 @@ For the $i$-th question, output one integer — the minimum number of elements f
 
 ```
 6
-
-
-
 8
-
-
-
 3 2 2 3 7 3 6 7
-
-
-
 5
-
-
-
 1 2 3 4 5
-
-
-
 3
-
-
-
 1 1 1
-
-
-
 10
-
-
-
 2 1 2 1 3 5 5 7 7 7
-
-
-
 4
-
-
-
 1 1 2 2
-
-
-
 1
-
-
-
 1
 ```
 
@@ -87,25 +51,10 @@ For the $i$-th question, output one integer — the minimum number of elements f
 
 ```
 -1 1 1 2 -1 1 1 3
-
-
-
 1 1 1 1 1
-
-
-
 1 -1 -1
-
-
-
 1 1 1 2 1 2 1 3 2 2
-
-
-
 1 1 -1 2
-
-
-
 1
 ```
 

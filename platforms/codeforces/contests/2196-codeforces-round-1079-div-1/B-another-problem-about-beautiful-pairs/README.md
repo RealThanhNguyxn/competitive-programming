@@ -35,37 +35,13 @@ For each test case, output a single integer — the answer to the problem.
 
 ```
 4
-
-
-
 5
-
-
-
 1 1 2 100 4
-
-
-
 6
-
-
-
 2 2 1 1 2 2
-
-
-
 10
-
-
-
 1 1 2 3 4 1 1 7 3 9
-
-
-
 2
-
-
-
 1000000000 1000000000
 ```
 
@@ -73,17 +49,8 @@ For each test case, output a single integer — the answer to the problem.
 
 ```
 3
-
-
-
 7
-
-
-
 10
-
-
-
 0
 ```
 

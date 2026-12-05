@@ -40,53 +40,17 @@ For each test case, print a line containing either "YES" or "NO", representing w
 
 ```
 6
-
-
-
 8 5
-
-
-
 0 4 0 2 1 0 0 3
-
-
-
 6 2
-
-
-
 1 0 1 0 1 0
-
-
-
 6 2
-
-
-
 1 1 1 1 0 1
-
-
-
 2 10
-
-
-
 6 9
-
-
-
 2 2
-
-
-
 0 1
-
-
-
 5 1000000000
-
-
-
 1 2 3 4 999999999
 ```
 
@@ -94,25 +58,10 @@ For each test case, print a line containing either "YES" or "NO", representing w
 
 ```
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 YES
-
-
-
 YES
 ```
 

@@ -44,53 +44,17 @@ If there are multiple suitable sequences, you can output any of them.
 
 ```
 6
-
-
-
 3
-
-
-
 4 6 3
-
-
-
 3
-
-
-
 1 2 3
-
-
-
 5
-
-
-
 1 7 9 5 7
-
-
-
 1
-
-
-
 144
-
-
-
 2
-
-
-
 1 1
-
-
-
 5
-
-
-
 1 2 2 1 1
 ```
 

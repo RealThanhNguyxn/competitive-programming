@@ -36,41 +36,14 @@ For each query, output a single integer — the minimum cost to travel from the 
 
 ```
 4 4 5
-
-
-
 2 1
-
-
-
 2 2
-
-
-
 3 2
-
-
-
 3 3
-
-
-
 1 1 1 2
-
-
-
 1 1 3 1
-
-
-
 4 1 1 4
-
-
-
 4 4 1 1
-
-
-
 2 3 3 1
 ```
 

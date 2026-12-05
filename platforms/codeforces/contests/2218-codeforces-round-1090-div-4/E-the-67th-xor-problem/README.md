@@ -39,29 +39,11 @@ For each test case, output a single integer — the maximum possible value of th
 
 ```
 3
-
-
-
 2
-
-
-
 67 67
-
-
-
 3
-
-
-
 1 2 3
-
-
-
 10
-
-
-
 67 667 167 867 267 467 367 567 767 967
 ```
 
@@ -69,13 +51,7 @@ For each test case, output a single integer — the maximum possible value of th
 
 ```
 0
-
-
-
 3
-
-
-
 1012
 ```
 

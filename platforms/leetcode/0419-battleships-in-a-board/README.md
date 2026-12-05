@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img height="333" src="https://assets.leetcode.com/uploads/2024/06/21/image.png" width="333" />
+<img height="333" src="images/090bd43b4bfba852008650ebfc3c4b3d010e3ed97fd99f855c6076b7828d0c39.png" width="333" />
 <pre>
 <strong>Input:</strong> board = [[&quot;X&quot;,&quot;.&quot;,&quot;.&quot;,&quot;X&quot;],[&quot;.&quot;,&quot;.&quot;,&quot;.&quot;,&quot;X&quot;],[&quot;.&quot;,&quot;.&quot;,&quot;.&quot;,&quot;X&quot;]]
 <strong>Output:</strong> 2

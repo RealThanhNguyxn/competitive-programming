@@ -29,17 +29,8 @@ For each test case, output an integer, the minimum number of animals Farmer John
 
 ```
 3
-
-
-
 2
-
-
-
 6
-
-
-
 8
 ```
 

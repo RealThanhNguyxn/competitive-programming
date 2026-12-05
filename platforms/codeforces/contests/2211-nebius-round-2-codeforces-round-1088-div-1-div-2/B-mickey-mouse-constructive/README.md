@@ -39,21 +39,9 @@ For each test case, output two lines: the minimum value of $f(a)$ over all valid
 
 ```
 4
-
-
-
 2 0
-
-
-
 1 1
-
-
-
 6 7
-
-
-
 1 3
 ```
 

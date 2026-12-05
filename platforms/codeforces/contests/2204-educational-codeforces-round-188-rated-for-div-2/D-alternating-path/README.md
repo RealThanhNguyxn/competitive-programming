@@ -45,65 +45,20 @@ For each test case, print a single integer — the maximum number of vertices t
 
 ```
 4
-
-
-
 8 9
-
-
-
 1 3
-
-
-
 1 4
-
-
-
 2 3
-
-
-
 2 4
-
-
-
 5 6
-
-
-
 6 7
-
-
-
 7 8
-
-
-
 8 5
-
-
-
 6 8
-
-
-
 4 0
-
-
-
 6 2
-
-
-
 1 5
-
-
-
 2 3
-
-
-
 1 0
 ```
 
@@ -111,16 +66,7 @@ For each test case, print a single integer — the maximum number of vertices t
 
 ```
 2
-
-
-
 4
-
-
-
 4
-
-
-
 1
 ```

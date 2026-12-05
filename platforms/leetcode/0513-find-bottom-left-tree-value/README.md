@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/14/tree1.jpg" style="width: 302px; height: 182px;" />
+<img alt="" src="images/10ee346df62af0e4339b8483ba21a6c8fb8c7cf9e1d1bc0018b5a2922741bb74.jpg" style="width: 302px; height: 182px;" />
 <pre>
 <strong>Input:</strong> root = [2,1,3]
 <strong>Output:</strong> 1
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/14/tree2.jpg" style="width: 432px; height: 421px;" />
+<img alt="" src="images/815e66693f9c5bf5105c8958ebbb4e9e65c46c306809d60e3ebb8d5bc702295b.jpg" style="width: 432px; height: 421px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4,null,5,6,null,null,7]
 <strong>Output:</strong> 7

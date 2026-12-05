@@ -36,29 +36,11 @@ For each test case, if the game will never end, output a line with the word Infi
 
 ```
 6
-
-
-
 3 2 1
-
-
-
 5 3 4
-
-
-
 10 3 1
-
-
-
 7 3 7
-
-
-
 817247666 7237 327476688
-
-
-
 610723117 332458760 292738094
 ```
 
@@ -66,25 +48,10 @@ For each test case, if the game will never end, output a line with the word Infi
 
 ```
 2
-
-
-
 0
-
-
-
 2
-
-
-
 4
-
-
-
 3470
-
-
-
 278264358
 ```
 

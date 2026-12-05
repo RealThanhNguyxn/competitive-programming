@@ -31,33 +31,12 @@ You may print each letter in any case (uppercase or lowercase). For example, the
 
 ```
 7
-
-
-
 1 2 3 4
-
-
-
 1 1 1 1
-
-
-
 2 2 2 2
-
-
-
 1 2 1 2
-
-
-
 1 1 5 5
-
-
-
 5 5 5 5
-
-
-
 4 10 5 9
 ```
 
@@ -65,29 +44,11 @@ You may print each letter in any case (uppercase or lowercase). For example, the
 
 ```
 NO
-
-
-
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
 ```
 

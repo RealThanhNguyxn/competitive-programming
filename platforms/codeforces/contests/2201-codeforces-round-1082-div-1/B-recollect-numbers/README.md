@@ -60,29 +60,11 @@ You can output the answer in any case. For example, the strings "yEs", "yes", an
 
 ```
 6
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 3 2
-
-
-
 3 5
-
-
-
 6 10
-
-
-
 6 67
 ```
 

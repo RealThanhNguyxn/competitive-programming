@@ -43,45 +43,15 @@ For each test case, output a single integer — the number of arrays $S$, modulo
 
 ```
 5
-
-
-
 4
-
-
-
 1 1 2 1
-
-
-
 4
-
-
-
 1 2 3 1
-
-
-
 6
-
-
-
 1 3 2 3 3 2
-
-
-
 10
-
-
-
 2 3 1 4 3 1 4 3 1 2
-
-
-
 1
-
-
-
 8000
 ```
 
@@ -89,21 +59,9 @@ For each test case, output a single integer — the number of arrays $S$, modulo
 
 ```
 4
-
-
-
 7
-
-
-
 22
-
-
-
 383
-
-
-
 1
 ```
 

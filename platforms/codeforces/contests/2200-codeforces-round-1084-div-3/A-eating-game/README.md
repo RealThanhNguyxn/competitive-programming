@@ -31,29 +31,11 @@ For each test case, output a line with the answer.
 
 ```
 3
-
-
-
 1
-
-
-
 10
-
-
-
 2
-
-
-
 6 7
-
-
-
 4
-
-
-
 1 4 3 4
 ```
 
@@ -61,13 +43,7 @@ For each test case, output a line with the answer.
 
 ```
 1
-
-
-
 1
-
-
-
 2
 ```
 

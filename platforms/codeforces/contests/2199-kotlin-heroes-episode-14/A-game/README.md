@@ -35,65 +35,20 @@ For each test case, output NO if Alice will win regardless of the results of the
 
 ```
 5
-
-
-
 6
-
-
-
 2 3
-
-
-
 1 4
-
-
-
 5
-
-
-
 3 1
-
-
-
 3 1
-
-
-
 3
-
-
-
 3 1
-
-
-
 3 1
-
-
-
 10
-
-
-
 0 1
-
-
-
 10 0
-
-
-
 4
-
-
-
 3 1
-
-
-
 3 1
 ```
 
@@ -101,21 +56,9 @@ For each test case, output NO if Alice will win regardless of the results of the
 
 ```
 YES
-
-
-
 YES
-
-
-
 NO
-
-
-
 YES
-
-
-
 NO
 ```
 

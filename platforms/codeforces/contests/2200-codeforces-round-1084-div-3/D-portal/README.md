@@ -47,37 +47,13 @@ For each test case, output a line with $n$ integers — the lexicographically sm
 
 ```
 4
-
-
-
 4 0 4
-
-
-
 3 1 4 2
-
-
-
 3 1 2
-
-
-
 3 2 1
-
-
-
 5 1 3
-
-
-
 1 3 5 2 4
-
-
-
 2 0 1
-
-
-
 1 2
 ```
 
@@ -85,17 +61,8 @@ For each test case, output a line with $n$ integers — the lexicographically sm
 
 ```
 1 4 2 3
-
-
-
 2 3 1
-
-
-
 1 2 3 5 4
-
-
-
 1 2
 ```
 

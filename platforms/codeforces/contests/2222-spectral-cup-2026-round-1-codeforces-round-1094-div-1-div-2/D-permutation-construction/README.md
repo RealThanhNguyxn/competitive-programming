@@ -41,61 +41,19 @@ If there are multiple valid answers, you may print any of them.
 
 ```
 7
-
-
-
 1
-
-
-
 0
-
-
-
 2
-
-
-
 1000000000 -1000000000
-
-
-
 3
-
-
-
 1 2 3
-
-
-
 4
-
-
-
 -1 -2 -3 -4
-
-
-
 5
-
-
-
 -1 2 -3 2 -1
-
-
-
 6
-
-
-
 1 -1 3 -4 1 -3
-
-
-
 7
-
-
-
 -3 -2 -1 4 -1 -2 -3
 ```
 
@@ -103,29 +61,11 @@ If there are multiple valid answers, you may print any of them.
 
 ```
 1
-
-
-
 2 1
-
-
-
 3 2 1
-
-
-
 1 2 3 4
-
-
-
 3 4 1 5 2
-
-
-
 5 2 4 1 6 3
-
-
-
 1 4 6 7 2 3 5
 ```
 
