@@ -19,6 +19,7 @@ See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/
 ## Existing files and checkpoints
 
 - LeetCode retains the existing problem folder and solution filename format. The last older `[LeetCode Archive Sync]` commit is the migration checkpoint for tracked solution files. A newer submission may update that file without rewriting history. Full checkout history is required to find the checkpoint.
-- Codeforces and HackerRank match numeric submission IDs in tracked solutions to skip reimporting them, even though the old state format is not used.
-- [`cp-sync.yml`](../cp-sync.yml) limits each judge to 150 new commits per run. Keep `.cp-sync/state.json` once it appears. Existing problem READMEs are preserved; new statements are best-effort.
+- Codeforces and HackerRank legacy submission IDs were seeded in [`.cp-sync/state.json`](../.cp-sync/state.json) from the tracked solutions and their original Git author dates. The corresponding legacy `metadata/*.json` files contain counts, not the list of archived IDs.
+- Keep `.cp-sync/state.json` tracked when deleting a solution. The same submission will not be committed again for the same judge, handle, and mode. To re-sync a deleted solution recorded in this file, remove its matching state entry and commit that change first. With the pinned `v1.0.1` action, LeetCode files that predate cp-sync and have no state entry are only recognized while tracked; keep those files if you do not want them reimported.
+- [`cp-sync.yml`](../cp-sync.yml) limits each judge to 150 new commits per run. Existing problem READMEs are preserved; new statements are best-effort.
 - The old import scripts, their unit tests, and their metadata remain in the repository for reference. The **Validate Sync Code** workflow still compiles and tests the scripts, but no scheduled workflow runs the scripts or updates their metadata. Do not run the old importers against the same archive in parallel.
