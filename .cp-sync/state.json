@@ -91,6 +91,21 @@
         ],
         "submitted_at": "2026-12-05T14:18:39+00:00"
       },
+      "[\"abc487_g\"]": {
+        "id": "81323225",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/abc487-g-d-v-s-ble/solution.cpp",
+        "problem_id": "abc487-g",
+        "rank": [
+          -1,
+          -135.0,
+          -1e+100,
+          1796480417.0,
+          81323225,
+          "81323225"
+        ],
+        "submitted_at": "2026-12-05T14:20:17+00:00"
+      },
       "[\"arc232_a\"]": {
         "id": "80093127",
         "judge": "atcoder",
