@@ -17415,6 +17415,17 @@
           "488154329"
         ],
         "submitted_at": "2026-12-04T17:30:17+00:00"
+      },
+      "488162402": {
+        "id": "488162402",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/digital-camera-day-or-night/488162402.cpp",
+        "rank": [
+          1796431117.0,
+          488162402,
+          "488162402"
+        ],
+        "submitted_at": "2026-12-05T00:38:37+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
@@ -17664,6 +17675,38 @@
       "[\"master\", \"488154210\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799051395
+      },
+      "[\"master\", \"488154460\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051408
+      },
+      "[\"master\", \"488157437\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051414
+      },
+      "[\"master\", \"488157746\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051420
+      },
+      "[\"master\", \"488160380\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051426
+      },
+      "[\"master\", \"488161712\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051432
+      },
+      "[\"master\", \"488161764\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051438
+      },
+      "[\"master\", \"488161851\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051444
+      },
+      "[\"master\", \"488162294\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051451
       }
     }
   },
