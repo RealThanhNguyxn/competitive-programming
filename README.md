@@ -2,7 +2,7 @@
 
 Solutions are synchronized by [Competitive Programming Sync](https://github.com/marketplace/actions/competitive-programming-sync). The workflow runs at **00:20 UTC** and can also be run manually from the **Actions** tab.
 
-For SPOJ and VNOJ, use the [one-time Windows import](docs/SYNC_SETUP.md#one-time-windows-import-for-spoj-and-vnoj) to add existing submissions without recurring sync. The script previews the import and publishes it through a pull request, not a direct push to `main`. A [self-hosted daily job](docs/SYNC_SETUP.md#optional-daily-runner-for-spoj-and-vnoj) is also available as an opt-in.
+For SPOJ, VNOJ, and DMOJ, use the [one-time local import](docs/SYNC_SETUP.md#one-time-local-import) on Windows, macOS, or Linux to add existing submissions without recurring sync. The scripts preview the import and publish it through a pull request, not a direct push to `main`. The self-hosted daily job is optional.
 
 ## Archive layout
 
