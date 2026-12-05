@@ -2,14 +2,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/04/list1.jpg" style="width: 302px; height: 242px;" />
+<img alt="" src="images/d0a08b101417ec9ae62abbb432583857f36e871b7aec10ef875261961da4b834.jpg" style="width: 302px; height: 242px;" />
 <pre>
 <strong>Input:</strong> head = [1,1,2]
 <strong>Output:</strong> [1,2]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/04/list2.jpg" style="width: 542px; height: 222px;" />
+<img alt="" src="images/3070c33a05150a348b568ddef4514be6826b0497be1dfb6f32c19092c060f5f0.jpg" style="width: 542px; height: 222px;" />
 <pre>
 <strong>Input:</strong> head = [1,1,2,3,3]
 <strong>Output:</strong> [1,2,3]

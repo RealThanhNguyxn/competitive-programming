@@ -25742,7 +25742,7 @@
       "488168669": {
         "id": "488168669",
         "judge": "hackerrank",
-        "path": "platforms/hackerrank/master/dip-image-segmentation-1/solution.txt",
+        "path": "platforms/hackerrank/master/dip-image-segmentation-1/solution-488168669.txt",
         "problem_id": "dip-image-segmentation-1",
         "rank": [
           1796449385.0,
@@ -25754,7 +25754,7 @@
       "488168724": {
         "id": "488168724",
         "judge": "hackerrank",
-        "path": "platforms/hackerrank/master/dip-image-segmentation-1/solution-488168724.cpp",
+        "path": "platforms/hackerrank/master/dip-image-segmentation-1/solution.cpp",
         "problem_id": "dip-image-segmentation-1",
         "rank": [
           1796449495.0,
@@ -30371,19 +30371,19 @@
         "submitted_at": "2026-12-01T20:23:00+00:00"
       },
       "[\"master\",\"dip-image-segmentation-1\"]": {
-        "id": "488168669",
+        "id": "488168724",
         "judge": "hackerrank",
-        "path": "platforms/hackerrank/master/dip-image-segmentation-1/solution.txt",
+        "path": "platforms/hackerrank/master/dip-image-segmentation-1/solution.cpp",
         "problem_id": "dip-image-segmentation-1",
         "rank": [
           0.0,
           -1e+100,
           -1e+100,
-          1796449385.0,
-          488168669,
-          "488168669"
+          1796449495.0,
+          488168724,
+          "488168724"
         ],
-        "submitted_at": "2026-12-05T05:43:05+00:00"
+        "submitted_at": "2026-12-05T05:44:55+00:00"
       },
       "[\"master\",\"dip-image-segmentation-2\"]": {
         "id": "488168979",
@@ -48515,13 +48515,13 @@
       "statement": "platforms/codeforces/contests/619577-contest-619577/B-friends-and-subsequences/README.md"
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"layout\"]": {
-      "statement": "platforms/hackerrank/master/the-hurdle-race/README.md",
+      "statement": "platforms/hackerrank/projecteuler/euler001/README.md",
       "statement_refresh": "platforms/hackerrank/master/zombie-march/README.md"
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"layout\"]": {
       "match": "platforms/leetcode/4220-minimum-operations-to-sort-a-string"
     }
   },
-  "statement_image_cursor": "platforms/leetcode/0025-reverse-nodes-in-k-group/README.md",
+  "statement_image_cursor": "platforms/leetcode/0100-same-tree/README.md",
   "version": 1
 }
