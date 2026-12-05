@@ -48,7 +48,7 @@ To preview Kattis, use the existing **Competitive Programming Sync** workflow wi
 
 ## One-time local import
 
-Use this option to archive existing SPOJ, VNOJ, or DMOJ submissions without setting up a daily job or adding repository secrets. Install Python 3.11 or later and Git, and configure your Git author name and email. Replace the example VNOJ username before running a command, and pass only the handles you want to import.
+Use this option to archive existing SPOJ, VNOJ, or DMOJ submissions without setting up a daily job or adding repository secrets. Install Python 3.11 or later and Git, and configure your Git author name and email. Replace the VNOJ and DMOJ username placeholders before running a command, and pass only the handles you want to import.
 
 **Windows:** Install Python with the `py` launcher and use Git for Windows. In PowerShell:
 
@@ -57,17 +57,19 @@ Invoke-WebRequest 'https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-sync/v1/s
 powershell -ExecutionPolicy Bypass -File .\import-once.ps1 `
   -Archive RealThanhNguyxn/competitive-programming `
   -SpojHandle thanhnguyxn `
-  -VnojHandle <vnoj-username>
+  -VnojHandle <vnoj-username> `
+  -DmojHandle <dmoj-username>
 ```
 
-**macOS or Linux:** After the cp-sync release that includes the Bash importer:
+**macOS or Linux:** In Bash:
 
 ```bash
 curl -fsSLo import-once.sh https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-sync/v1/scripts/import-once.sh
-bash import-once.sh --archive RealThanhNguyxn/competitive-programming --spoj-handle thanhnguyxn --vnoj-handle vnoj-username
+bash import-once.sh --archive RealThanhNguyxn/competitive-programming \
+  --spoj-handle thanhnguyxn --vnoj-handle <vnoj-username> --dmoj-handle <dmoj-username>
 ```
 
-Add `-DmojHandle dmoj-username` (PowerShell) or `--dmoj-handle dmoj-username` (Bash) to include DMOJ. Use a cp-sync checkout or a release that includes the DMOJ option in PowerShell. SPOJ and VNOJ use dedicated local browser profiles. For DMOJ, enter your account's [API token](https://dmoj.ca/edit/profile/) at the masked prompt without the `Bearer` prefix; no browser sign-in is needed.
+SPOJ and VNOJ use dedicated local browser profiles. For DMOJ, enter your account's [API token](https://dmoj.ca/edit/profile/) at the masked prompt without the `Bearer` prefix; no browser sign-in is needed.
 
 Both scripts work in a local clone, preview access, and ask before creating commits and publishing. They push only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and use authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, they print a link to open it yourself. Use `-NoPush` (PowerShell) or `--no-push` (Bash) to keep the commits local. If the preview reports a Cloudflare challenge or HTTP 403, stop automated import for that judge and archive its submissions manually through the official site.
 
