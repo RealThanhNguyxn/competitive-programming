@@ -29,7 +29,7 @@ $m = 3$
 
 The height is $2$ and the width is $3$. Here are some configurations:
 
-![image](https://s3.amazonaws.com/hr-assets/0/1526322298-72d127a6f7-bricks.png)
+![image](images/924c1aca4a0a5ce4340f4ba0a8b62d0d714481f6cd1fa10da9da7b161939298a.png)
 
 These are not all of the valid permutations. There are $9$ valid permutations in all.
 
@@ -81,7 +81,7 @@ STDIN   Function
 
 For the first case, we can have:
 
-![image](https://s3.amazonaws.com/hr-assets/0/1526322982-b16b20303f-legosample.png)
+![image](images/678ed5f3054babdb2a5f30537f01b9f235bfb651240f5608d6fcdf7b87f61092.png)
 
 [formula on the original problem](https://www.hackerrank.com/challenges/lego-blocks/problem)
 

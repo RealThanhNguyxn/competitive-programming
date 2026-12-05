@@ -24,7 +24,7 @@ $queries = [4, 5, 7]$
 
 The graph looks like this:
 
-![image](https://s3.amazonaws.com/hr-challenge-images/0/1480257483-7359ae9180-aleso.png)   
+![image](images/b5a44f9b8248ea789c12c913616eb11310aedd728ffa9c45482735d6d59b69a8.png)   
 There are three pairs that can be created from the query set: $[4, 5], [4, 7], [5, 7]$. The distance from $4$ to $5$ is $3$, from $4$ to $7$ is $3$, and from $5$ to $7$ is $2$.
 
 Now do the summation:
@@ -91,7 +91,7 @@ Print $q$ lines of output where each line $i$ contains the expression for the $i
 
 Tree [formula on the original problem](https://www.hackerrank.com/challenges/kittys-calculations-on-a-tree/problem) looks like this:
 
-![image](https://s3.amazonaws.com/hr-challenge-images/0/1480257483-7359ae9180-aleso.png)
+![image](images/b5a44f9b8248ea789c12c913616eb11310aedd728ffa9c45482735d6d59b69a8.png)
 
 We perform the following calculations for [formula on the original problem](https://www.hackerrank.com/challenges/kittys-calculations-on-a-tree/problem) sets:
 

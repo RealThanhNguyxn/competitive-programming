@@ -1,7 +1,7 @@
 <p>Given a string containing digits from <code>2-9</code> inclusive, return all possible letter combinations that the number could represent. Return the answer in <strong>any order</strong>.</p>
 
 <p>A mapping of digits to letters (just like on the telephone buttons) is given below. Note that 1 does not map to any letters.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/15/1200px-telephone-keypad2svg.png" style="width: 300px; height: 243px;" />
+<img alt="" src="images/298134a0c91db5427f8624b243e95e3dbc17fbf98beca0156b5a67c024d3daf6.png" style="width: 300px; height: 243px;" />
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 

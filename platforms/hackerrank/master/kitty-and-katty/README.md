@@ -18,7 +18,7 @@ Given the value of $N$, can you find and print the name of the winner? Assume th
 
 **Note:** The selection order for $A$ and $B$ matters, as sometimes $A-B \neq B-A$. The diagram below shows an initial set of blocks where $N=5$. If $A=2$ and $B=3$, then the newly inserted block is labeled $-1$; alternatively, if $A=3$ and $B=2$, the newly inserted block is labeled $1$.
 
-![](https://s3.amazonaws.com/hr-challenge-images/18182/1456840823-a57b686e56-all.png "all.png")
+![](images/e5cbbfc4f4ef19703c4eb048d4a8dff1438236d4f0c02dffae6f3df265dcf9be.png "all.png")
 
 ## Input Format
 

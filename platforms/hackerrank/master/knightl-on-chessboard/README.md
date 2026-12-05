@@ -11,7 +11,7 @@ $KnightL$ is a chess piece that moves in an `L` shape. We define the possible mo
 
 Note that $(a, b)$ and $(b, a)$ allow for the same exact set of movements. For example, the diagram below depicts the possible locations that $KnightL(1,2)$ or $KnightL(2,1)$ can move to from its current location at the center of a $5 \times 5$ chessboard:
 
-![image](https://s3.amazonaws.com/hr-assets/0/1486410238-98ef4547f1-knightl-example-ps.png)
+![image](images/89f30482d979933f8673a6dbf954def078ed033a35f6869a0ca4cdae6ed4d4d1.png)
 
 Observe that for each possible movement, the Knight moves $2$ units in one direction (i.e., horizontal or vertical) and $1$ unit in the perpendicular direction.
 
@@ -59,7 +59,7 @@ For example, if $n = 3$, we organize the answers for all the $(i, j)$ pairs in o
 
 The diagram below depicts possible minimal paths for [formula on the original problem](https://www.hackerrank.com/challenges/knightl-on-chessboard/problem), [formula on the original problem](https://www.hackerrank.com/challenges/knightl-on-chessboard/problem), and [formula on the original problem](https://www.hackerrank.com/challenges/knightl-on-chessboard/problem):
 
-![image](https://s3.amazonaws.com/hr-assets/0/1486417363-fa5b2d9c1d-knightl-sample0.png)
+![image](images/b374ccfbe1b843cf558cf6532c8c96131578548df11c75b477fa121376578cac.png)
 
 One minimal path for [formula on the original problem](https://www.hackerrank.com/challenges/knightl-on-chessboard/problem) is: [formula on the original problem](https://www.hackerrank.com/challenges/knightl-on-chessboard/problem)
 

@@ -51,10 +51,10 @@ Print the number of ways to divide the kingdom such that the siblings will not i
 
 In the diagrams below, *red* cities are ruled by Betty and *blue* cities are ruled by Reggie. The diagram below shows a division of the kingdom that results in war between the siblings:
 
-![image](https://s3.amazonaws.com/hr-challenge-images/0/1484145649-31313a7c49-kingdom5.png)
+![image](images/bb203f69a934767a530484291a35a79d16bc0d9632cf39ed85d5ce6ba9d71ed6.png)
 
 Because cities [formula on the original problem](https://www.hackerrank.com/challenges/kingdom-division/problem) and [formula on the original problem](https://www.hackerrank.com/challenges/kingdom-division/problem) are not connected to any other *red* cities, *blue* city [formula on the original problem](https://www.hackerrank.com/challenges/kingdom-division/problem) will cut off their supplies and declare war on them. That said, there are four valid ways to divide the kingdom peacefully:
 
-![image](https://s3.amazonaws.com/hr-challenge-images/0/1484145522-97fc31fdf3-kingdom4.png)
+![image](images/e0ec7c5dca8face6243ac9ff9dbeacf17dfabe4ddc3e1578823417df0d509eee.png)
 
 We then print the value of [formula on the original problem](https://www.hackerrank.com/challenges/kingdom-division/problem) as our answer.

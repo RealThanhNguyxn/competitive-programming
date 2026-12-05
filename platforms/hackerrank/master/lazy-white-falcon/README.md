@@ -49,6 +49,6 @@ For each type-$2$ query, print its integer result on a new line.
 
 ## Explanation
 
-![](https://s3.amazonaws.com/hr-challenge-images/15812/1458794192-0cf036b4e2-LazyWhiteFalconExpl.png "Lazy White Falcon Expl.png")
+![](images/08551f766fb70cfc99fbc0caf209303555f52ecc78f90c1572bd595ddb92f2eb.png "Lazy White Falcon Expl.png")
 
 After the first [formula on the original problem](https://www.hackerrank.com/challenges/lazy-white-falcon/problem) queries, the value of node [formula on the original problem](https://www.hackerrank.com/challenges/lazy-white-falcon/problem) and the value of node [formula on the original problem](https://www.hackerrank.com/challenges/lazy-white-falcon/problem). The third query requires us to print the sum of the node values in the path from nodes [formula on the original problem](https://www.hackerrank.com/challenges/lazy-white-falcon/problem) to [formula on the original problem](https://www.hackerrank.com/challenges/lazy-white-falcon/problem), which is [formula on the original problem](https://www.hackerrank.com/challenges/lazy-white-falcon/problem). Thus, we print [formula on the original problem](https://www.hackerrank.com/challenges/lazy-white-falcon/problem) on a new line.

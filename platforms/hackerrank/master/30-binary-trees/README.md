@@ -58,6 +58,6 @@ Print the $data$ value of each node in the tree's level-order traversal as a sin
 ## Explanation
 
 The input forms the following binary search tree:   
-![](https://s3.amazonaws.com/hr-challenge-images/17176/1461696188-8eddd12300-BST.png "BST.png")
+![](images/99009b8446ea2c7708540361ed3d5bd2d77e3192551e9a3f1d04d6102416a616.png "BST.png")
 
 We traverse each level of the tree from the root downward, and we process the nodes at each level from left to right. The resulting level-order traversal is [formula on the original problem](https://www.hackerrank.com/challenges/30-binary-trees/problem), and we print these data values as a single line of space-separated integers.

@@ -10,7 +10,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/10/03/swap_ex1.jpg" style="width: 422px; height: 222px;" /></p>
+<p><img alt="" src="images/a577d7e6175fd9975e14adc261a27377dc29a769e3096578f2610007e35cbe76.jpg" style="width: 422px; height: 222px;" /></p>
 </div>
 
 <p><strong class="example">Example 2:</strong></p>

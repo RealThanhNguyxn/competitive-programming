@@ -65,6 +65,6 @@ STDIN       Function
 
 The diagram below depicts Lisa's workbook with [formula on the original problem](https://www.hackerrank.com/challenges/lisa-workbook/problem) chapters and a maximum of [formula on the original problem](https://www.hackerrank.com/challenges/lisa-workbook/problem) problems per page. Special problems are outlined in red, and page numbers are in yellow squares.
 
-![](https://s3.amazonaws.com/hr-challenge-images/17892/1456473832-d122786d1e-bear_workbook.png "bear_workbook.png")
+![](images/0905bb9d21b2c775f9f79330ca5afafa7fb2bd60c60c6a21af73d60ea77348a8.png "bear_workbook.png")
 
 There are [formula on the original problem](https://www.hackerrank.com/challenges/lisa-workbook/problem) special problems and thus we print the number [formula on the original problem](https://www.hackerrank.com/challenges/lisa-workbook/problem) on a new line.

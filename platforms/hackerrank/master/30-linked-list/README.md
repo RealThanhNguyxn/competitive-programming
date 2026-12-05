@@ -50,4 +50,4 @@ STDIN   Function
 [formula on the original problem](https://www.hackerrank.com/challenges/30-linked-list/problem), so your method will insert [formula on the original problem](https://www.hackerrank.com/challenges/30-linked-list/problem) nodes into an initially empty list.   
 First the code returns a new node that contains the data value [formula on the original problem](https://www.hackerrank.com/challenges/30-linked-list/problem) as the [formula on the original problem](https://www.hackerrank.com/challenges/30-linked-list/problem) of the list. Then create and insert nodes [formula on the original problem](https://www.hackerrank.com/challenges/30-linked-list/problem), [formula on the original problem](https://www.hackerrank.com/challenges/30-linked-list/problem), and [formula on the original problem](https://www.hackerrank.com/challenges/30-linked-list/problem) at the tail of the list.
 
-![](https://s3.amazonaws.com/hr-challenge-images/17168/1456961238-28488bfa0d-LinkedListExplanation.png "LinkedListExplanation.png")
+![](images/1f744911ad8b7d5b3780fd43958101d4f08d743782fb90b08ae5f8ed47e6cfff.png "LinkedListExplanation.png")

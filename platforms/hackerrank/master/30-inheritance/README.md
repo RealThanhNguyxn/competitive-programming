@@ -19,7 +19,7 @@ Complete the *Student* class by writing the following:
   4. An integer array (or vector) of test scores, $scores$.
 * A *char calculate()* method that calculates a Student object's average and returns the grade character representative of their calculated average:
 
-![](https://s3.amazonaws.com/hr-challenge-images/17165/1458142706-3073bc9143-Grading.png "Grading.png")
+![](images/6f9e31416e6dffc5457aad3590935614192c93493e0c359a75ad869df49da7e7.png "Grading.png")
 
 ## Input Format
 

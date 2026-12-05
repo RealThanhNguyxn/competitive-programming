@@ -61,6 +61,6 @@ aabb
 
 The output string must have two '[formula on the original problem](https://www.hackerrank.com/challenges/kmp-problem/problem)' and two '[formula on the original problem](https://www.hackerrank.com/challenges/kmp-problem/problem)'. There are several such strings but we must ensure that sum of [formula on the original problem](https://www.hackerrank.com/challenges/kmp-problem/problem) for all [formula on the original problem](https://www.hackerrank.com/challenges/kmp-problem/problem) is minimal. See the figure below:
 
-![](https://s3.amazonaws.com/hr-challenge-images/9000/1461902702-42eba44de8-kmp1.png "kmp(1).png")
+![](images/be2c00d8ca3320c944e7331f9e1d637b189b9b16ef800d23493b39809c394458.png "kmp(1).png")
 
 The minimum sum is [formula on the original problem](https://www.hackerrank.com/challenges/kmp-problem/problem). Among all the strings that satisfy both the condition, "aabb" is the lexicographically smallest.
