@@ -12,6 +12,8 @@ Solutions from LeetCode, Codeforces, and HackerRank are synchronized by [Competi
 
 Each saved submission gets its own commit with the original submission date for both the author and committer. The workflow adds a problem `README.md` when available and never replaces one that is already present.
 
+Keep `.cp-sync/state.json` when deleting a solution. Submissions recorded there stay marked as synced. See [existing files and checkpoints](docs/SYNC_SETUP.md#existing-files-and-checkpoints) for how to re-sync one and the exception for legacy LeetCode files.
+
 ## Configuration
 
 See [synchronization setup](docs/SYNC_SETUP.md) for the repository variables and secrets, steps to preview a run, and how the workflow avoids importing previously archived work. The workflow is in [`.github/workflows/cp-sync.yml`](.github/workflows/cp-sync.yml); its archive settings are in [`cp-sync.yml`](cp-sync.yml).
