@@ -8,7 +8,7 @@ This repository runs the [Competitive Programming Sync action](https://github.co
 | Codeforces | `CF_HANDLE`: the handle from the Codeforces profile. | `CF_API_KEY` and `CF_API_SECRET`: obtain both from [API settings](https://codeforces.com/settings/api) for the account being archived. |
 | HackerRank | `HR_USERNAME`: the community username, not the display name. | `HR_COOKIE`: the value of `_hrank_session` or the signed-in browser's full Cookie header value containing it. |
 
-See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1.0.1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. An empty handle disables that judge. Never paste credentials into the configuration, workflow, or logs.
+See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1.0.1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. All three handle variables are required by this configuration; add `LEETCODE_HANDLE` before the first run if it is not already set. Never paste credentials into the configuration, workflow, or logs.
 
 ## First run
 
@@ -21,4 +21,4 @@ See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/
 - LeetCode retains the existing problem folder and solution filename format. The last older `[LeetCode Archive Sync]` commit is the migration checkpoint for tracked solution files. A newer submission may update that file without rewriting history. Full checkout history is required to find the checkpoint.
 - Codeforces and HackerRank match numeric submission IDs in tracked solutions to skip reimporting them, even though the old state format is not used.
 - [`cp-sync.yml`](../cp-sync.yml) limits each judge to 150 new commits per run. Keep `.cp-sync/state.json` once it appears. Existing problem READMEs are preserved; new statements are best-effort.
-- The old import scripts, their unit tests, and their metadata remain in the repository for reference. No scheduled workflow runs them or updates their metadata. Do not run the old importers against the same archive in parallel.
+- The old import scripts, their unit tests, and their metadata remain in the repository for reference. The **Validate Sync Code** workflow still compiles and tests the scripts, but no scheduled workflow runs the scripts or updates their metadata. Do not run the old importers against the same archive in parallel.
