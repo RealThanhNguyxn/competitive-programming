@@ -20,7 +20,7 @@ There are $n$ distinct integer points in the plane, where the $i$-th point is lo
 * Bottom-left ($x\leq k_1$ and $y\leq k_2$): the point is colored blue.
 * Bottom-right ($x \gt  k_1$ and $y\leq k_2$): the point is colored yellow.
 
- ![](https://espresso.codeforces.com/829ca6447e07e7a11da519c9aa66bfa6828386e1.png) A valid coloring of the third test case, where $k_1=4$ and $k_2=5$. 
+ ![](images/a75af4312e7cb7f6f5cf8ad0d772e63d43b207c817d9170de4eaaffa1d860fab.png) A valid coloring of the third test case, where $k_1=4$ and $k_2=5$. 
 
 Find the number of distinct colorings, where two colorings are considered distinct if and only if there exists at least one point colored differently, regardless of the choice of $k_1$ and $k_2$.
 

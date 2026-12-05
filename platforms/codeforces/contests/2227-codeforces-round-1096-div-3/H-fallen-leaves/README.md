@@ -159,7 +159,7 @@ In the first test case, the set of leaves $S$ contains $\{1, 3, 4\}$. Yousef can
 
 Since there is one vertex left unchosen, the process stops, and the total cost is $2$. It can be shown that $2$ is the minimum answer.
 
- ![](https://espresso.codeforces.com/9c6eca0fc04e6da9bce7461914954e8d86920056.png) The given tree in the first test case. 
+ ![](images/d39950ea06ec1376fe930fdde5cc0ee6cc3d9b6757f70a7562fda9939c5f58d2.png) The given tree in the first test case. 
 
 In the second test case, the set of leaves $S$ contains $\{1, 3, 5, 6\}$. Yousef can do the following:
 
@@ -168,4 +168,4 @@ In the second test case, the set of leaves $S$ contains $\{1, 3, 5, 6\}$. Yousef
 
 Since there is no vertex left unchosen, the process stops, and the total cost is $4$.
 
- ![](https://espresso.codeforces.com/ff4959aff0242b13f591b63528f5ad0289badc24.png) The given tree in the second test case.
+ ![](images/b4cb2b799c24e218bb8c6548655cd52fdba300763bf9a828ee65291fc4a8d861.png) The given tree in the second test case.

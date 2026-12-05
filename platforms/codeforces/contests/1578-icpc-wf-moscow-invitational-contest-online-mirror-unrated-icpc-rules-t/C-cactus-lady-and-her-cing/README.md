@@ -10,7 +10,7 @@ Cactus lady loves her cactuses very much. Especially she likes a small cactus na
 
 She bought a special grid for her special little cactus Cing. This grid can be represented as a graph consisting of two paths of length $400\,000$, $u_{(0, -200\,000)} - u_{(0, -199\,999)} - \ldots - u_{(0, 200\,000)}$ and $u_{(1, -200\,000)} - u_{(1, -199\,999)} - \ldots - u_{(1, 200\,000)}$, connected together by $400\,001$ edges $(u_{(0, i)}, u_{(1, i)})$ for each $i$. In other words, a grid can be seen as a ladder.
 
- ![](https://espresso.codeforces.com/21b8b7c9925773411b3a36c1af1c24060d97dec4.png) 
+ ![](images/8b244cd01b4726e8f185bb29909a7e59098ba2ca459a721ebbef620b21334698.png) 
 
 Cactus lady wants to know whether she can embed Cing into this grid, i.e., map each vertex of the cactus onto a separate vertex of the grid while each edge of the cactus will be mapped onto some edge of the grid.
 
@@ -130,8 +130,8 @@ In these notes, we consider the embeddings for tests 2 and 4.
 
 We start with the embedding for test 2.
 
- ![](https://espresso.codeforces.com/dfe4abc1da7a7e3cef98f5a0769c3983eeaa72b2.png) 
+ ![](images/ee812558d3efc81eeaea89a2a1ccd689859d544cfb590c8f73452b0bc374e049.png) 
 
 Here goes the embedding for test 4.
 
- ![](https://espresso.codeforces.com/65ebf0d917532448e6a4b26cf3ebf6a039fc5d89.png)
+ ![](images/5db3d8dd18b2864afddc9072928190bd521ad3b19bccb8bf1e76c9360cc1ef1d.png)

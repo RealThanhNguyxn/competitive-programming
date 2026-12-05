@@ -86,7 +86,7 @@ Each of the $6$ lines of inputs $arr[i]$ contains $6$ space-separated integers $
 
 [formula on the original problem](https://www.hackerrank.com/challenges/2d-array/problem) contains the following hourglasses:
 
-![image](https://s3.amazonaws.com/hr-assets/0/1534256743-35b846ad4a-hourglasssum.png)
+![image](images/db41b2ba503d59f1099d2b26088b4c90baa1dc880ad8dca6dff6e93d8c691a19.png)
 
 The hourglass with the maximum sum ([formula on the original problem](https://www.hackerrank.com/challenges/2d-array/problem)) is:
 

@@ -48515,12 +48515,13 @@
       "statement": "platforms/codeforces/contests/619577-contest-619577/B-friends-and-subsequences/README.md"
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"layout\"]": {
-      "statement": "platforms/hackerrank/master/longest-increasing-subsequence-arrays/README.md",
+      "statement": "platforms/hackerrank/master/red-knights-shortest-path/README.md",
       "statement_refresh": "platforms/hackerrank/master/zombie-march/README.md"
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"layout\"]": {
       "match": "platforms/leetcode/4220-minimum-operations-to-sort-a-string"
     }
   },
+  "statement_image_cursor": "platforms/hackerrank/master/30-binary-search-trees/README.md",
   "version": 1
 }

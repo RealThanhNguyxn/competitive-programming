@@ -49,4 +49,4 @@ Print the maximum possible height of the pyramid in the single line.
 
 Illustration to the second sample:
 
- ![](https://espresso.codeforces.com/88ce5484b295f8653c3b7fa67b9b3643a9cc2328.png)
+ ![](images/f392ae0f0f78080c9cabb805648b9c09f18c232b44adc681960a59f80ad3deca.png)

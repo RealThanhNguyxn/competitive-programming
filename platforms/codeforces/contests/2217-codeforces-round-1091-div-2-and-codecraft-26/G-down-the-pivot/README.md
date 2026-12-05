@@ -93,6 +93,6 @@ In the first test case, we have $n=2$ and $k=0$. There are two possible trees—
 
 In the second test case, $n=2$ and $k=1$. There are $4$ such trees. The valid labeled trees are shown in the figure below:
 
- ![](https://espresso.codeforces.com/6a647357da7844eda2679ec7fbaaed2ec1cb6396.png) 
+ ![](images/7d567a4db45b1d71f9f0f81d781d0f7785ab326f1c22ab8ce25bf9b1469435f1.png) 
 
 In the third test case, $n=1$ and $k=1$. There is only one tree—a single root node with label $1$. Thus, the answer is $1$.

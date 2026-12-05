@@ -11,7 +11,7 @@ Consider a chessboard (a grid) of size $n \times n$. You want to place as many c
 
 For example, on a $10 \times 10$ board, a piece placed at $(3,4)$ can attack the cells highlighted below:
 
- ![](https://espresso.codeforces.com/9d06ded9e053628f1aa7e32d89979b1c121514ef.png) 
+ ![](images/15f7de902d335aec9ed03b87d08aa3f2dd05d6107f2fb82c9b1e955c3a74aa0c.png) 
 
 Given a chessboard with some pieces placed on it, we say that a cell is good if the number of pieces that attack that cell is even.
 

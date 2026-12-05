@@ -91,8 +91,8 @@ For each test case, output one line containing $q$ positive integers, representi
 
 The tree in the first test case is shown below.
 
- ![](https://espresso.codeforces.com/5ffd7c390fcc8b9dab09171c20aecdf0230977de.png)  If you start at time $4$, then at that moment the signpost of node $1$ points to node $2$. You will arrive at node $2$ at time $14$ and stop there.
+ ![](images/17d52739b3e648c1c41421c9157cf708f0f6a2b17f059a427f303facd92a8abd.png)  If you start at time $4$, then at that moment the signpost of node $1$ points to node $2$. You will arrive at node $2$ at time $14$ and stop there.
 
 The tree in the second test case is shown below.
 
- ![](https://espresso.codeforces.com/a7c5dbbe1de9f88ef2e374a1cbd4e4a0554d3ebe.png)  If you start at time $3$, then at that moment the signpost of node $1$ points to node $2$. You will arrive at node $2$ at time $4$. At that moment, the signpost of node $2$ points to node $4$, so you will arrive at node $4$ at time $7$. At that moment, the signpost of node $4$ points to node $9$, so you will arrive at node $9$ at time $15$ and stop there.
+ ![](images/77b8e27d9ff01cd5ef793aceb42150b36e01e424e587b56e9262e80614d4a368.png)  If you start at time $3$, then at that moment the signpost of node $1$ points to node $2$. You will arrive at node $2$ at time $4$. At that moment, the signpost of node $2$ points to node $4$, so you will arrive at node $4$ at time $7$. At that moment, the signpost of node $4$ points to node $9$, so you will arrive at node $9$ at time $15$ and stop there.

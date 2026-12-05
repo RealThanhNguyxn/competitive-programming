@@ -9,7 +9,7 @@
 
 Roger has $p$ unit-length segments and $q$ L-shaped pieces, each formed by joining two unit-length segments at a right angle.
 
- ![](https://espresso.codeforces.com/0cbf71a5c455440918b2789177b20f6f676173c2.png) 
+ ![](images/0d52cc2a0b7721068e1159e39113d04eca811d61eafa7d60becca53d8691ce1d.png) 
 
 He wants to use all of these pieces, with no piece left unused, to form a grid of dimensions $n \times m$.
 
@@ -95,4 +95,4 @@ For each test case, print any valid $n$ and $m$ such that it's possible to const
 
 Here are the constructions for examples 2, 3, and 4. We use a different color for different L-shaped pieces, black for all unit-length segments.
 
- ![](https://espresso.codeforces.com/188cc89f1253f1c7fdb045e6a75db169eb725a05.png)
+ ![](images/6836262d6a6f66d41301224e1581cee268cf2b084fd595b0ad7d1151539b2cd1.png)

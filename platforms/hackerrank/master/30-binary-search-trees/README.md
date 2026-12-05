@@ -43,10 +43,10 @@ The locked stub code in your editor will print the integer returned by your *get
 
 The input forms the following BST:
 
-![](https://s3.amazonaws.com/hr-challenge-images/17175/1459894869-6bb53ce6eb-BST.png "BST.png")
+![](images/5db74397a7a9749514cf64195a2cf3a080fb0ff78e662a8496b5365cde98490e.png "BST.png")
 
 The longest root-to-leaf path is shown below:
 
-![](https://s3.amazonaws.com/hr-challenge-images/17175/1459895368-4955f9ce74-LongestRTL.png "Longest RTL.png")
+![](images/e0c6078e441d21d0ba08424cdf71090aa8f25d028021898cab0182028d2999dc.png "Longest RTL.png")
 
 There are [formula on the original problem](https://www.hackerrank.com/challenges/30-binary-search-trees/problem) nodes in this path that are connected by [formula on the original problem](https://www.hackerrank.com/challenges/30-binary-search-trees/problem) edges, meaning our BST's [formula on the original problem](https://www.hackerrank.com/challenges/30-binary-search-trees/problem). Thus, we print [formula on the original problem](https://www.hackerrank.com/challenges/30-binary-search-trees/problem) as our answer.

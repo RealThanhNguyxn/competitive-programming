@@ -11,7 +11,7 @@ Yousef has $n$ columns of cubes standing side by side. The $i$-th column contain
 
 Suddenly, gravity shifts to the right. Each cube slides horizontally as far to the right as possible. A cube cannot pass through or overlap other cubes, and it must remain at its original height. The final configuration is uniquely determined by the initial heights.
 
- ![](https://espresso.codeforces.com/111233edd63fbf78194f96fc81812e9b86368c8b.png) Before and after applying rightward gravity. 
+ ![](images/e41cb051494ec4288e8cdc586dc184796d5c414362512c74d3a0d0716826cba2.png) Before and after applying rightward gravity. 
 
 Before the gravity shift, Yousef may perform at most one operation: choose an index $i$ and decrease $a_i$ by $1$ (i.e. remove one cube from that column). He may also choose to do nothing.
 

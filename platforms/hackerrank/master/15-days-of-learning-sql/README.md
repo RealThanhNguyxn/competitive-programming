@@ -14,14 +14,14 @@ Write a query to print total number of unique hackers who made at least $1$ subm
 
 The following tables hold contest data:
 
-* *Hackers:* The *hacker\_id* is the id of the hacker, and *name* is the name of the hacker.![](https://s3.amazonaws.com/hr-challenge-images/19597/1458511164-12adec3b8b-ScreenShot2016-03-21at3.26.47AM.png)
-* *Submissions:* The *submission\_date* is the date of the submission, *submission\_id* is the id of the submission, *hacker\_id* is the id of the hacker who made the submission, and *score* is the score of the submission. ![](https://s3.amazonaws.com/hr-challenge-images/19597/1458511251-0b534030b9-ScreenShot2016-03-21at3.26.56AM.png)
+* *Hackers:* The *hacker\_id* is the id of the hacker, and *name* is the name of the hacker.![](images/bce7b97eaa052399b3639cb53bb4c45087daa2258f7fb7fd32dac6b2546a11a5.png)
+* *Submissions:* The *submission\_date* is the date of the submission, *submission\_id* is the id of the submission, *hacker\_id* is the id of the hacker who made the submission, and *score* is the score of the submission. ![](images/1c276e7f0bb767fccd6416c40be7c09443491db06a00be082e995d7e04e6f4b9.png)
 
 ## Sample Input
 
 For the following sample input, assume that the end date of the contest was *March 06, 2016*.
 
-*Hackers* Table: ![](https://s3.amazonaws.com/hr-challenge-images/19597/1458511957-814a2c7bf2-ScreenShot2016-03-21at3.27.06AM.png) *Submissions* Table: ![](https://s3.amazonaws.com/hr-challenge-images/19597/1458512015-ff6a708164-ScreenShot2016-03-21at3.27.21AM.png)
+*Hackers* Table: ![](images/2dd05355d205bb4d6507bf513aa50b8a0feed7c46cd6b7cd8ef192a22c6b1e0a.png) *Submissions* Table: ![](images/b4378aadc0ec49723b5f920f644db976d6504163315e07e5827e0f6ac80ac0e5.png)
 
 ## Sample Output
 

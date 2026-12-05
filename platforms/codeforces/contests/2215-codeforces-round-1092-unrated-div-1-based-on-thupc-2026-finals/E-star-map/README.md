@@ -176,4 +176,4 @@ The first test case of the example is illustrated below：
 
 The second test case of the example is illustrated below:
 
- ![](https://espresso.codeforces.com/d30fb51999e2ff8b434a24d2c4c98452631d49f3.png)
+ ![](images/dd2bdd5d946c39d6dcb1b995adf948bef34516fd9f512e716e44a272ca4abce3.png)

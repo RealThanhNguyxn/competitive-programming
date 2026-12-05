@@ -119,6 +119,6 @@ No
 
 In the first test case, the figure below illustrates a Hamiltonian cycle: $1 \to 7 \to 5 \to 2 \to 4 \to 3 \to 6 \to 1$.
 
-![](https://espresso.codeforces.com/9dc27354bd32bc1aaf7dfe99625bfec9825352d5.png)
+![](images/ede67a108416dcec6b3204151ed3143c813f3d6485a36efcff34f59eb1649428.png)
 
 In the second test case, no Hamiltonian cycle exists because there are no incoming edges to vertex $1$ (i.e., no vertex can reach vertex $1$).

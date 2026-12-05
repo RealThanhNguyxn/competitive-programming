@@ -111,4 +111,4 @@ In the fourth test, the nodes with even subtree size are $[2, 4, 6]$, and the no
 
 The output of the final test is shown in the diagram below, where the blue nodes have even subtree size and the red nodes have odd subtree size.
 
- ![](https://espresso.codeforces.com/e76628e482920b31c69a3d4905a0ca4da059dc86.png)
+ ![](images/f82cc2668fca15259cc7e97442b7a6a1261c7c7f268125954e75294c365ad051.png)

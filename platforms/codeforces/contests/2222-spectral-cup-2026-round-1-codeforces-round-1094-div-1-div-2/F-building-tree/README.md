@@ -237,12 +237,12 @@ For each test case, output a single integer — the minimum amount of time Exber
 
 In the first test case, the original graph has $5$ vertices and $5$ edges. The colors of the vertices in the new graph are $1$, $2$, and $4$.
 
- ![](https://espresso.codeforces.com/e26ce46d559b3cd134455a0c490fc3c26eb79709.png) The original graph of the first test case. The numbers inside the brackets represent the indices of the vertices in the new graph whose color is the index of this vertex in the original graph. 
+ ![](images/29cfc985b303a2ff915595b80f331ac94a10067a3c900a1f047d625d2b5faaa7.png) The original graph of the first test case. The numbers inside the brackets represent the indices of the vertices in the new graph whose color is the index of this vertex in the original graph. 
 
 In the new graph, Exber will add edges $(1,2)$ and $(2,3)$, and the first edge will cost him $1$ time and the second edge will cost him $0$ time; therefore, the total time is $1$.
 
 In the second test case, the original graph has $10$ vertices and $12$ edges. The colors of the vertices in the new graph are $3$, $5$, $9$, $10$, and $6$.
 
- ![](https://espresso.codeforces.com/a9d210a78c4bf400739d2b505cb6f7cabecbf1d6.png) The original graph of the second test case. The numbers inside the brackets represent the indices of the vertices in the new graph whose color is the index of this vertex in the original graph. 
+ ![](images/21a7abafcdacc9bbe38cc5fa0e5227e03932e97ff48e9e35a472c208035eca09.png) The original graph of the second test case. The numbers inside the brackets represent the indices of the vertices in the new graph whose color is the index of this vertex in the original graph. 
 
 In the new graph, Exber will add edges $(1,2)$, $(2,3)$, $(3,4)$, and $(4,5)$, and each edge will cost him $1$ time; therefore, the total time is $4$.

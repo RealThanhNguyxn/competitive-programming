@@ -73,4 +73,4 @@ If there are multiple solutions, output any of them. You do not need to minimize
 
 One possible covering for the first sample is shown in the figure:
 
- ![](https://espresso.codeforces.com/b6808d8960497cbb9deb004fc3faccb3987ae8c5.png)
+ ![](images/0db2b7c68cc78fe03ff164bd5737217bf6b681a40d569e5e844f268b8726106a.png)

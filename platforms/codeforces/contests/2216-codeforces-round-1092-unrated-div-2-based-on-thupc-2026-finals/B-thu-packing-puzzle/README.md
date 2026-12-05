@@ -9,7 +9,7 @@
 
 There are three types of 2D blocks: T-shaped, H-shaped, and U-shaped. Their exact shapes are shown in the figure below:
 
-![](https://espresso.codeforces.com/2a61db77c7f4e2f142f0a750285355bacf8c4aa3.png)
+![](images/baa30b3296a962a9ca1c74591375dbc4864d744218cdbbf2e5159e9195bb6cae.png)
 
 You are given three non-negative integers $c_T$, $c_H$, and $c_U$, representing the numbers of T-shaped, H-shaped, and U-shaped blocks, respectively. Your task is to pack all $(c_T + c_H + c_U)$ blocks into an $n \times 3$ grid, following these rules:
 
@@ -83,4 +83,4 @@ For each test case, output a single integer — the minimum possible value of $n
 
 The optimal solutions for the first three test cases are listed below:
 
-![](https://espresso.codeforces.com/5bbfc9fe800c1e2c754d762eb40c9014c3255999.png)
+![](images/1f0c15601db0fd8c8cf57b19fef53a97c44ae52c8d3e0a31b1e5803b07be8ea2.png)
