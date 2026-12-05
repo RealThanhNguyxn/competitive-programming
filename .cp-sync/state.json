@@ -48549,6 +48549,21 @@
         ],
         "submitted_at": "2026-10-24T09:03:31.078876+00:00"
       },
+      "[\"olp_sc25_latencyopt\"]": {
+        "id": "14105373",
+        "judge": "vnoj",
+        "path": "platforms/vnoj/olp-sc25-latencyopt-olympic-sinh-vien-2025-sieu-cup-toi-uu-o-tre/solution.cpp",
+        "problem_id": "olp-sc25-latencyopt",
+        "rank": [
+          -1,
+          -0.589210846927017,
+          -1e+100,
+          1796485373.739893,
+          14105373,
+          "14105373"
+        ],
+        "submitted_at": "2026-12-05T15:42:53.739893+00:00"
+      },
       "[\"post\"]": {
         "id": "13727940",
         "judge": "vnoj",
