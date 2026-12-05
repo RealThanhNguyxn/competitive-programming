@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/02/lc-unique1.jpg" style="width: 324px; height: 245px;" />
+<img alt="" src="images/8884e38834c5bd272e75f98c5b32ded48b8b582f7d0f92b5a4c8215638587b3b.jpg" style="width: 324px; height: 245px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,0,0,0],[0,0,0,0],[0,0,2,-1]]
 <strong>Output:</strong> 2
@@ -21,7 +21,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/02/lc-unique2.jpg" style="width: 324px; height: 245px;" />
+<img alt="" src="images/2c8aba8856df631e8c389f5573940f3377f1c06860080e24bbe4937c3f518508.jpg" style="width: 324px; height: 245px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,0,0,0],[0,0,0,0],[0,0,0,2]]
 <strong>Output:</strong> 4
@@ -33,7 +33,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/02/lc-unique3-.jpg" style="width: 164px; height: 165px;" />
+<img alt="" src="images/8afcc0aea9154f519ddecbeb32d600e3585962a5de0dc297369b0ebdae3623be.jpg" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1],[2,0]]
 <strong>Output:</strong> 0

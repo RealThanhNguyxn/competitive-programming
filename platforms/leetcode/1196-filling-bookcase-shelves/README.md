@@ -14,7 +14,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/06/24/shelves.png" style="height: 500px; width: 337px;" />
+<img alt="" src="images/33732c95c4d8c458e8ef79e87432d3e38bfbf0c63ae74c243a7ca78a4fa06996.png" style="height: 500px; width: 337px;" />
 <pre>
 <strong>Input:</strong> books = [[1,1],[2,3],[2,3],[1,1],[1,1],[1,1],[1,2]], shelfWidth = 4
 <strong>Output:</strong> 6

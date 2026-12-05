@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/10/tree1.jpg" style="width: 500px; height: 169px;" />
+<img alt="" src="images/31d61fce8a7b513be09294bf9a1699251d0f64fa284169e77139155feb18489e.jpg" style="width: 500px; height: 169px;" />
 <pre>
 <strong>Input:</strong> arr = [6,2,4]
 <strong>Output:</strong> 32
@@ -21,7 +21,7 @@ The first has a non-leaf node sum 36, and the second has non-leaf node sum 32.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/10/tree2.jpg" style="width: 224px; height: 145px;" />
+<img alt="" src="images/16fbe7448b20e5b3b5ebcb6f243a76b5f96c0d5714a6cb2145c6a7c87cafb3fc.jpg" style="width: 224px; height: 145px;" />
 <pre>
 <strong>Input:</strong> arr = [4,11]
 <strong>Output:</strong> 44

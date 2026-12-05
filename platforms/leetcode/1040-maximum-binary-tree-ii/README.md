@@ -20,7 +20,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/09/maxtree1.JPG" style="width: 376px; height: 235px;" />
+<img alt="" src="images/9b0f2cbd15f9e6a9b09483d7bb425cf795e6a6bcf30900659af3d71a8c77f7b3.jpg" style="width: 376px; height: 235px;" />
 <pre>
 <strong>Input:</strong> root = [4,1,3,null,null,2], val = 5
 <strong>Output:</strong> [5,4,null,1,3,null,null,2]
@@ -28,7 +28,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/09/maxtree21.JPG" style="width: 358px; height: 156px;" />
+<img alt="" src="images/6a9de46a215dce95537bf7a62bb61f47d6683768ea1b03f8b73e12ef6a49f48f.jpg" style="width: 358px; height: 156px;" />
 <pre>
 <strong>Input:</strong> root = [5,2,4,null,1], val = 3
 <strong>Output:</strong> [5,2,4,null,1,null,3]
@@ -36,7 +36,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/09/maxtree3.JPG" style="width: 404px; height: 180px;" />
+<img alt="" src="images/ff554aebb0f572b3daada802fb54e13c0da1ea48dcd42c75ae8a6c3dfdbe03f3.jpg" style="width: 404px; height: 180px;" />
 <pre>
 <strong>Input:</strong> root = [5,2,3,null,1], val = 4
 <strong>Output:</strong> [5,2,4,null,1,3]

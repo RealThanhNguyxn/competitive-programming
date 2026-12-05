@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/03/lc-treeinsert.jpg" style="width: 500px; height: 143px;" />
+<img alt="" src="images/dabef5b11047d29c623283e3a9ed5e05af9e9efb94cd9cf7b49977dbee6844dc.jpg" style="width: 500px; height: 143px;" />
 <pre>
 <strong>Input</strong>
 [&quot;CBTInserter&quot;, &quot;insert&quot;, &quot;insert&quot;, &quot;get_root&quot;]

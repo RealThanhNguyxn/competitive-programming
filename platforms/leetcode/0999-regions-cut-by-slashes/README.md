@@ -6,21 +6,21 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/12/15/1.png" style="width: 200px; height: 200px;" />
+<img alt="" src="images/909515e83a2150b61a4bd0aea1ea002157062414debcde37ccf498ceee797692.png" style="width: 200px; height: 200px;" />
 <pre>
 <strong>Input:</strong> grid = [&quot; /&quot;,&quot;/ &quot;]
 <strong>Output:</strong> 2
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/12/15/2.png" style="width: 200px; height: 198px;" />
+<img alt="" src="images/7a0b99fb899abada1517f5a653821dae20ca938ba8f7d10e96283f1a538e8821.png" style="width: 200px; height: 198px;" />
 <pre>
 <strong>Input:</strong> grid = [&quot; /&quot;,&quot;  &quot;]
 <strong>Output:</strong> 1
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/12/15/4.png" style="width: 200px; height: 200px;" />
+<img alt="" src="images/78f5927b218867eb8783ea23b35d5939ab34fa456a7fe9c5c6205591ad0beb41.png" style="width: 200px; height: 200px;" />
 <pre>
 <strong>Input:</strong> grid = [&quot;/\\&quot;,&quot;\\/&quot;]
 <strong>Output:</strong> 5

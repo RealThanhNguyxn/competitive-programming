@@ -11,7 +11,7 @@
 	</ul>
 	</li>
 </ul>
-<img src="https://assets.leetcode.com/uploads/2019/10/20/hint_valid_mountain_array.png" width="500" />
+<img src="images/f831fa66132ec313a69ca14a41cfbd6835d1f4dc08768b1ac0cdf0fc521952ed.png" width="500" />
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 <pre><strong>Input:</strong> arr = [2,1]

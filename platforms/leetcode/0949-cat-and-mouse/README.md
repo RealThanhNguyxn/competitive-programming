@@ -26,14 +26,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/17/cat1.jpg" style="width: 300px; height: 300px;" />
+<img alt="" src="images/4f12e13465467ae420b1040e5c35b1969d24bf2ad64065dfff4abda5472e5594.jpg" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> graph = [[2,5],[3],[0,4,5],[1,4,5],[2,3],[0,2,3]]
 <strong>Output:</strong> 0
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/17/cat2.jpg" style="width: 200px; height: 200px;" />
+<img alt="" src="images/a98e70e977552d4c00f4edefb8d540837bab7d9e7a063171859f2631cf2afd24.jpg" style="width: 200px; height: 200px;" />
 <pre>
 <strong>Input:</strong> graph = [[1,3],[0],[3],[0,2]]
 <strong>Output:</strong> 1

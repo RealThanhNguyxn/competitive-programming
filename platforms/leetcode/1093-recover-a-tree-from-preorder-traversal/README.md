@@ -8,21 +8,21 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/09/10/recover_tree_ex1.png" style="width: 423px; height: 200px;" />
+<img alt="" src="images/818acaedd747c6d06c4195d651a546fa7d187768e70e6e03d33cbd8bf3d28e41.png" style="width: 423px; height: 200px;" />
 <pre>
 <strong>Input:</strong> traversal = &quot;1-2--3--4-5--6--7&quot;
 <strong>Output:</strong> [1,2,5,3,4,6,7]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/09/10/recover_tree_ex2.png" style="width: 432px; height: 250px;" />
+<img alt="" src="images/e49e7e8a45ed0515ea6e1b9b2efc53823db75251a845948e83bfc7db3c825df9.png" style="width: 432px; height: 250px;" />
 <pre>
 <strong>Input:</strong> traversal = &quot;1-2--3---4-5--6---7&quot;
 <strong>Output:</strong> [1,2,5,3,null,6,null,4,null,7]
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/09/10/recover_tree_ex3.png" style="width: 305px; height: 250px;" />
+<img alt="" src="images/3e71b1d863555907d1b3bdfad75a248b86747f2a3d222a1b2ed6bfc564d02e38.png" style="width: 305px; height: 250px;" />
 <pre>
 <strong>Input:</strong> traversal = &quot;1-401--349---90--88&quot;
 <strong>Output:</strong> [1,401,null,349,88,90]

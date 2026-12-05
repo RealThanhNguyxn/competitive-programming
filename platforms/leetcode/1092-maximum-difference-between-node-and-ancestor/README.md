@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/09/tmp-tree.jpg" style="width: 400px; height: 390px;" />
+<img alt="" src="images/90a4e6ad6bfa2f33c1b8831f2ba3e18fbc4e76b899b7cd807434d7b9aa96c3cc.jpg" style="width: 400px; height: 390px;" />
 <pre>
 <strong>Input:</strong> root = [8,3,10,1,6,null,14,null,null,4,7,13]
 <strong>Output:</strong> 7
@@ -16,7 +16,7 @@
 Among all possible differences, the maximum value of 7 is obtained by |8 - 1| = 7.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/09/tmp-tree-1.jpg" style="width: 250px; height: 349px;" />
+<img alt="" src="images/9c56a8fdad4ebc0ef47840ca6bac95bfd729c2f5c3b5de911fe43997f987be34.jpg" style="width: 250px; height: 349px;" />
 <pre>
 <strong>Input:</strong> root = [1,null,2,null,0,3]
 <strong>Output:</strong> 3

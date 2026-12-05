@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/07/01/screen-shot-2019-07-01-at-53836-pm.png" style="width: 237px; height: 150px;" />
+<img alt="" src="images/d96c6ffc351b188ca2bc5569cf031245f72b3a8d955cefed8f87ac3639c1dd18.png" style="width: 237px; height: 150px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4,5,6,7], to_delete = [3,5]
 <strong>Output:</strong> [[1,2,null,4],[6],[7]]

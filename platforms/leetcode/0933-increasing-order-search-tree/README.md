@@ -2,14 +2,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/17/ex1.jpg" style="width: 600px; height: 350px;" />
+<img alt="" src="images/d95d86fbc6e5ef8b87f89f3722c9d381a34a57a4122ba4196e74a7596cb18b19.jpg" style="width: 600px; height: 350px;" />
 <pre>
 <strong>Input:</strong> root = [5,3,6,2,4,null,8,1,null,null,null,7,9]
 <strong>Output:</strong> [1,null,2,null,3,null,4,null,5,null,6,null,7,null,8,null,9]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/17/ex2.jpg" style="width: 300px; height: 114px;" />
+<img alt="" src="images/8219f822c221818a7b992acf1b12b4a34fac8886bf44030a765ca0ef420c1ee9.jpg" style="width: 300px; height: 114px;" />
 <pre>
 <strong>Input:</strong> root = [5,1,7]
 <strong>Output:</strong> [1,null,5,null,7]

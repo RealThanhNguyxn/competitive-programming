@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/29/vtree1.jpg" style="width: 431px; height: 304px;" />
+<img alt="" src="images/7f72395e425ce1af2d0bf344f689625614753d70cd0823565c352fe10963e702.jpg" style="width: 431px; height: 304px;" />
 <pre>
 <strong>Input:</strong> root = [3,9,20,null,null,15,7]
 <strong>Output:</strong> [[9],[3,15],[20],[7]]
@@ -19,7 +19,7 @@ Column 1: Only node 20 is in this column.
 Column 2: Only node 7 is in this column.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/29/vtree2.jpg" style="width: 512px; height: 304px;" />
+<img alt="" src="images/29e270cfbd612eca1e8baa4135ad4b6d8058e289980ea9575bbfdb9cd36fbc6a.jpg" style="width: 512px; height: 304px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4,5,6,7]
 <strong>Output:</strong> [[4],[2],[1,5,6],[3],[7]]
@@ -34,7 +34,7 @@ Column 2: Only node 7 is in this column.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/29/vtree3.jpg" style="width: 512px; height: 304px;" />
+<img alt="" src="images/09fab6699f12dfa7732be8aa17d1304f67c9940aa3dd803649aa2b9f119030a9.jpg" style="width: 512px; height: 304px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4,6,5,7]
 <strong>Output:</strong> [[4],[2],[1,5,6],[3],[7]]

@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/09/ex1.jpg" style="width: 382px; height: 181px;" />
+<img alt="" src="images/634129f6d55744ecc128aa88107afb751a766d09230d18b7e327c95bfeceef3d.jpg" style="width: 382px; height: 181px;" />
 <pre>
 <strong>Input:</strong> n = 6, threshold = 2, queries = [[1,4],[2,5],[3,6]]
 <strong>Output:</strong> [false,false,true]
@@ -31,7 +31,7 @@ only ones directly connected. The result of each query:
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/10/tmp.jpg" style="width: 532px; height: 302px;" />
+<img alt="" src="images/be32044a17b1ea6cb4687da12a30d43bf800d01caa158387f12bfda40cbfa7b3.jpg" style="width: 532px; height: 302px;" />
 <pre>
 <strong>Input:</strong> n = 6, threshold = 0, queries = [[4,5],[3,4],[3,2],[2,6],[1,3]]
 <strong>Output:</strong> [true,true,true,true,true]
@@ -40,7 +40,7 @@ all divisors can be used. Since all numbers share 1 as a divisor, all cities are
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/17/ex3.jpg" style="width: 282px; height: 282px;" />
+<img alt="" src="images/336223cb42646c73c5b9ea835468ca8a77d003486bcc40b212f4800ac195dadc.jpg" style="width: 282px; height: 282px;" />
 <pre>
 <strong>Input:</strong> n = 5, threshold = 1, queries = [[4,5],[4,5],[3,2],[2,3],[3,4]]
 <strong>Output:</strong> [false,false,false,false,false]

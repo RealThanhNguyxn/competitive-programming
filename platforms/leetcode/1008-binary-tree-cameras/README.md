@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/12/29/bst_cameras_01.png" style="width: 138px; height: 163px;" />
+<img alt="" src="images/3b43cbb9951feeb8a50a7da37cd702d8836c5e8d64561713a7268e61406f3108.png" style="width: 138px; height: 163px;" />
 <pre>
 <strong>Input:</strong> root = [0,0,null,0,0]
 <strong>Output:</strong> 1
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/12/29/bst_cameras_02.png" style="width: 139px; height: 312px;" />
+<img alt="" src="images/4d30a81bc3637bab6286b3094f55e67f1480ceae6b4ee7190d690b81fa18a7ec.png" style="width: 139px; height: 312px;" />
 <pre>
 <strong>Input:</strong> root = [0,0,null,0,null,0,null,null,0]
 <strong>Output:</strong> 2

@@ -6,14 +6,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/05/linkedlistnext1.jpg" style="width: 304px; height: 133px;" />
+<img alt="" src="images/77100890c04d6b14cb6093ad974e950f60cfbcbfe367f972e6d2d5fa52d7e6bf.jpg" style="width: 304px; height: 133px;" />
 <pre>
 <strong>Input:</strong> head = [2,1,5]
 <strong>Output:</strong> [5,5,0]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/05/linkedlistnext2.jpg" style="width: 500px; height: 113px;" />
+<img alt="" src="images/2e08ee0a2e29449b687fd7411c8e54b7788af1ea441408c7c42c04c1b9eb64af.jpg" style="width: 500px; height: 113px;" />
 <pre>
 <strong>Input:</strong> head = [2,7,4,3,5]
 <strong>Output:</strong> [7,0,5,5,0]

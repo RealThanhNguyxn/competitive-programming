@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/05/03/capture.JPG" style="width: 200px; height: 175px;" />
+<img alt="" src="images/204113df4ca4bf96019ee2097510f53b6c9616520f9f17e531be5f6ed547c3ec.jpg" style="width: 200px; height: 175px;" />
 <pre>
 <strong>Input:</strong> root = [1,7,0,7,-8,null,null]
 <strong>Output:</strong> 2

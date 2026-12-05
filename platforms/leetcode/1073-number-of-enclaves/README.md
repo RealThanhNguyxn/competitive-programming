@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/18/enclaves1.jpg" style="width: 333px; height: 333px;" />
+<img alt="" src="images/cbff8b4ccfb8e28557ca24779ee19fb2d150307859143d6d327a86095e81138c.jpg" style="width: 333px; height: 333px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,0,0,0],[1,0,1,0],[0,1,1,0],[0,0,0,0]]
 <strong>Output:</strong> 3
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/18/enclaves2.jpg" style="width: 333px; height: 333px;" />
+<img alt="" src="images/91741cdceaff71c0f4beb542fd63d9db5e948705ece57285d56b40b682a1d261.jpg" style="width: 333px; height: 333px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,1,0],[0,0,1,0],[0,0,1,0],[0,0,0,0]]
 <strong>Output:</strong> 0

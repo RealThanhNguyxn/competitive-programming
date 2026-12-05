@@ -10,15 +10,15 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/19/illu_1.jpg" style="width: 750px; height: 209px;" />
+<img alt="" src="images/ff1b86991dfcd93b578fb14bfdf1083323b5d0c457998e27c035ec73eb76bb3e.jpg" style="width: 750px; height: 209px;" />
 <pre>
 <strong>Input:</strong> n = 5, lamps = [[0,0],[4,4]], queries = [[1,1],[1,0]]
 <strong>Output:</strong> [1,0]
 <strong>Explanation:</strong> We have the initial grid with all lamps turned off. In the above picture we see the grid after turning on the lamp at grid[0][0] then turning on the lamp at grid[4][4].
 The 0<sup>th</sup>&nbsp;query asks if the lamp at grid[1][1] is illuminated or not (the blue square). It is illuminated, so set ans[0] = 1. Then, we turn off all lamps in the red square.
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/19/illu_step1.jpg" style="width: 500px; height: 218px;" />
+<img alt="" src="images/befec14b62f2534b7e2c145e31874222422ff9061cc32d2514a85547d6aacc2e.jpg" style="width: 500px; height: 218px;" />
 The 1<sup>st</sup>&nbsp;query asks if the lamp at grid[1][0] is illuminated or not (the blue square). It is not illuminated, so set ans[1] = 0. Then, we turn off all lamps in the red rectangle.
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/19/illu_step2.jpg" style="width: 500px; height: 219px;" />
+<img alt="" src="images/6aa86f31668ae85682bb1f682808e68dd250961709d43cb8baf863a9dc296de7.jpg" style="width: 500px; height: 219px;" />
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>

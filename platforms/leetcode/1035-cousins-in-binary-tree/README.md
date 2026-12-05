@@ -6,21 +6,21 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/02/12/q1248-01.png" style="width: 304px; height: 270px;" />
+<img alt="" src="images/a5cde758b2febb116600623ee6bf687c54adb13e127f3613e7d7f9e0cdb77d86.png" style="width: 304px; height: 270px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4], x = 4, y = 3
 <strong>Output:</strong> false
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/02/12/q1248-02.png" style="width: 334px; height: 266px;" />
+<img alt="" src="images/ef6bd50b74e82787e9ffd6215c6df3d4d0693ec39608b5710e08773f55aefcb7.png" style="width: 334px; height: 266px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,null,4,null,5], x = 5, y = 4
 <strong>Output:</strong> true
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/02/13/q1248-03.png" style="width: 267px; height: 258px;" />
+<img alt="" src="images/bab79afe6c78773b2012bfbdecbe8fcde748c49ef2b59023338773b6bc391cec.png" style="width: 267px; height: 258px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,null,4], x = 2, y = 3
 <strong>Output:</strong> false

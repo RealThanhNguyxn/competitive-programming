@@ -11,14 +11,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/18/example1_1.png" style="width: 500px; height: 234px;" />
+<img alt="" src="images/fe7ac992c213c8ca15b02aeba0d489c2b3d3745367b2b08d7e7b84a1bf42cb1a.png" style="width: 500px; height: 234px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1],[1,0]]
 <strong>Output:</strong> 2
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/18/example2_1.png" style="height: 216px; width: 500px;" />
+<img alt="" src="images/af1e58ab669ecac324ef774d7cb41cc44826a08b4b435ea371d735521021847d.png" style="height: 216px; width: 500px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,0,0],[1,1,0],[1,1,0]]
 <strong>Output:</strong> 4

@@ -12,21 +12,21 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/01/30/tree1.png" style="width: 534px; height: 358px;" />
+<img alt="" src="images/ba30de9a8c45e6e75339772ec2b8f01c280bd348d0c045dba4957257beea4be8.png" style="width: 534px; height: 358px;" />
 <pre>
 <strong>Input:</strong> root = [0,1,2,3,4,3,4]
 <strong>Output:</strong> &quot;dba&quot;
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/01/30/tree2.png" style="width: 534px; height: 358px;" />
+<img alt="" src="images/3a780d19b2a5b7f86f02cbc35e744dc197d4f82d02568d907303a9c998ae3781.png" style="width: 534px; height: 358px;" />
 <pre>
 <strong>Input:</strong> root = [25,1,3,1,3,0,2]
 <strong>Output:</strong> &quot;adz&quot;
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/02/01/tree3.png" style="height: 490px; width: 468px;" />
+<img alt="" src="images/cb0c76cb9dc44e87720ff966d2d05aba28306f08ab34b9970c27e31062eadf95.png" style="height: 490px; width: 468px;" />
 <pre>
 <strong>Input:</strong> root = [2,2,1,null,1,0,null,0]
 <strong>Output:</strong> &quot;abc&quot;

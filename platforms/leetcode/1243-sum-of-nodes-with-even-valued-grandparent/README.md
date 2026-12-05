@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/10/even1-tree.jpg" style="width: 504px; height: 302px;" />
+<img alt="" src="images/0f32495219c162ccecf0a3efc56d92b53457c7a0104b50065888db3d38f7bc37.jpg" style="width: 504px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [6,7,8,2,7,1,3,9,null,1,4,null,null,null,5]
 <strong>Output:</strong> 18
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/10/even2-tree.jpg" style="width: 64px; height: 65px;" />
+<img alt="" src="images/a724d81cdec8a1a3faa30fa50a660ff6b5bf8e2944e3d90f67f0af7426104804.jpg" style="width: 64px; height: 65px;" />
 <pre>
 <strong>Input:</strong> root = [1]
 <strong>Output:</strong> 0

@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/12/28/unival_bst_1.png" style="width: 265px; height: 172px;" />
+<img alt="" src="images/75f2272e96586f5e660b06d8336686b95f05fe5d7750208551b31cc517b719a8.png" style="width: 265px; height: 172px;" />
 <pre>
 <strong>Input:</strong> root = [1,1,1,1,1,null,1]
 <strong>Output:</strong> true
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/12/28/unival_bst_2.png" style="width: 198px; height: 169px;" />
+<img alt="" src="images/b18dc99e8f3a7fbada647f1aca6f0a36cf50b6e2502c4dc595d213aa2744609f.png" style="width: 198px; height: 169px;" />
 <pre>
 <strong>Input:</strong> root = [2,2,2,5,2]
 <strong>Output:</strong> false

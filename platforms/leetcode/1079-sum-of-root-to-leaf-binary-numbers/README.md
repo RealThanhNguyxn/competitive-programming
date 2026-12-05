@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/04/04/sum-of-root-to-leaf-binary-numbers.png" style="width: 400px; height: 263px;" />
+<img alt="" src="images/e9e8e511ec842da950fcb33f040458439d423b7aa632731a49756bcf891dc5e8.png" style="width: 400px; height: 263px;" />
 <pre>
 <strong>Input:</strong> root = [1,0,1,0,1,0,1]
 <strong>Output:</strong> 22

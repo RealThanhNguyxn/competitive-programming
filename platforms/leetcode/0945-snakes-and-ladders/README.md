@@ -25,7 +25,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/09/23/snakes.png" style="width: 500px; height: 394px;" />
+<img alt="" src="images/e58a4971a96459f4786a0af6c2445c74084aa90a5eb76450c4e5c4686f928c18.png" style="width: 500px; height: 394px;" />
 <pre>
 <strong>Input:</strong> board = [[-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,-1],[-1,35,-1,-1,13,-1],[-1,-1,-1,-1,-1,-1],[-1,15,-1,-1,-1,-1]]
 <strong>Output:</strong> 4

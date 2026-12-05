@@ -2,7 +2,7 @@
 
 <p>Here, <code>board = [&quot;abcde&quot;, &quot;fghij&quot;, &quot;klmno&quot;, &quot;pqrst&quot;, &quot;uvwxy&quot;, &quot;z&quot;]</code>, as shown in the diagram below.</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/07/28/azboard.png" style="width: 250px; height: 317px;" /></p>
+<p><img alt="" src="images/2a7da26a3f547a822beec3505e4b76a256ee2248168188792f47f70dab047fe3.png" style="width: 250px; height: 317px;" /></p>
 
 <p>We may make the following moves:</p>
 

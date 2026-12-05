@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/04/26/142.png" style="width: 400px; height: 286px;" />
+<img alt="" src="images/cd37e9fabab6340a5d75e72e70fb4da13998f7e0a75b647068f275b91755bae8.png" style="width: 400px; height: 286px;" />
 <pre>
 <strong>Input:</strong> nums1 = [1,4,2], nums2 = [1,2,4]
 <strong>Output:</strong> 2

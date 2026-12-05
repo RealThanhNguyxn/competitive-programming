@@ -10,7 +10,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2025/10/23/ex0-2.png" style="width: 200px; height: 200px;" /></strong></p>
+<p><strong class="example"><img alt="" src="images/8fc0229caf82099f6c59c1ac3aba9cf0942a420ea3670f62d1dcd484d83af062.png" style="width: 200px; height: 200px;" /></strong></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">values = [1,2,3]</span></p>
@@ -23,7 +23,7 @@
 <p><strong class="example">Example 2:</strong></p>
 
 <div class="example-block">
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/10/23/ex1-2.png" style="width: 432px; height: 200px;" /></p>
+<p><img alt="" src="images/d1b6a8bbd415ef5728a50dd581cbf19d7f878b75980a76710f1164322b2efa46.png" style="width: 432px; height: 200px;" /></p>
 
 <p><strong>Input:</strong> <span class="example-io">values = [3,7,4,5]</span></p>
 
@@ -35,7 +35,7 @@ The minimum score is 144.</p>
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2025/10/23/ex2.png" style="width: 200px; height: 200px;" />​​​​​​​</strong></p>
+<p><strong class="example"><img alt="" src="images/6a4f02812fbcd81c0b8e0d04fed272ab05ff8f5d69cfa785c261216e61f93260.png" style="width: 200px; height: 200px;" />​​​​​​​</strong></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">values = [1,3,1,4,1,5]</span></p>

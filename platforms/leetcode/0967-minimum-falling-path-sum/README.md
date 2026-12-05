@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/03/failing1-grid.jpg" style="width: 499px; height: 500px;" />
+<img alt="" src="images/7a1434c96c78326e3ba3cc644e408f89535a6cced25617d520c705497d742f06.jpg" style="width: 499px; height: 500px;" />
 <pre>
 <strong>Input:</strong> matrix = [[2,1,3],[6,5,4],[7,8,9]]
 <strong>Output:</strong> 13
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/03/failing2-grid.jpg" style="width: 164px; height: 365px;" />
+<img alt="" src="images/e85f05dccaf76110e5db2ba5a2e7a46b8cd4a7acb35aa8e52a474a54ae11bd77.jpg" style="width: 164px; height: 365px;" />
 <pre>
 <strong>Input:</strong> matrix = [[-19,57],[-40,-5]]
 <strong>Output:</strong> -59

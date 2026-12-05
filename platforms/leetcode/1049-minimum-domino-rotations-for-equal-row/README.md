@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/14/domino.png" style="height: 300px; width: 421px;" />
+<img alt="" src="images/7fee99274bba3a853b41297b42b067002eab08d2573371670db5d469d6f6b4d3.png" style="height: 300px; width: 421px;" />
 <pre>
 <strong>Input:</strong> tops = [2,1,2,4,2,2], bottoms = [5,2,6,2,3,2]
 <strong>Output:</strong> 2
