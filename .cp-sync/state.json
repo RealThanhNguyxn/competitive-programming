@@ -17811,6 +17811,17 @@
           "488171197"
         ],
         "submitted_at": "2026-12-05T06:46:37+00:00"
+      },
+      "488171231": {
+        "id": "488171231",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/poisson-distribution-3/488171231.txt",
+        "rank": [
+          1796453233.0,
+          488171231,
+          "488171231"
+        ],
+        "submitted_at": "2026-12-05T06:47:13+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
