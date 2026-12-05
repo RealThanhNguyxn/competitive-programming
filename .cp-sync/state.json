@@ -48436,6 +48436,23 @@
         ],
         "submitted_at": "2026-12-05T00:02:15+00:00"
       }
+    },
+    "[\"timus\", \"https://acm.timus.ru\", \"410220\", \"best\"]": {
+      "[\"1041\"]": {
+        "id": "11337132",
+        "judge": "timus",
+        "path": "platforms/timus/1041-nikifor/solution.cpp",
+        "problem_id": "1041",
+        "rank": [
+          -1,
+          -0.109,
+          -448.0,
+          1796486022.0,
+          11337132,
+          "11337132"
+        ],
+        "submitted_at": "2026-12-05T15:53:42+00:00"
+      }
     }
   },
   "hackerrank_outcomes": {
