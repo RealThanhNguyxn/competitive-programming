@@ -14,9 +14,11 @@ See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/
 
 ### DMOJ
 
-Set `DMOJ_HANDLE` to enable **Archive DMOJ submissions** in the daily workflow. Preview first with **Preview without committing** checked and the migration and VNOJ verification inputs unchecked. Only run with writes enabled once the preview shows the expected DMOJ path.
+DMOJ runs only in the existing `archive-self-hosted` job, after the GitHub-hosted job succeeds. Cloudflare blocked source downloads on the GitHub-hosted runner, so that job no longer attempts DMOJ. If `CP_SYNC_SELF_HOSTED` is unset or not `true`, DMOJ is skipped even when its credentials are configured.
 
-If the hosted runner reports a Cloudflare challenge on DMOJ source, the preview cannot verify the source or statement and has not validated the token. The existing `CP_SYNC_SELF_HOSTED` option (runner label `cp-sync`) currently routes SPOJ and VNOJ only; enabling it does not move DMOJ.
+1. Register an online self-hosted runner with the `cp-sync` label and authorized access to DMOJ, then set the repository Actions variable `CP_SYNC_SELF_HOSTED` to `true`. This also routes SPOJ and VNOJ to the self-hosted job. Self-hosting does not guarantee access to DMOJ.
+2. Set `DMOJ_HANDLE` and `DMOJ_TOKEN` as described above. Run **Competitive Programming Sync** with **Preview without committing** checked and the migration and VNOJ verification inputs unchecked.
+3. Check **Archive DMOJ submissions** in `archive-self-hosted` for the expected DMOJ path before running again with preview unchecked.
 
 ### CodeChef
 

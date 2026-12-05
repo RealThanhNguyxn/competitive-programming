@@ -123,15 +123,6 @@ jobs:
           TIMUS_HANDLE: ${{ vars.TIMUS_HANDLE }}
           TIMUS_JUDGE_ID: ${{ secrets.TIMUS_JUDGE_ID }}
           TIMUS_PASSWORD: ${{ secrets.TIMUS_PASSWORD }}
-      - name: Archive DMOJ submissions
-        if: ${{ vars.DMOJ_HANDLE != '' }}
-        uses: ThanhNguyxnOrg/cp-sync@v1
-        with:
-          config: cp-sync-dmoj.yml
-          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
-          dmoj-handle: ${{ vars.DMOJ_HANDLE }}
-          dmoj-token: ${{ secrets.DMOJ_TOKEN }}
-          dmoj-cookie: ${{ secrets.DMOJ_COOKIE }}
       - name: Archive VNOJ submissions
         if: ${{ vars.CP_SYNC_SELF_HOSTED != 'true' && vars.VNOJ_HANDLE != '' }}
         uses: ThanhNguyxnOrg/cp-sync@v1
@@ -167,6 +158,15 @@ jobs:
         env:
           VNOJ_HANDLE: ${{ vars.VNOJ_HANDLE }}
           VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
+      - name: Archive DMOJ submissions
+        if: ${{ vars.DMOJ_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-dmoj.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          dmoj-handle: ${{ vars.DMOJ_HANDLE }}
+          dmoj-token: ${{ secrets.DMOJ_TOKEN }}
+          dmoj-cookie: ${{ secrets.DMOJ_COOKIE }}
   archive-codechef:
     if: ${{ !cancelled() && vars.CODECHEF_HANDLE != '' }}
     needs: [archive, archive-self-hosted]
