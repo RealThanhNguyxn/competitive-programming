@@ -61,6 +61,21 @@
         ],
         "submitted_at": "2026-12-05T14:15:09+00:00"
       },
+      "[\"abc487_e\"]": {
+        "id": "81323112",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/abc487-e-d-v-sible/solution.java",
+        "problem_id": "abc487-e",
+        "rank": [
+          -1,
+          -36.0,
+          -1e+100,
+          1796480254.0,
+          81323112,
+          "81323112"
+        ],
+        "submitted_at": "2026-12-05T14:17:34+00:00"
+      },
       "[\"arc232_a\"]": {
         "id": "80093127",
         "judge": "atcoder",
