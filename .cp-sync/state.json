@@ -17745,6 +17745,17 @@
           "488170184"
         ],
         "submitted_at": "2026-12-05T06:23:11+00:00"
+      },
+      "488170211": {
+        "id": "488170211",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dip-popular-convolution-filters-3/488170211.txt",
+        "rank": [
+          1796451830.0,
+          488170211,
+          "488170211"
+        ],
+        "submitted_at": "2026-12-05T06:23:50+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
