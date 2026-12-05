@@ -15,6 +15,10 @@ on:
         description: Verify the VNOJ session username without writing
         type: boolean
         default: false
+      codechef_only:
+        description: Run only CodeChef
+        type: boolean
+        default: false
   schedule:
     - cron: '20 0 * * *'
 
@@ -22,11 +26,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}
+  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}${{ github.event_name == 'workflow_dispatch' && inputs.codechef_only && inputs.dry_run && '-codechef-preview' || '' }}
   cancel-in-progress: false
 
 jobs:
   archive:
+    if: ${{ github.event_name != 'workflow_dispatch' || !inputs.codechef_only }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -136,15 +141,6 @@ jobs:
         env:
           VNOJ_HANDLE: ${{ vars.VNOJ_HANDLE }}
           VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
-      - name: Archive CodeChef submissions
-        if: ${{ vars.CODECHEF_HANDLE != '' }}
-        uses: ThanhNguyxnOrg/cp-sync@v1
-        with:
-          config: cp-sync-codechef.yml
-          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
-        env:
-          CODECHEF_HANDLE: ${{ vars.CODECHEF_HANDLE }}
-          CODECHEF_COOKIE: ${{ secrets.CODECHEF_COOKIE }}
   archive-self-hosted:
     if: ${{ vars.CP_SYNC_SELF_HOSTED == 'true' }}
     needs: archive
@@ -171,3 +167,20 @@ jobs:
         env:
           VNOJ_HANDLE: ${{ vars.VNOJ_HANDLE }}
           VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
+  archive-codechef:
+    if: ${{ !cancelled() && vars.CODECHEF_HANDLE != '' }}
+    needs: [archive, archive-self-hosted]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - name: Archive CodeChef submissions
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-codechef.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          CODECHEF_HANDLE: ${{ vars.CODECHEF_HANDLE }}
+          CODECHEF_COOKIE: ${{ secrets.CODECHEF_COOKIE }}
