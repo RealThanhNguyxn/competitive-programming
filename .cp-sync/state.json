@@ -17943,6 +17943,17 @@
           "488171550"
         ],
         "submitted_at": "2026-12-05T06:54:34+00:00"
+      },
+      "488171571": {
+        "id": "488171571",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dip-morphological-operations-opening/488171571.txt",
+        "rank": [
+          1796453705.0,
+          488171571,
+          "488171571"
+        ],
+        "submitted_at": "2026-12-05T06:55:05+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
