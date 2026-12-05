@@ -17437,6 +17437,17 @@
           "488162492"
         ],
         "submitted_at": "2026-12-05T00:48:35+00:00"
+      },
+      "488162600": {
+        "id": "488162600",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/the-captcha-cracker/488162600.cpp",
+        "rank": [
+          1796432410.0,
+          488162600,
+          "488162600"
+        ],
+        "submitted_at": "2026-12-05T01:00:10+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
