@@ -1,22 +1,27 @@
 class Solution {
 public:
     string resultingString(string s) {
-        int writeIndex = 0;
-        for (int readIndex = 0; readIndex < (int)s.size(); readIndex++) {
-            char current = s[readIndex];
-            if (writeIndex > 0 && areConsecutive(s[writeIndex - 1], current)) {
-                writeIndex--;
-            } else {
-                s[writeIndex] = current;
-                writeIndex++;
-            }
-        }
-        return s.substr(0, writeIndex);
-    }
+        int stackSize = 0;
 
-private:
-    bool areConsecutive(char first, char second) {
-        int difference = abs(first - second);
-        return difference == 1 || difference == 25;
+        for (char currentCharacter : s) {
+            if (stackSize > 0) {
+                char topCharacter = s[stackSize - 1];
+                int difference = currentCharacter - topCharacter;
+                bool areConsecutive =
+                    difference == 1 || difference == -1 ||
+                    difference == 25 || difference == -25;
+
+                if (areConsecutive) {
+                    stackSize--;
+                    continue;
+                }
+            }
+
+            s[stackSize] = currentCharacter;
+            stackSize++;
+        }
+
+        s.resize(stackSize);
+        return s;
     }
 };

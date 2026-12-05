@@ -16415,6 +16415,19 @@
         ],
         "submitted_at": "2026-12-04T03:47:33+00:00"
       }
+    },
+    "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
+      "[\"resulting-string-after-adjacent-removals\",\"cpp\"]": {
+        "id": "2209640330",
+        "judge": "leetcode",
+        "path": "platforms/leetcode/3860-resulting-string-after-adjacent-removals/solution.cpp",
+        "rank": [
+          1796428935.0,
+          2209640330,
+          "2209640330"
+        ],
+        "submitted_at": "2026-12-05T00:02:15+00:00"
+      }
     }
   },
   "version": 1
