@@ -17514,6 +17514,17 @@
           "488163160"
         ],
         "submitted_at": "2026-12-05T01:51:45+00:00"
+      },
+      "488164687": {
+        "id": "488164687",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/shape-detection/488164687.cpp",
+        "rank": [
+          1796441982.0,
+          488164687,
+          "488164687"
+        ],
+        "submitted_at": "2026-12-05T03:39:42+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
