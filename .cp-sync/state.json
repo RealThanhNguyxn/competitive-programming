@@ -12061,6 +12061,23 @@
         "submitted_at": "2026-12-05T14:58:44+00:00"
       }
     },
+    "[\"dmoj\", \"https://dmoj.ca\", \"thanhnguyxn\", \"best\"]": {
+      "[\"16bitswonly\"]": {
+        "id": "8024156",
+        "judge": "dmoj",
+        "path": "platforms/dmoj/16bitswonly-16-bit-s-w-only/solution.cpp",
+        "problem_id": "16bitswonly",
+        "rank": [
+          -1,
+          -0.032960908000000004,
+          -3804.0,
+          1796487202.0,
+          8024156,
+          "8024156"
+        ],
+        "submitted_at": "2026-12-05T16:13:22+00:00"
+      }
+    },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"all-accepted\"]": {
       "1402770012": {
         "id": "1402770012",
