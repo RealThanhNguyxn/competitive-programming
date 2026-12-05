@@ -17888,6 +17888,17 @@
           "488171399"
         ],
         "submitted_at": "2026-12-05T06:51:01+00:00"
+      },
+      "488171414": {
+        "id": "488171414",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/the-central-limit-theorem-5/488171414.txt",
+        "rank": [
+          1796453490.0,
+          488171414,
+          "488171414"
+        ],
+        "submitted_at": "2026-12-05T06:51:30+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
