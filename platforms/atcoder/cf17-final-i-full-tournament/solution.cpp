@@ -1,4 +1,3 @@
-
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -46,7 +45,6 @@ int main() {
 
     vector<int> L(M, -1), R(M, M);
 
-    // Cận dưới từ các submask.
     for (int i = 0; i < M; ++i) {
         for (int b = 0; b < N; ++b) {
             if (i & (1 << b)) {
@@ -63,7 +61,6 @@ int main() {
         }
     }
 
-    // Cận trên từ các supermask.
     for (int i = M - 1; i >= 0; --i) {
         for (int b = 0; b < N; ++b) {
             if (!(i & (1 << b))) {
@@ -80,7 +77,6 @@ int main() {
         }
     }
 
-    // Mỗi phần tử chưa biết tương ứng với một khoảng (L, R).
     vector<array<int, 3>> intervals;
     intervals.reserve(M);
 
@@ -96,7 +92,6 @@ int main() {
 
     sort(intervals.begin(), intervals.end());
 
-    // Min-heap theo cận trên R.
     priority_queue<
         pair<int, int>,
         vector<pair<int, int>>,

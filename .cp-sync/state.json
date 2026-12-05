@@ -182,19 +182,19 @@
         "submitted_at": "2026-10-17T06:04:16+00:00"
       },
       "[\"cf17_final_i\"]": {
-        "id": "80093804",
+        "id": "81323999",
         "judge": "atcoder",
         "path": "platforms/atcoder/cf17-final-i-full-tournament/solution.cpp",
         "problem_id": "cf17-final-i",
         "rank": [
           -1,
-          -113.0,
+          -103.0,
           -1e+100,
-          1792218375.0,
-          80093804,
-          "80093804"
+          1796481949.0,
+          81323999,
+          "81323999"
         ],
-        "submitted_at": "2026-10-17T06:26:15+00:00"
+        "submitted_at": "2026-12-05T14:45:49+00:00"
       }
     },
     "[\"codechef\", \"https://www.codechef.com\", \"thanhnguyxn\", \"best\"]": {
