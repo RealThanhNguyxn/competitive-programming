@@ -48563,6 +48563,23 @@
         "submitted_at": "2026-12-05T00:02:15+00:00"
       }
     },
+    "[\"spoj\", \"https://www.spoj.com\", \"thanhnguyxn\", \"best\"]": {
+      "[\"SBSTR1\"]": {
+        "id": "36132419",
+        "judge": "spoj",
+        "path": "platforms/spoj/sbstr1-substring-check-bug-funny/solution.bf",
+        "problem_id": "sbstr1",
+        "rank": [
+          -1,
+          -0.0,
+          -1e+100,
+          1796488676.0,
+          36132419,
+          "36132419"
+        ],
+        "submitted_at": "2026-12-05T16:37:56+00:00"
+      }
+    },
     "[\"timus\", \"https://acm.timus.ru\", \"410220\", \"best\"]": {
       "[\"1041\"]": {
         "id": "11337132",
