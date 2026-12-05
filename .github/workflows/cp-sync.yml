@@ -34,7 +34,7 @@ jobs:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
       - name: Verify VNOJ session username
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.verify_vnoj_profile }}
+        if: ${{ vars.CP_SYNC_SELF_HOSTED != 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.verify_vnoj_profile }}
         env:
           VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
         run: |
@@ -101,7 +101,7 @@ jobs:
           CSES_HANDLE: ${{ vars.CSES_HANDLE }}
           CSES_COOKIE: ${{ secrets.CSES_COOKIE }}
       - name: Archive SPOJ submissions
-        if: ${{ vars.SPOJ_HANDLE != '' }}
+        if: ${{ vars.CP_SYNC_SELF_HOSTED != 'true' && vars.SPOJ_HANDLE != '' }}
         uses: ThanhNguyxnOrg/cp-sync@v1
         with:
           config: cp-sync-spoj.yml
@@ -128,7 +128,7 @@ jobs:
           dmoj-token: ${{ secrets.DMOJ_TOKEN }}
           dmoj-cookie: ${{ secrets.DMOJ_COOKIE }}
       - name: Archive VNOJ submissions
-        if: ${{ vars.VNOJ_HANDLE != '' }}
+        if: ${{ vars.CP_SYNC_SELF_HOSTED != 'true' && vars.VNOJ_HANDLE != '' }}
         uses: ThanhNguyxnOrg/cp-sync@v1
         with:
           config: cp-sync-vnoj.yml
@@ -145,3 +145,29 @@ jobs:
         env:
           CODECHEF_HANDLE: ${{ vars.CODECHEF_HANDLE }}
           CODECHEF_COOKIE: ${{ secrets.CODECHEF_COOKIE }}
+  archive-self-hosted:
+    if: ${{ vars.CP_SYNC_SELF_HOSTED == 'true' }}
+    needs: archive
+    runs-on: [self-hosted, cp-sync]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - name: Archive SPOJ submissions
+        if: ${{ vars.SPOJ_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-spoj.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          spoj-handle: ${{ vars.SPOJ_HANDLE }}
+          spoj-cookie: ${{ secrets.SPOJ_COOKIE }}
+      - name: Archive VNOJ submissions
+        if: ${{ vars.VNOJ_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-vnoj.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          VNOJ_HANDLE: ${{ vars.VNOJ_HANDLE }}
+          VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
