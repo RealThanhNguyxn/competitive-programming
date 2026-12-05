@@ -116,6 +116,7 @@ jobs:
           dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         env:
           TIMUS_HANDLE: ${{ vars.TIMUS_HANDLE }}
+          TIMUS_JUDGE_ID: ${{ secrets.TIMUS_JUDGE_ID }}
           TIMUS_PASSWORD: ${{ secrets.TIMUS_PASSWORD }}
       - name: Archive DMOJ submissions
         if: ${{ vars.DMOJ_HANDLE != '' }}
