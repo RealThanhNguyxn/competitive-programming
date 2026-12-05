@@ -10,6 +10,7 @@ This repository follows the [Competitive Programming Sync action](https://github
 | DMOJ | `DMOJ_HANDLE`: username from the URL of the DMOJ account whose submissions you want to archive. | `DMOJ_TOKEN`: generate an API token in [Edit Profile](https://dmoj.ca/edit/profile/) and save the value without a `Bearer` prefix. Alternatively set `DMOJ_COOKIE` to the signed-in Cookie header value containing `sessionid`. A token takes precedence. |
 | CodeChef | `CODECHEF_HANDLE`: the username in the submitting account's `https://www.codechef.com/users/<username>` URL. | `CODECHEF_COOKIE`: the full signed-in Cookie request header value from `www.codechef.com`. |
 | Kattis | `KATTIS_HANDLE`: the `username` value from `[user]` in your [Open Kattis `.kattisrc`](https://open.kattis.com/download/kattisrc). | `KATTIS_TOKEN`: the `token` value from the same section and account. No browser cookie or password is needed. |
+| Timus (optional) | `TIMUS_HANDLE`: the numeric author ID in `author.aspx?id=...`, not the display name or full Judge ID. | `TIMUS_JUDGE_ID`: the full Judge ID including its two-letter suffix. `TIMUS_PASSWORD`: the password for that Timus account. No browser cookie is needed. |
 
 See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. Never paste credentials into the configuration, workflow, or logs.
 
@@ -64,6 +65,16 @@ The [daily workflow](../.github/workflows/cp-sync.yml) can run these two judges 
 For self-hosted scheduling, register an isolated runner with the `cp-sync` label, then set `CP_SYNC_SELF_HOSTED=true` in the archive's repository variables. Configure the handle and secret for each judge you want to enable: `SPOJ_HANDLE` / `SPOJ_COOKIE` or `VNOJ_HANDLE` / `VNOJ_COOKIE`. The self-hosted job waits for the hosted job and replaces its SPOJ/VNOJ steps, so they do not run twice. The current workflow uses these credentials; the upstream [`browser_profile` option](https://github.com/ThanhNguyxnOrg/cp-sync/blob/main/docs/judges.md#optional-browser-profile-for-spoj-and-vnoj-local-or-self-hosted) is opt-in and is not configured in the daily job.
 
 Dispatch **Competitive Programming Sync** with **Preview without committing** checked and both **Also run the existing archive layout and image backfill** and **Verify the VNOJ session username without writing** unchecked. Check for a `Would archive platforms/<judge>/...` line in the self-hosted job before enabling writes. Do not run untrusted workflows on a self-hosted runner for this public repository. If the runner is offline, unset `CP_SYNC_SELF_HOSTED` to avoid queuing that job; if the judge still returns a challenge or HTTP 403, disable recurring sync for that judge and archive manually.
+
+## Timus
+
+The daily workflow skips **Archive Timus submissions** if `TIMUS_HANDLE` is unset. Keep the full Judge ID in the secret, not in the variable.
+
+To check Timus without writing, run the existing **Competitive Programming Sync** workflow with `dry_run=true` (**Preview without committing**) and `run_migration=false` (uncheck **Also run the existing archive layout and image backfill**). Leave **Run only CodeChef** unchecked. In **Archive Timus submissions**, look for `Would archive platforms/timus/...` before enabling writes. A successful job or a zero count alone does not verify source access.
+
+- `Timus rejected the Judge ID or password for source access`: check both Timus secrets against the account for the configured author ID.
+- `Timus returned the authentication form after source login`: try opening the same submission's source on Timus; the form alone does not identify a bad password.
+- `Timus returned an unexpected response format instead of raw source`: if the source opens on Timus, report the warning and submission link to [cp-sync](https://github.com/ThanhNguyxnOrg/cp-sync) without sharing secrets or downloaded source.
 
 ## Existing files and checkpoints
 
