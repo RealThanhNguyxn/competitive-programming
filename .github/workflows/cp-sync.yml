@@ -68,3 +68,12 @@ jobs:
           dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
           spoj-handle: ${{ vars.SPOJ_HANDLE }}
           spoj-cookie: ${{ secrets.SPOJ_COOKIE }}
+      - name: Archive Timus submissions
+        if: ${{ vars.TIMUS_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-timus.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          TIMUS_HANDLE: ${{ vars.TIMUS_HANDLE }}
+          TIMUS_PASSWORD: ${{ secrets.TIMUS_PASSWORD }}
