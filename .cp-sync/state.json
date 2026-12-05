@@ -17954,6 +17954,17 @@
           "488171571"
         ],
         "submitted_at": "2026-12-05T06:55:05+00:00"
+      },
+      "488171615": {
+        "id": "488171615",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dip-morphological-operations-erosion-with-a-structuring-element/488171615.txt",
+        "rank": [
+          1796453756.0,
+          488171615,
+          "488171615"
+        ],
+        "submitted_at": "2026-12-05T06:55:56+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
