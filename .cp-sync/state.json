@@ -17646,6 +17646,17 @@
           "488168724"
         ],
         "submitted_at": "2026-12-05T05:44:55+00:00"
+      },
+      "488168979": {
+        "id": "488168979",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dip-image-segmentation-2/488168979.txt",
+        "rank": [
+          1796449957.0,
+          488168979,
+          "488168979"
+        ],
+        "submitted_at": "2026-12-05T05:52:37+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
@@ -17931,6 +17942,14 @@
       "[\"master\", \"488168520\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799051584
+      },
+      "[\"master\", \"488168777\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051610
+      },
+      "[\"master\", \"488168909\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051616
       }
     }
   },
