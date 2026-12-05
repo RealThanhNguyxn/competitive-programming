@@ -39,45 +39,15 @@ For each test case, output the array after reordering it in such a way that $f(a
 
 ```
 5
-
-
-
 6
-
-
-
 12 7 9 4 18 5
-
-
-
 4
-
-
-
 3 6 2 8
-
-
-
 7
-
-
-
 1 10 15 20 3 6 9
-
-
-
 5
-
-
-
 11 14 21 2 5
-
-
-
 3
-
-
-
 6 6 6
 ```
 

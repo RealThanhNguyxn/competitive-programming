@@ -13,14 +13,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/21/bi2.jpg" style="width: 222px; height: 222px;" />
+<img alt="" src="images/769a91903483f8aa366406297d9bda81906805acd16ccc0792385127dd958b11.jpg" style="width: 222px; height: 222px;" />
 <pre>
 <strong>Input:</strong> graph = [[1,2,3],[0,2],[0,1,3],[0,2]]
 <strong>Output:</strong> false
 <strong>Explanation:</strong> There is no way to partition the nodes into two independent sets such that every edge connects a node in one and a node in the other.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/21/bi1.jpg" style="width: 222px; height: 222px;" />
+<img alt="" src="images/d56380c4ef42aac229d8ea0df9ad584d9f81b51ca558481d41842f756eec96c4.jpg" style="width: 222px; height: 222px;" />
 <pre>
 <strong>Input:</strong> graph = [[1,3],[0,2],[1,3],[0,2]]
 <strong>Output:</strong> true

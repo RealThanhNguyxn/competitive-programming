@@ -22,7 +22,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/12/833-ex1.png" style="width: 411px; height: 251px;" />
+<img alt="" src="images/84913245c3da9d50670a302c5df604cbd3668b4c0e420b9f5b77c2e1ea1ecc76.png" style="width: 411px; height: 251px;" />
 <pre>
 <strong>Input:</strong> s = &quot;abcd&quot;, indices = [0, 2], sources = [&quot;a&quot;, &quot;cd&quot;], targets = [&quot;eee&quot;, &quot;ffff&quot;]
 <strong>Output:</strong> &quot;eeebffff&quot;
@@ -32,7 +32,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/12/833-ex2-1.png" style="width: 411px; height: 251px;" />
+<img alt="" src="images/5e99edd754935b0892191eb54fbbee81d0e5d1daacbaceb6fdc280bd7f8474ef.png" style="width: 411px; height: 251px;" />
 <pre>
 <strong>Input:</strong> s = &quot;abcd&quot;, indices = [0, 2], sources = [&quot;ab&quot;,&quot;ec&quot;], targets = [&quot;eee&quot;,&quot;ffff&quot;]
 <strong>Output:</strong> &quot;eeecd&quot;

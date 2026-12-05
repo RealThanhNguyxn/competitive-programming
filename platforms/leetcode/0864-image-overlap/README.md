@@ -8,14 +8,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/09/overlap1.jpg" style="width: 450px; height: 231px;" />
+<img alt="" src="images/8b503d71f584c70316f09095ffeaf2d4b970ef5025df35ee7b48d1c4be84a982.jpg" style="width: 450px; height: 231px;" />
 <pre>
 <strong>Input:</strong> img1 = [[1,1,0],[0,1,0],[0,1,0]], img2 = [[0,0,0],[0,1,1],[0,0,1]]
 <strong>Output:</strong> 3
 <strong>Explanation:</strong> We translate img1 to right by 1 unit and down by 1 unit.
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/09/overlap_step1.jpg" style="width: 450px; height: 105px;" />
+<img alt="" src="images/69a85f9b868075aba3af015bf382f49e8bbdf3424e122f637f6bdbd0316e79ec.jpg" style="width: 450px; height: 105px;" />
 The number of positions that have a 1 in both images is 3 (shown in red).
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/09/overlap_step2.jpg" style="width: 450px; height: 231px;" />
+<img alt="" src="images/c845a5c727a6ea5208c7b0af6cb602e419356663dee1f735dc7a7de7c8c54999.jpg" style="width: 450px; height: 231px;" />
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>

@@ -39,21 +39,9 @@ For each test case, output the number of seconds until Reimu catches Remilia, as
 
 ```
 4
-
-
-
 2 1 2 0
-
-
-
 4 3 2 1
-
-
-
 4 2 3 1
-
-
-
 16 8 4 2
 ```
 
@@ -61,17 +49,8 @@ For each test case, output the number of seconds until Reimu catches Remilia, as
 
 ```
 1
-
-
-
 2
-
-
-
 2
-
-
-
 6
 ```
 

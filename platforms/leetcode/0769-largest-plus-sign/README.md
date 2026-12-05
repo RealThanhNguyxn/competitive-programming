@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/13/plus1-grid.jpg" style="width: 404px; height: 405px;" />
+<img alt="" src="images/cfcc4080c0686157f539c69feff6d0f9ad8b9d0fb411526ee7a5973fa62ca960.jpg" style="width: 404px; height: 405px;" />
 <pre>
 <strong>Input:</strong> n = 5, mines = [[4,2]]
 <strong>Output:</strong> 2
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/13/plus2-grid.jpg" style="width: 84px; height: 85px;" />
+<img alt="" src="images/68111dbd57484695eadfcaacf3d27957fa12ce35ef832f7a6149a00c93c915d4.jpg" style="width: 84px; height: 85px;" />
 <pre>
 <strong>Input:</strong> n = 1, mines = [[0,0]]
 <strong>Output:</strong> 0

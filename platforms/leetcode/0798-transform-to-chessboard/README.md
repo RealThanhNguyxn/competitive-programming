@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/chessboard1-grid.jpg" style="width: 500px; height: 145px;" />
+<img alt="" src="images/9756ed44e17338f8a0ef35674379706ee9909f38f428b736a6de81f99fcee011.jpg" style="width: 500px; height: 145px;" />
 <pre>
 <strong>Input:</strong> board = [[0,1,1,0],[0,1,1,0],[1,0,0,1],[1,0,0,1]]
 <strong>Output:</strong> 2
@@ -16,7 +16,7 @@ The second move swaps the second and third row.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/chessboard2-grid.jpg" style="width: 164px; height: 165px;" />
+<img alt="" src="images/04b52d2d43a1649afac7e09fb1186331a16243f0ac64498131c21ef33b985a9d.jpg" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> board = [[0,1],[1,0]]
 <strong>Output:</strong> 0
@@ -24,7 +24,7 @@ The second move swaps the second and third row.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/chessboard3-grid.jpg" style="width: 164px; height: 165px;" />
+<img alt="" src="images/49ada8c262d6899caaea223a2227d5ba8407aa0c91996c8a83f035450d82c2f2.jpg" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> board = [[1,0],[1,0]]
 <strong>Output:</strong> -1

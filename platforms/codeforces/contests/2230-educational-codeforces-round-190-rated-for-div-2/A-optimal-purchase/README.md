@@ -32,41 +32,14 @@ For each test case, output one integer — the minimum amount of money needed to
 
 ```
 9
-
-
-
 5 10 25
-
-
-
 4 10 50
-
-
-
 1 20 15
-
-
-
 1 10 25
-
-
-
 100000000 100 290
-
-
-
 2 10 15
-
-
-
 300 1 1
-
-
-
 4 10 12
-
-
-
 11 10 20
 ```
 
@@ -74,37 +47,13 @@ For each test case, output one integer — the minimum amount of money needed to
 
 ```
 45
-
-
-
 40
-
-
-
 15
-
-
-
 10
-
-
-
 9666666670
-
-
-
 15
-
-
-
 100
-
-
-
 22
-
-
-
 80
 ```
 

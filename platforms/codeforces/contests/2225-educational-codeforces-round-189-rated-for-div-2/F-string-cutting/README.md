@@ -56,45 +56,15 @@ Note that unlike in some other problems, you have to print YES or NO in upper ca
 
 ```
 5
-
-
-
 9 3 1
-
-
-
 abcccabba
-
-
-
 9 3 2
-
-
-
 abcccabba
-
-
-
 9 3 3
-
-
-
 abcccabba
-
-
-
 9 3 4
-
-
-
 abcccabba
-
-
-
 11 2 5
-
-
-
 abracadabra
 ```
 
@@ -102,36 +72,12 @@ abracadabra
 
 ```
 YES
-
-
-
 abcccabba
-
-
-
 YES
-
-
-
 ccabba
-
-
-
 YES
-
-
-
 cca
-
-
-
 NO
-
-
-
 YES
-
-
-
 rac
 ```

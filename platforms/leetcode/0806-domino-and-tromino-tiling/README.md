@@ -1,12 +1,12 @@
 <p>You have two types of tiles: a <code>2 x 1</code> domino shape and a tromino shape. You may rotate these shapes.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/15/lc-domino.jpg" style="width: 362px; height: 195px;" />
+<img alt="" src="images/c633ecf7ece8ab80e202eb87c7af0950f848ff7e9f434ec3b6e2651a99d990df.jpg" style="width: 362px; height: 195px;" />
 <p>Given an integer n, return <em>the number of ways to tile an</em> <code>2 x n</code> <em>board</em>. Since the answer may be very large, return it <strong>modulo</strong> <code>10<sup>9</sup> + 7</code>.</p>
 
 <p>In a tiling, every square must be covered by a tile. Two tilings are different if and only if there are two 4-directionally adjacent cells on the board such that exactly one of the tilings has both squares occupied by a tile.</p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/15/lc-domino1.jpg" style="width: 500px; height: 226px;" />
+<img alt="" src="images/d3951f71062f5b37484a92c8d9e7dea724a8358152fe3e830ef47abd9b8b6e95.jpg" style="width: 500px; height: 226px;" />
 <pre>
 <strong>Input:</strong> n = 3
 <strong>Output:</strong> 5

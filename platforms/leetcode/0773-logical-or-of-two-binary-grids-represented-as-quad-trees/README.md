@@ -30,7 +30,7 @@ class Node {
 	<li>If the current grid has different values, set <code>isLeaf</code> to False and set <code>val</code> to any value and divide the current grid into four sub-grids as shown in the photo.</li>
 	<li>Recurse for each of the children with the proper sub-grid.</li>
 </ol>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/11/new_top.png" style="width: 777px; height: 181px;" />
+<img alt="" src="images/f5207330522da5699503287b3b149563c03648c3a29bd421fd3eac1899d6ebda.png" style="width: 777px; height: 181px;" />
 <p>If you want to know more about the Quad-Tree, you can refer to the <a href="https://en.wikipedia.org/wiki/Quadtree">wiki</a>.</p>
 
 <p><strong>Quad-Tree format:</strong></p>
@@ -43,7 +43,7 @@ class Node {
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/11/qt1.png" style="width: 550px; height: 196px;" /> <img alt="" src="https://assets.leetcode.com/uploads/2020/02/11/qt2.png" style="width: 550px; height: 278px;" />
+<img alt="" src="images/e22683c4224e7b0c5a767b2277428066f72a2ad23d79178d495c145ce13ff0bc.png" style="width: 550px; height: 196px;" /> <img alt="" src="images/b13518976f41e7e015db0f4c63646d963588f5bbf8ef75cfae3b72e06d08d231.png" style="width: 550px; height: 278px;" />
 <pre>
 <strong>Input:</strong> quadTree1 = [[0,1],[1,1],[1,1],[1,0],[1,0]]
 , quadTree2 = [[0,1],[1,1],[0,1],[1,1],[1,0],null,null,null,null,[1,0],[1,0],[1,1],[1,1]]
@@ -51,7 +51,7 @@ class Node {
 <strong>Explanation:</strong> quadTree1 and quadTree2 are shown above. You can see the binary matrix which is represented by each Quad-Tree.
 If we apply logical bitwise OR on the two binary matrices we get the binary matrix below which is represented by the result Quad-Tree.
 Notice that the binary matrices shown are only for illustration, you don&#39;t have to construct the binary matrix to get the result tree.
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/11/qtr.png" style="width: 777px; height: 222px;" />
+<img alt="" src="images/942970386458c4291bbfe208b80270cbed222a60bfdec084c874e53a4460f2c0.png" style="width: 777px; height: 222px;" />
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>

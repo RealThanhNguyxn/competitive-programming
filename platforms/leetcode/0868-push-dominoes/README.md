@@ -26,7 +26,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://s3-lc-upload.s3.amazonaws.com/uploads/2018/05/18/domino.png" style="height: 196px; width: 512px;" />
+<img alt="" src="images/177ccb501fe5cf3e830556660fbf18ac897641d7f32bb08852fac2d4d25cce4c.png" style="height: 196px; width: 512px;" />
 <pre>
 <strong>Input:</strong> dominoes = &quot;.L.R...LR..L..&quot;
 <strong>Output:</strong> &quot;LL.RR.LLRRLL..&quot;

@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/21/807-ex1.png" style="width: 700px; height: 603px;" />
+<img alt="" src="images/d7ac2385caf5996f31ba1a8b3b81cb5f7ba626be3931828f20760b2a28bd4922.png" style="width: 700px; height: 603px;" />
 <pre>
 <strong>Input:</strong> grid = [[3,0,8,4],[2,4,5,7],[9,2,6,3],[0,3,1,0]]
 <strong>Output:</strong> 35

@@ -26,7 +26,7 @@ class Node {
 	<li>If the current grid has different values, set <code>isLeaf</code> to False and set <code>val</code> to any value and divide the current grid into four sub-grids as shown in the photo.</li>
 	<li>Recurse for each of the children with the proper sub-grid.</li>
 </ol>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/11/new_top.png" style="width: 777px; height: 181px;" />
+<img alt="" src="images/f5207330522da5699503287b3b149563c03648c3a29bd421fd3eac1899d6ebda.png" style="width: 777px; height: 181px;" />
 <p>If you want to know more about the Quad-Tree, you can refer to the <a href="https://en.wikipedia.org/wiki/Quadtree">wiki</a>.</p>
 
 <p><strong>Quad-Tree format:</strong></p>
@@ -39,18 +39,18 @@ class Node {
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/11/grid1.png" style="width: 777px; height: 99px;" />
+<img alt="" src="images/8244d69563a48ffc853284d265b3492f9cbd4fe8dfc13feedf06cb5c48170142.png" style="width: 777px; height: 99px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1],[1,0]]
 <strong>Output:</strong> [[0,1],[1,0],[1,1],[1,1],[1,0]]
 <strong>Explanation:</strong> The explanation of this example is shown below:
 Notice that 0 represents False and 1 represents True in the photo representing the Quad-Tree.
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/12/e1tree.png" style="width: 777px; height: 186px;" />
+<img alt="" src="images/0b9b7ab90c091563941ca287a753034d84b93526d606169ad90b54cce8974e19.png" style="width: 777px; height: 186px;" />
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/02/12/e2mat.png" style="width: 777px; height: 343px;" /></p>
+<p><img alt="" src="images/ba94ab2e2592a00d279b6fd40c59360a31f2132095da55ed330216c48bed0c7b.png" style="width: 777px; height: 343px;" /></p>
 
 <pre>
 <strong>Input:</strong> grid = [[1,1,1,1,0,0,0,0],[1,1,1,1,0,0,0,0],[1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1],[1,1,1,1,0,0,0,0],[1,1,1,1,0,0,0,0],[1,1,1,1,0,0,0,0],[1,1,1,1,0,0,0,0]]
@@ -59,7 +59,7 @@ Notice that 0 represents False and 1 represents True in the photo representing t
 The topLeft, bottomLeft and bottomRight each has the same value.
 The topRight have different values so we divide it into 4 sub-grids where each has the same value.
 Explanation is shown in the photo below:
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/12/e2tree.png" style="width: 777px; height: 328px;" />
+<img alt="" src="images/489283592a433fe45d6e65bf1db2fb535f34ebbd0eb73710ca97e64a05f727f3.png" style="width: 777px; height: 328px;" />
 </pre>
 
 <p>&nbsp;</p>

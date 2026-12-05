@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/slide1-grid.jpg" style="width: 244px; height: 165px;" />
+<img alt="" src="images/f4e11c6649b63b37f76ebb4c5a49fba21f3e07755f863c6b093c955658109029.jpg" style="width: 244px; height: 165px;" />
 <pre>
 <strong>Input:</strong> board = [[1,2,3],[4,0,5]]
 <strong>Output:</strong> 1
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/slide2-grid.jpg" style="width: 244px; height: 165px;" />
+<img alt="" src="images/8679e6d7a88b768eb6f391e4bb513432fd3bc8d30b36fcb06344b4bebcd2cfdd.jpg" style="width: 244px; height: 165px;" />
 <pre>
 <strong>Input:</strong> board = [[1,2,3],[5,4,0]]
 <strong>Output:</strong> -1
@@ -22,7 +22,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/slide3-grid.jpg" style="width: 244px; height: 165px;" />
+<img alt="" src="images/c587ab73db976902a997903d7e544ba06cc9a239a7d9a4e17f91b5fe40007417.jpg" style="width: 244px; height: 165px;" />
 <pre>
 <strong>Input:</strong> board = [[4,1,2],[5,0,3]]
 <strong>Output:</strong> 5

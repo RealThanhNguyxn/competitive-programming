@@ -40,93 +40,27 @@ For each test case, output one integer — the maximum number of cards you can a
 
 ```
 11
-
-
-
 4
-
-
-
 1 1 1 3
-
-
-
 3
-
-
-
 2 3 4
-
-
-
 6
-
-
-
 1 1 1 1 3 4
-
-
-
 3
-
-
-
 1000000000 1000000000 1000000000
-
-
-
 3
-
-
-
 1 1 2
-
-
-
 1
-
-
-
 2
-
-
-
 2
-
-
-
 2 2
-
-
-
 3
-
-
-
 1 1 1
-
-
-
 4
-
-
-
 1 1 2 2
-
-
-
 3
-
-
-
 1 1 4
-
-
-
 9
-
-
-
 1 1 1 1 1 1 1 1 7
 ```
 
@@ -134,45 +68,15 @@ For each test case, output one integer — the maximum number of cards you can a
 
 ```
 4
-
-
-
 9
-
-
-
 8
-
-
-
 3000000000
-
-
-
 3
-
-
-
 0
-
-
-
 4
-
-
-
 0
-
-
-
 4
-
-
-
 6
-
-
-
 10
 ```
 

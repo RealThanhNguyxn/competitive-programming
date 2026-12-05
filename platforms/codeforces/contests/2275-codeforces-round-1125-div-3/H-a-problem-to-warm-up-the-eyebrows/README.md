@@ -37,69 +37,21 @@ For each testcase, output a single integer in a separate line from the range $[0
 
 ```
 4
-
-
-
 3 3
-
-
-
 1 5 2
-
-
-
 7 9 8
-
-
-
 3 6 4
-
-
-
 2 4
-
-
-
 1 -1 -2 2
-
-
-
 -2 2 1 -1
-
-
-
 3 2
-
-
-
 4 5
-
-
-
 8 2
-
-
-
 0 0
-
-
-
 4 4
-
-
-
 1 1 1 1
-
-
-
 -1 -1 -1 -1
-
-
-
 1 1 1 1
-
-
-
 -1 -1 -1 -1
 ```
 
@@ -107,16 +59,7 @@ For each testcase, output a single integer in a separate line from the range $[0
 
 ```
 100
-
-
-
 6
-
-
-
 999999967
-
-
-
 999999971
 ```

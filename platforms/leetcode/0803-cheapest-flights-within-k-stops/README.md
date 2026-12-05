@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/18/cheapest-flights-within-k-stops-3drawio.png" style="width: 332px; height: 392px;" />
+<img alt="" src="images/0cfdc196b0ccf36c8fba0e7262294151ae4d1748d80330b3f89c6acf8807636c.png" style="width: 332px; height: 392px;" />
 <pre>
 <strong>Input:</strong> n = 4, flights = [[0,1,100],[1,2,100],[2,0,100],[1,3,600],[2,3,200]], src = 0, dst = 3, k = 1
 <strong>Output:</strong> 700
@@ -15,7 +15,7 @@ Note that the path through cities [0,1,2,3] is cheaper but is invalid because it
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/18/cheapest-flights-within-k-stops-1drawio.png" style="width: 332px; height: 242px;" />
+<img alt="" src="images/f9beaedf1ff601a4690e8f967927b656612dce864974be136e41e911f9ee5ff7.png" style="width: 332px; height: 242px;" />
 <pre>
 <strong>Input:</strong> n = 3, flights = [[0,1,100],[1,2,100],[0,2,500]], src = 0, dst = 2, k = 1
 <strong>Output:</strong> 200
@@ -25,7 +25,7 @@ The optimal path with at most 1 stop from city 0 to 2 is marked in red and has c
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/18/cheapest-flights-within-k-stops-2drawio.png" style="width: 332px; height: 242px;" />
+<img alt="" src="images/333c5dd6c8c92f163a9a65d51ca9806b2d08518a5e8bbf89938e1e9cc1e9879c.png" style="width: 332px; height: 242px;" />
 <pre>
 <strong>Input:</strong> n = 3, flights = [[0,1,100],[1,2,100],[0,2,500]], src = 0, dst = 2, k = 0
 <strong>Output:</strong> 500

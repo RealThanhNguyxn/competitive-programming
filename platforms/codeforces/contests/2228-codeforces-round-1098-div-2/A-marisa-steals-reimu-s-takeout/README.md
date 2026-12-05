@@ -39,29 +39,11 @@ For each test case, output the maximum number of operations Marisa can perform.
 
 ```
 3
-
-
-
 4
-
-
-
 0 0 0 0
-
-
-
 3
-
-
-
 1 2 0
-
-
-
 5
-
-
-
 1 2 1 2 1
 ```
 
@@ -69,13 +51,7 @@ For each test case, output the maximum number of operations Marisa can perform.
 
 ```
 4
-
-
-
 2
-
-
-
 2
 ```
 

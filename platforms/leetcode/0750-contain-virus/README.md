@@ -8,19 +8,19 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/01/virus11-grid.jpg" style="width: 500px; height: 255px;" />
+<img alt="" src="images/5e91ecc38dd52c788782fe62ea6778fc557c791d3966f1a245dda25c1be7c11e.jpg" style="width: 500px; height: 255px;" />
 <pre>
 <strong>Input:</strong> isInfected = [[0,1,0,0,0,0,0,1],[0,1,0,0,0,0,0,1],[0,0,0,0,0,0,0,1],[0,0,0,0,0,0,0,0]]
 <strong>Output:</strong> 10
 <strong>Explanation:</strong> There are 2 contaminated regions.
 On the first day, add 5 walls to quarantine the viral region on the left. The board after the virus spreads is:
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/01/virus12edited-grid.jpg" style="width: 500px; height: 257px;" />
+<img alt="" src="images/a3437499c0855d252dd445acd4f91b2776ba7e78d1d61bc954821571cd438436.jpg" style="width: 500px; height: 257px;" />
 On the second day, add 5 walls to quarantine the viral region on the right. The virus is fully contained.
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/01/virus13edited-grid.jpg" style="width: 500px; height: 261px;" />
+<img alt="" src="images/ca44f308f13403e0e56f400b05f1d16fb49e88a2a183fdf3e121985851bfca55.jpg" style="width: 500px; height: 261px;" />
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/01/virus2-grid.jpg" style="width: 653px; height: 253px;" />
+<img alt="" src="images/344f463252ec035d975dce94b3b35fe2dbb4da9ff41233a4e6f7b423f5947661.jpg" style="width: 653px; height: 253px;" />
 <pre>
 <strong>Input:</strong> isInfected = [[1,1,1],[1,0,1],[1,1,1]]
 <strong>Output:</strong> 4

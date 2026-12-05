@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/12/tree1.jpg" style="width: 422px; height: 302px;" />
+<img alt="" src="images/b4ba7c25f3532994577054a769ae217a6e6f6efd5106570b1d98ac8ec150c3f0.jpg" style="width: 422px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [4,2,7,1,3], val = 2
 <strong>Output:</strong> [2,1,3]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/12/tree2.jpg" style="width: 422px; height: 302px;" />
+<img alt="" src="images/31c9cb9152702612e4f17b85271971115e5f6e333f13c3aad58da87a9f0e9e12.jpg" style="width: 422px; height: 302px;" />
 <pre>
 <strong>Input:</strong> root = [4,2,7,1,3], val = 5
 <strong>Output:</strong> []

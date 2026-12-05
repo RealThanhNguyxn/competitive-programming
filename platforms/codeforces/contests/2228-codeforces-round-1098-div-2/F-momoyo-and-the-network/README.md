@@ -39,117 +39,33 @@ For each test case, output the maximum possible minimum component weight, or $-1
 
 ```
 5
-
-
-
 4 1
-
-
-
 1 2 3 4
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 4 2
-
-
-
 1 2 3 4
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 4 3
-
-
-
 1 2 3 4
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 7 2
-
-
-
 7 1 3 2 2 4 3
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 2 4
-
-
-
 2 5
-
-
-
 5 6
-
-
-
 5 7
-
-
-
 4 3
-
-
-
 1 2 3 4
-
-
-
 1 2
-
-
-
 1 3
-
-
-
 1 4
 ```
 
@@ -157,21 +73,9 @@ For each test case, output the maximum possible minimum component weight, or $-1
 
 ```
 4
-
-
-
 3
-
-
-
 1
-
-
-
 6
-
-
-
 -1
 ```
 

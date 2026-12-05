@@ -31,25 +31,10 @@ For each test case, print a single integer — the minimum possible number of e
 
 ```
 5
-
-
-
 4
-
-
-
 13
-
-
-
 3244123
-
-
-
 24424224242
-
-
-
 4132423432241231
 ```
 
@@ -57,21 +42,9 @@ For each test case, print a single integer — the minimum possible number of e
 
 ```
 1
-
-
-
 0
-
-
-
 4
-
-
-
 5
-
-
-
 9
 ```
 

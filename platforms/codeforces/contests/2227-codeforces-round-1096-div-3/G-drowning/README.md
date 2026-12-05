@@ -40,37 +40,13 @@ For each test case, output a single integer — the number of good subarrays.
 
 ```
 4
-
-
-
 3
-
-
-
 10 20 10
-
-
-
 5
-
-
-
 1 1 1 1 1
-
-
-
 4
-
-
-
 5 1 5 1
-
-
-
 1
-
-
-
 100
 ```
 
@@ -78,17 +54,8 @@ For each test case, output a single integer — the number of good subarrays.
 
 ```
 3
-
-
-
 9
-
-
-
 5
-
-
-
 1
 ```
 

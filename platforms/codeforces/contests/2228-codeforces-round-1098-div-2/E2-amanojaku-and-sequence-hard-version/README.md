@@ -61,73 +61,22 @@ For each test case, for every query of the second type, output the value of $g([
 
 ```
 2
-
-
-
 5 7
-
-
-
 4 -1 7 6 -1
-
-
-
 2 2 2 2
-
-
-
 1 3 8
-
-
-
 2 3 3 0
-
-
-
 2 4 5 8
-
-
-
 1 5 7
-
-
-
 2 3 5 21
-
-
-
 2 3 5 22
-
-
-
 4 6
-
-
-
 -1 -1 -1 -1
-
-
-
 2 1 1 4
-
-
-
 2 1 2 5
-
-
-
 2 1 3 6
-
-
-
 2 1 4 7
-
-
-
 1 3 3
-
-
-
 2 1 4 5
 ```
 
@@ -135,41 +84,14 @@ For each test case, for every query of the second type, output the value of $g([
 
 ```
 4
-
-
-
 0
-
-
-
 100
-
-
-
 701
-
-
-
 0
-
-
-
 16
-
-
-
 205
-
-
-
 1736
-
-
-
 12180
-
-
-
 286
 ```
 

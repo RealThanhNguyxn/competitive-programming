@@ -36,21 +36,9 @@ For each test case, output one of the following:
 
 ```
 2
-
-
-
 10 2
-
-
-
 2 3
-
-
-
 6 1
-
-
-
 2
 ```
 
@@ -58,8 +46,5 @@ For each test case, output one of the following:
 
 ```
 0 2 6 8 4 1 3 5 7 9
-
-
-
 -1
 ```

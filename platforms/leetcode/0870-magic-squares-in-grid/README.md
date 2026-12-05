@@ -6,15 +6,15 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/11/magic_main.jpg" style="width: 322px; height: 242px;" />
+<img alt="" src="images/24d3266905fe79b95d3173973b1bbe6d4ddd8581ad605fe77371c49d6f069b71.jpg" style="width: 322px; height: 242px;" />
 <pre>
 <strong>Input:</strong> grid = [[4,3,8,4],[9,5,1,9],[2,7,6,2]]
 <strong>Output:</strong> 1
 <strong>Explanation: </strong>
 The following subgrid is a 3 x 3 magic square:
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/11/magic_valid.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/6f2fc70d51a88aaf9c0f0fee6613500be04418b3c1a57551b799e938f3c800ac.jpg" style="width: 242px; height: 242px;" />
 while this one is not:
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/11/magic_invalid.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/faff2e4990871231e8578f828cfa41b347e27492599ed74e81b87ba212faa0cb.jpg" style="width: 242px; height: 242px;" />
 In total, there is only one magic square inside the given grid.
 </pre>
 

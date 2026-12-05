@@ -35,45 +35,15 @@ For each test case, output the maximum sum on a new line.
 
 ```
 5
-
-
-
 5
-
-
-
 0 0 0 0 0
-
-
-
 2
-
-
-
 0 1
-
-
-
 5
-
-
-
 1 1 1 1 0
-
-
-
 6
-
-
-
 1 1 4 5 1 4
-
-
-
 1
-
-
-
 1000000000
 ```
 
@@ -81,21 +51,9 @@ For each test case, output the maximum sum on a new line.
 
 ```
 5
-
-
-
 4
-
-
-
 13
-
-
-
 30
-
-
-
 1000000000
 ```
 

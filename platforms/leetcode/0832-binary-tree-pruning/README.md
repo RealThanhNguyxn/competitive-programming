@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://s3-lc-upload.s3.amazonaws.com/uploads/2018/04/06/1028_2.png" style="width: 500px; height: 140px;" />
+<img alt="" src="images/092142f03f1e80181391960c34536023d8e57755f9cb02de2f42f809e9e20e2e.png" style="width: 500px; height: 140px;" />
 <pre>
 <strong>Input:</strong> root = [1,null,0,0,1]
 <strong>Output:</strong> [1,null,0,null,1]
@@ -14,14 +14,14 @@ The diagram on the right represents the answer.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://s3-lc-upload.s3.amazonaws.com/uploads/2018/04/06/1028_1.png" style="width: 500px; height: 115px;" />
+<img alt="" src="images/0b7d56a220e16bb24714918c5b40a59d35da23f68023e02250d8994ef89b76ae.png" style="width: 500px; height: 115px;" />
 <pre>
 <strong>Input:</strong> root = [1,0,1,0,0,0,1]
 <strong>Output:</strong> [1,null,1,null,1]
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://s3-lc-upload.s3.amazonaws.com/uploads/2018/04/05/1028.png" style="width: 500px; height: 134px;" />
+<img alt="" src="images/731fefbcb460d34d25692e5fd45d844131971747535c8e8151e27243f9016432.png" style="width: 500px; height: 134px;" />
 <pre>
 <strong>Input:</strong> root = [1,1,0,1,1,0,1,0]
 <strong>Output:</strong> [1,1,0,1,1,null,1]

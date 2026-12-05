@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/26/pyramid1-grid.jpg" style="width: 600px; height: 232px;" />
+<img alt="" src="images/899cb51d7128c72a028d314c28399f7e74a77cdb933a1fb9589266109ff90fd3.jpg" style="width: 600px; height: 232px;" />
 <pre>
 <strong>Input:</strong> bottom = &quot;BCD&quot;, allowed = [&quot;BCC&quot;,&quot;CDE&quot;,&quot;CEA&quot;,&quot;FFF&quot;]
 <strong>Output:</strong> true
@@ -22,7 +22,7 @@ There are three triangular patterns in the pyramid, which are &quot;BCC&quot;, &
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/26/pyramid2-grid.jpg" style="width: 600px; height: 359px;" />
+<img alt="" src="images/cf483db23745a83e23e3873636384cd9ef0904052cafd851f3e6042ce730d0e8.jpg" style="width: 600px; height: 359px;" />
 <pre>
 <strong>Input:</strong> bottom = &quot;AAAA&quot;, allowed = [&quot;AAB&quot;,&quot;AAC&quot;,&quot;BCD&quot;,&quot;BBE&quot;,&quot;DEF&quot;]
 <strong>Output:</strong> false

@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/24/lc-pickrandomrec.jpg" style="width: 419px; height: 539px;" />
+<img alt="" src="images/fa007f2bfc55043d16816f3f92fb5d00ed8482f0cb0d9679318cafee6afbc547.jpg" style="width: 419px; height: 539px;" />
 <pre>
 <strong>Input</strong>
 [&quot;Solution&quot;, &quot;pick&quot;, &quot;pick&quot;, &quot;pick&quot;, &quot;pick&quot;, &quot;pick&quot;]

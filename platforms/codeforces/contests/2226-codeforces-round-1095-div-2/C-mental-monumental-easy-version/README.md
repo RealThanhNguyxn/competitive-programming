@@ -40,37 +40,13 @@ For each testcase, output a single integer — the value of $f(a)$.
 
 ```
 4
-
-
-
 4
-
-
-
 0 1 2 3
-
-
-
 2
-
-
-
 6 7
-
-
-
 6
-
-
-
 8 1 7 6 4 3
-
-
-
 9
-
-
-
 9 9 8 2 4 4 3 5 3
 ```
 
@@ -78,17 +54,8 @@ For each testcase, output a single integer — the value of $f(a)$.
 
 ```
 4
-
-
-
 2
-
-
-
 5
-
-
-
 6
 ```
 

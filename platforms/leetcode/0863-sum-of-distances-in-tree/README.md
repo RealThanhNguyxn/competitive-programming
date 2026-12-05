@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/23/lc-sumdist1.jpg" style="width: 304px; height: 224px;" />
+<img alt="" src="images/04806d8f7070c1111a8ea3869554afcff420c31938b66d16f6803393b3a40ceb.jpg" style="width: 304px; height: 224px;" />
 <pre>
 <strong>Input:</strong> n = 6, edges = [[0,1],[0,2],[2,3],[2,4],[2,5]]
 <strong>Output:</strong> [8,12,6,10,10,10]
@@ -17,14 +17,14 @@ Hence, answer[0] = 8, and so on.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/23/lc-sumdist2.jpg" style="width: 64px; height: 65px;" />
+<img alt="" src="images/606bac442ab892b7bc0f00107e940dee4fa54ad495cdaf42c6fc342552a8086d.jpg" style="width: 64px; height: 65px;" />
 <pre>
 <strong>Input:</strong> n = 1, edges = []
 <strong>Output:</strong> [0]
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/23/lc-sumdist3.jpg" style="width: 144px; height: 145px;" />
+<img alt="" src="images/5af9967477deb5d7bbea632a603c82c36ae6e4ca0b7b364e0f51cb57b8601aad.jpg" style="width: 144px; height: 145px;" />
 <pre>
 <strong>Input:</strong> n = 2, edges = [[1,0]]
 <strong>Output:</strong> [1,1]

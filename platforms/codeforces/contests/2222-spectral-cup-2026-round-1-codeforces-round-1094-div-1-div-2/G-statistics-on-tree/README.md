@@ -35,125 +35,35 @@ For each test case, output $n$ integers, the $i$-th of which denotes the number 
 
 ```
 7
-
-
-
 1
-
-
-
 2
-
-
-
 1 2
-
-
-
 3
-
-
-
 1 2
-
-
-
 1 3
-
-
-
 4
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 5
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 2 4
-
-
-
 2 5
-
-
-
 7
-
-
-
 3 4
-
-
-
 1 5
-
-
-
 2 3
-
-
-
 2 6
-
-
-
 5 2
-
-
-
 7 3
-
-
-
 8
-
-
-
 2 1
-
-
-
 3 2
-
-
-
 4 1
-
-
-
 5 3
-
-
-
 6 2
-
-
-
 7 6
-
-
-
 8 1
 ```
 
@@ -161,29 +71,11 @@ For each test case, output $n$ integers, the $i$-th of which denotes the number 
 
 ```
 1
-
-
-
 1 2
-
-
-
 1 2 3
-
-
-
 1 3 2 4
-
-
-
 0 0 6 4 5
-
-
-
 0 4 5 5 3 4 7
-
-
-
 0 0 12 4 3 5 4 8
 ```
 

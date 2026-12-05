@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://s3-lc-upload.s3.amazonaws.com/uploads/2018/06/18/reflection.png" style="width: 218px; height: 217px;" />
+<img alt="" src="images/598950f189795c9cde8db38cc1b61ed209aa0e5da7716b9ce2e58c4f59fe9cb7.png" style="width: 218px; height: 217px;" />
 <pre>
 <strong>Input:</strong> p = 2, q = 1
 <strong>Output:</strong> 2

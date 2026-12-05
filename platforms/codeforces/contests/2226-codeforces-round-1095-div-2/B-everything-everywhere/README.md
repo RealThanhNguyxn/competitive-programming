@@ -37,29 +37,11 @@ For each testcase, print a single integer — the number of good subarrays in th
 
 ```
 3
-
-
-
 2
-
-
-
 1 2
-
-
-
 9
-
-
-
 6 1 5 9 4 7 2 8 3
-
-
-
 4
-
-
-
 1 2 3 4
 ```
 
@@ -67,13 +49,7 @@ For each testcase, print a single integer — the number of good subarrays in th
 
 ```
 1
-
-
-
 0
-
-
-
 3
 ```
 

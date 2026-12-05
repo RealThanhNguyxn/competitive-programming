@@ -18,7 +18,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/23/lc-keys2.jpg" style="width: 404px; height: 245px;" />
+<img alt="" src="images/7546d3c6ba3c8e5fb65539445b2cbda1253c94abe446709e94a171e6ce738b99.jpg" style="width: 404px; height: 245px;" />
 <pre>
 <strong>Input:</strong> grid = [&quot;@.a..&quot;,&quot;###.#&quot;,&quot;b.A.B&quot;]
 <strong>Output:</strong> 8
@@ -26,14 +26,14 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/23/lc-key2.jpg" style="width: 404px; height: 245px;" />
+<img alt="" src="images/de8d7918a45d16ef34ba434224753f2ab97baef83a991f649b27e93802eccdc2.jpg" style="width: 404px; height: 245px;" />
 <pre>
 <strong>Input:</strong> grid = [&quot;@..aA&quot;,&quot;..B#.&quot;,&quot;....b&quot;]
 <strong>Output:</strong> 6
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/23/lc-keys3.jpg" style="width: 244px; height: 85px;" />
+<img alt="" src="images/90149f1bcc379030447c1d06d35bbb6432eb4534b60ac1db08d3f4b6a47681bf.jpg" style="width: 244px; height: 85px;" />
 <pre>
 <strong>Input:</strong> grid = [&quot;@Aa&quot;]
 <strong>Output:</strong> -1

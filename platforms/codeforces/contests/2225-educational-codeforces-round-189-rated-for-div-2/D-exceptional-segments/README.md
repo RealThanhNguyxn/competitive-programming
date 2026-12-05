@@ -34,25 +34,10 @@ For each test case, output one integer — the number of suitable segments modu
 
 ```
 5
-
-
-
 5 5
-
-
-
 8 1
-
-
-
 15 8
-
-
-
 10 10
-
-
-
 5989566119 1996588700
 ```
 
@@ -60,20 +45,8 @@ For each test case, output one integer — the number of suitable segments modu
 
 ```
 1
-
-
-
 2
-
-
-
 10
-
-
-
 0
-
-
-
 99996
 ```

@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/22/lc-linkedlistcom1.jpg" style="width: 424px; height: 65px;" />
+<img alt="" src="images/c0a8ee3818d080c15948384dcd784ea72aeb74bb2f5725242e3e54677850586e.jpg" style="width: 424px; height: 65px;" />
 <pre>
 <strong>Input:</strong> head = [0,1,2,3], nums = [0,1,3]
 <strong>Output:</strong> 2
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/22/lc-linkedlistcom2.jpg" style="width: 544px; height: 65px;" />
+<img alt="" src="images/9a42bb959a6e2a3f7bf20104cde98d7af224186bbbddd2926bc99d73ded85641.jpg" style="width: 544px; height: 65px;" />
 <pre>
 <strong>Input:</strong> head = [0,1,2,3,4], nums = [0,3,1,4]
 <strong>Output:</strong> 2

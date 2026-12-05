@@ -4,12 +4,12 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/05/insertbst.jpg" style="width: 752px; height: 221px;" />
+<img alt="" src="images/6e37e2c9394ca38e01746f7a1840658de276831beb016d75c94de5fbb14b4872.jpg" style="width: 752px; height: 221px;" />
 <pre>
 <strong>Input:</strong> root = [4,2,7,1,3], val = 5
 <strong>Output:</strong> [4,2,7,1,3,5]
 <strong>Explanation:</strong> Another accepted tree is:
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/05/bst.jpg" style="width: 352px; height: 301px;" />
+<img alt="" src="images/56f2d88f377a0c9793dd9a555d332a0d77b9f38b52195b21a8360a78cbc55b7e.jpg" style="width: 352px; height: 301px;" />
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>

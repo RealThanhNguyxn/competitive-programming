@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/04/ex1.jpg" style="width: 322px; height: 242px;" />
+<img alt="" src="images/73a98039e45d1f2b87c1f94b18ef83f2c7d01072b3d54e1a5058bad24293a690.jpg" style="width: 322px; height: 242px;" />
 <pre>
 <strong>Input:</strong> matrix = [[1,2,3,4],[5,1,2,3],[9,5,1,2]]
 <strong>Output:</strong> true
@@ -15,7 +15,7 @@ In each diagonal all elements are the same, so the answer is True.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/04/ex2.jpg" style="width: 162px; height: 162px;" />
+<img alt="" src="images/d81c39d36f0244d17406b12fa20e7b28154954f92ae82eb08b9da3c0a168e915.jpg" style="width: 162px; height: 162px;" />
 <pre>
 <strong>Input:</strong> matrix = [[1,2],[2,2]]
 <strong>Output:</strong> false

@@ -17,7 +17,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/14/grid.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/0774c4c399c5aa88a5830910a794170a99d0b5df3b708d5afb171627419e5c4b.jpg" style="width: 242px; height: 242px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,-1],[1,0,-1],[1,1,1]]
 <strong>Output:</strong> 5

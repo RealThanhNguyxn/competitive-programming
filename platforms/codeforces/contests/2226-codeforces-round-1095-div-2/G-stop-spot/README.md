@@ -39,45 +39,15 @@ For each testcase, print a single integer on a new line — $\sum_{i=0}^{10^{100
 
 ```
 5
-
-
-
 4 3
-
-
-
 3 1 2 1
-
-
-
 1 1
-
-
-
 1
-
-
-
 9 4
-
-
-
 4 1 2 1 3 3 1 2 1
-
-
-
 6 3
-
-
-
 1 1 3 1 1 1
-
-
-
 10 6
-
-
-
 4 4 1 2 1 3 3 1 2 1
 ```
 
@@ -85,21 +55,9 @@ For each testcase, print a single integer on a new line — $\sum_{i=0}^{10^{100
 
 ```
 6
-
-
-
 1
-
-
-
 1248960
-
-
-
 258
-
-
-
 14006753
 ```
 

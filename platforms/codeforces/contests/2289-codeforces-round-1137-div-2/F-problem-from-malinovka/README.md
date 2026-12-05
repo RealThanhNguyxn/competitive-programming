@@ -28,25 +28,10 @@ For each test case, output one integer — the number of suitable triples of in
 
 ```
 5
-
-
-
 1
-
-
-
 2
-
-
-
 3
-
-
-
 4
-
-
-
 999990
 ```
 
@@ -54,21 +39,9 @@ For each test case, output one integer — the number of suitable triples of in
 
 ```
 1
-
-
-
 4
-
-
-
 7
-
-
-
 20
-
-
-
 141799145052
 ```
 

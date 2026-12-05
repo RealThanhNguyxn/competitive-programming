@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/28/all_1.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/48bffe954ba4e32b0b47711ba7de4070ccf95b6d81921d699ed2968e8fab7a51.jpg" style="width: 242px; height: 242px;" />
 <pre>
 <strong>Input:</strong> graph = [[1,2],[3],[3],[]]
 <strong>Output:</strong> [[0,1,3],[0,2,3]]
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/28/all_2.jpg" style="width: 423px; height: 301px;" />
+<img alt="" src="images/f802a2d052d3a24072c5c967c3dbb9551eb418f0f0daf48fd82c2e472989f232.jpg" style="width: 423px; height: 301px;" />
 <pre>
 <strong>Input:</strong> graph = [[4,3,1],[3,2,4],[3],[4],[]]
 <strong>Output:</strong> [[0,4],[0,3,4],[0,1,3,4],[0,1,2,3,4],[0,1,4]]

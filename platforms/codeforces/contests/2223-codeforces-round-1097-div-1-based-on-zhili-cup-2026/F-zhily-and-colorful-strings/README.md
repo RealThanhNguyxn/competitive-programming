@@ -39,41 +39,14 @@ For each test case, output one integer in one line, representing the number of v
 
 ```
 3
-
-
-
 2
-
-
-
 2 1 1
-
-
-
 1 2 1
-
-
-
 2
-
-
-
 2 2 2
-
-
-
 2 1 2
-
-
-
 2
-
-
-
 6 2 3
-
-
-
 5 3 2
 ```
 
@@ -81,13 +54,7 @@ For each test case, output one integer in one line, representing the number of v
 
 ```
 6
-
-
-
 8
-
-
-
 0
 ```
 

@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://s3-lc-upload.s3.amazonaws.com/uploads/2018/04/04/1027.png" style="height: 369px; width: 450px;" />
+<img alt="" src="images/e9d47bf7ca691c9ab7729a57f520500f5699de72e7aae9ea6b9c41366253edc6.png" style="height: 369px; width: 450px;" />
 <pre>
 <strong>Input:</strong> points = [[0,0],[0,1],[1,0],[0,2],[2,0]]
 <strong>Output:</strong> 2.00000

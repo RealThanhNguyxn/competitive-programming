@@ -39,45 +39,15 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 5
-
-
-
 7
-
-
-
 1 3 6 3 2 1 5
-
-
-
 9
-
-
-
 4 2 9 8 5 8 5 7 9
-
-
-
 8
-
-
-
 3 4 4 5 6 1 8 2
-
-
-
 1
-
-
-
 1
-
-
-
 5
-
-
-
 5 4 2 5 5
 ```
 
@@ -85,33 +55,12 @@ You can output the answer in any case (upper or lower). For example, the strings
 
 ```
 Yes
-
-
-
 7 5 2 4 3 6 1
-
-
-
 No
-
-
-
 Yes
-
-
-
 1 3 7 8 2 4 5 6
-
-
-
 Yes
-
-
-
 1
-
-
-
 No
 ```
 

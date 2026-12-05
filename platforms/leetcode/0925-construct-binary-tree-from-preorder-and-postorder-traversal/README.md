@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/24/lc-prepost.jpg" style="width: 304px; height: 265px;" />
+<img alt="" src="images/3b5a1c345fd03d9cd28d022e86fad453df971341973582247e287a2eb75f1f31.jpg" style="width: 304px; height: 265px;" />
 <pre>
 <strong>Input:</strong> preorder = [1,2,4,5,3,6,7], postorder = [4,5,2,6,7,3,1]
 <strong>Output:</strong> [1,2,3,4,5,6,7]

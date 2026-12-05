@@ -37,37 +37,13 @@ For each test case, you should output a single line containing an integer $k$, t
 
 ```
 4
-
-
-
 5
-
-
-
 0 -1 3 -3 0
-
-
-
 5
-
-
-
 0 -2 1 2 3
-
-
-
 5
-
-
-
 0 1 0 1 0
-
-
-
 2
-
-
-
 1000000000 -1000000000
 ```
 
@@ -75,17 +51,8 @@ For each test case, you should output a single line containing an integer $k$, t
 
 ```
 3
-
-
-
 5
-
-
-
 4
-
-
-
 1
 ```
 

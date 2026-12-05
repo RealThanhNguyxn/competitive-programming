@@ -37,29 +37,11 @@ As the answer may be large, output the answer modulo $676\,767\,677$.
 
 ```
 3
-
-
-
 5
-
-
-
 1 2 1 2 3
-
-
-
 3
-
-
-
 3 2 1
-
-
-
 4
-
-
-
 1 1 1 1
 ```
 
@@ -67,13 +49,7 @@ As the answer may be large, output the answer modulo $676\,767\,677$.
 
 ```
 7
-
-
-
 6
-
-
-
 1
 ```
 

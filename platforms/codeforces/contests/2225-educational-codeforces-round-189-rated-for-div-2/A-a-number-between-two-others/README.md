@@ -31,25 +31,10 @@ For each test case, print the answer as follows: if the required number $z$ exis
 
 ```
 5
-
-
-
 1 2
-
-
-
 1 3
-
-
-
 1234567890 12345678900
-
-
-
 2 8
-
-
-
 7 84
 ```
 
@@ -57,21 +42,9 @@ For each test case, print the answer as follows: if the required number $z$ exis
 
 ```
 NO
-
-
-
 YES
-
-
-
 YES
-
-
-
 YES
-
-
-
 YES
 ```
 

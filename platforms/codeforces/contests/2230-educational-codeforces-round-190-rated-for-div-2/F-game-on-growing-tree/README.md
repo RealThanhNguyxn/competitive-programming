@@ -35,9 +35,6 @@ Print $q$ integers; the $i$-th of these integers should be the score if Alice an
 
 ```
 9
-
-
-
 1 1 3 3 1 2 1 2 8
 ```
 

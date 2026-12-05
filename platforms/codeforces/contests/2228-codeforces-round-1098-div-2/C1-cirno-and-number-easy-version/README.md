@@ -35,37 +35,13 @@ For each test case, output the minimum value of $|a - b|$.
 
 ```
 4
-
-
-
 0 2
-
-
-
 0 1
-
-
-
 11 2
-
-
-
 1 2
-
-
-
 222 2
-
-
-
 3 4
-
-
-
 3333 2
-
-
-
 6 7
 ```
 
@@ -73,17 +49,8 @@ For each test case, output the minimum value of $|a - b|$.
 
 ```
 0
-
-
-
 0
-
-
-
 111
-
-
-
 2556
 ```
 

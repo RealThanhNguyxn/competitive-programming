@@ -49,29 +49,11 @@ For each user, output one integer — the minimum influence $I(i, j)$ among all
 
 ```
 6
-
-
-
 2 4 1 6 0 10
-
-
-
 3 2 6 1 9 0
-
-
-
 5
-
-
-
 0 0 0 1 5
-
-
-
 0 0 9 5 2
-
-
-
 9 4 8 2 2
 ```
 
@@ -89,29 +71,11 @@ For each user, output one integer — the minimum influence $I(i, j)$ among all
 
 ```
 5
-
-
-
 75 19 53 12 10
-
-
-
 34 75 67 84 95
-
-
-
 5
-
-
-
 55 14 46 97 14
-
-
-
 78 61 56 23 33
-
-
-
 10 4 7 11 3
 ```
 

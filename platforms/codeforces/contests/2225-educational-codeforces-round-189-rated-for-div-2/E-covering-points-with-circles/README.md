@@ -44,21 +44,9 @@ If there are multiple solutions, output any of them. You do not need to minimize
 
 ```
 4 100
-
-
-
 0 0
-
-
-
 0 100
-
-
-
 100 0
-
-
-
 100 100
 ```
 

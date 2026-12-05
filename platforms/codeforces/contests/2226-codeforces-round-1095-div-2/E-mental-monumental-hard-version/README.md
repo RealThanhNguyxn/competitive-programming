@@ -40,37 +40,13 @@ For each testcase, output $n$ integers — where the $i$-th integer represents t
 
 ```
 4
-
-
-
 4
-
-
-
 0 1 2 3
-
-
-
 2
-
-
-
 6 7
-
-
-
 6
-
-
-
 8 1 7 6 4 3
-
-
-
 9
-
-
-
 9 9 8 2 4 4 3 5 3
 ```
 
@@ -78,17 +54,8 @@ For each testcase, output $n$ integers — where the $i$-th integer represents t
 
 ```
 1 2 3 4
-
-
-
 1 2
-
-
-
 1 2 3 4 5 5
-
-
-
 1 2 3 4 5 5 5 6 6
 ```
 

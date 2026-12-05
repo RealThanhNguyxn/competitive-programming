@@ -43,41 +43,14 @@ Formally, let $M = 998\,244\,353$. It can be shown that the exact answer can be 
 
 ```
 3
-
-
-
 5
-
-
-
 1 14 5 1 4
-
-
-
 1 1 1 1 1
-
-
-
 3
-
-
-
 3 2 5
-
-
-
 3 2 5
-
-
-
 10
-
-
-
 10 72 65 43 73 23 78 13 49 99
-
-
-
 31 90 45 19 44 18 59 31 48 29
 ```
 
@@ -85,13 +58,7 @@ Formally, let $M = 998\,244\,353$. It can be shown that the exact answer can be 
 
 ```
 5
-
-
-
 665496236
-
-
-
 820778710
 ```
 

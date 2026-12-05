@@ -43,93 +43,27 @@ For each test case, output a single integer — the minimum possible total cost 
 
 ```
 4
-
-
-
 4
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 2 4
-
-
-
 6
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 2 4
-
-
-
 4 5
-
-
-
 4 6
-
-
-
 7
-
-
-
 1 2
-
-
-
 2 3
-
-
-
 3 4
-
-
-
 2 5
-
-
-
 5 6
-
-
-
 5 7
-
-
-
 5
-
-
-
 1 2
-
-
-
 1 3
-
-
-
 3 4
-
-
-
 3 5
 ```
 
@@ -137,17 +71,8 @@ For each test case, output a single integer — the minimum possible total cost 
 
 ```
 2
-
-
-
 4
-
-
-
 5
-
-
-
 2
 ```
 

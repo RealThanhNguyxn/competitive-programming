@@ -8,21 +8,21 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/08/tmp-grid2.jpg" style="width: 162px; height: 162px;" />
+<img alt="" src="images/f46562ea7d75ffb135e84af4c525eb066005830fa976f42704a8a0f295f23b62.jpg" style="width: 162px; height: 162px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2],[3,4]]
 <strong>Output:</strong> 34
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/08/tmp-grid4.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/585d2c97e954e7d8702a73c4375538bcfaacc6d4fa89a445b1037eb1690d8252.jpg" style="width: 242px; height: 242px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1],[1,0,1],[1,1,1]]
 <strong>Output:</strong> 32
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/08/tmp-grid5.jpg" style="width: 242px; height: 242px;" />
+<img alt="" src="images/d2716a3dc9f1e1ada99dbc24d24a814e09b912e27f1bb7c5e2d63b433b1bc77c.jpg" style="width: 242px; height: 242px;" />
 <pre>
 <strong>Input:</strong> grid = [[2,2,2],[2,1,2],[2,2,2]]
 <strong>Output:</strong> 46

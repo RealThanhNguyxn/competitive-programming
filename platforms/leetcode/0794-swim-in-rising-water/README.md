@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/swim1-grid.jpg" style="width: 164px; height: 165px;" />
+<img alt="" src="images/6bf405edf6b84c51ea345eaec9ece1c5c3d96612af7f97d4f2b79b0a90c4d925.jpg" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,2],[1,3]]
 <strong>Output:</strong> 3
@@ -20,7 +20,7 @@ When the depth of water is 3, we can swim anywhere inside the grid.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/swim2-grid-1.jpg" style="width: 404px; height: 405px;" />
+<img alt="" src="images/b98c77b80edb1b35afdb12da56fad93cb824a458ce35c11822470c10f7174b5f.jpg" style="width: 404px; height: 405px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,2,3,4],[24,23,22,21,5],[12,13,14,15,16],[11,17,18,19,20],[10,9,8,7,6]]
 <strong>Output:</strong> 16

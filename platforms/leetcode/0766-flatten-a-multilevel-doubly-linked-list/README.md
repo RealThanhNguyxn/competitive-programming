@@ -6,13 +6,13 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/09/flatten11.jpg" style="width: 700px; height: 339px;" />
+<img alt="" src="images/9931b6b149178c1267aebf7ee804e7ce53c2bb7301f3134af629659f96765a25.jpg" style="width: 700px; height: 339px;" />
 <pre>
 <strong>Input:</strong> head = [1,2,3,4,5,6,null,null,null,7,8,9,10,null,null,11,12]
 <strong>Output:</strong> [1,2,3,7,8,11,12,9,10,4,5,6]
 <strong>Explanation:</strong> The multilevel linked list in the input is shown.
 After flattening the multilevel linked list it becomes:
-<img src="https://assets.leetcode.com/uploads/2021/11/09/flatten12.jpg" style="width: 1000px; height: 69px;" />
+<img src="images/511c731591d92065b63f159b98b651a6eb687aeb57834fd23db71cbecde42f17.jpg" style="width: 1000px; height: 69px;" />
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
@@ -22,7 +22,7 @@ After flattening the multilevel linked list it becomes:
 <strong>Output:</strong> [1,3,2]
 <strong>Explanation:</strong> The multilevel linked list in the input is shown.
 After flattening the multilevel linked list it becomes:
-<img src="https://assets.leetcode.com/uploads/2021/11/24/list.jpg" style="width: 300px; height: 87px;" />
+<img src="images/a1a5f860465c0ed86d172d2650ef371e9dd4295cc73e4d0cbb5a73eaa0081e90.jpg" style="width: 300px; height: 87px;" />
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>

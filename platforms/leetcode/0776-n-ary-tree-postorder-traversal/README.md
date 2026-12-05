@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img src="https://assets.leetcode.com/uploads/2018/10/12/narytreeexample.png" style="width: 100%; max-width: 300px;" />
+<img src="images/a526e305a984fcef8d6b795d8c967f42e8f6d19a56a38b823ee047f53c5bf14f.png" style="width: 100%; max-width: 300px;" />
 <pre>
 <strong>Input:</strong> root = [1,null,3,2,4,null,5,6]
 <strong>Output:</strong> [5,6,3,2,4,1]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png" style="width: 296px; height: 241px;" />
+<img alt="" src="images/5d3e338ef1e4bf4fddf6304cc1c47a41428594c71d84b7f49588538030657d09.png" style="width: 296px; height: 241px;" />
 <pre>
 <strong>Input:</strong> root = [1,null,2,3,4,5,null,null,6,7,null,8,null,9,10,null,null,11,null,12,null,13,null,null,14]
 <strong>Output:</strong> [2,6,14,11,7,3,12,8,4,13,9,10,5,1]
