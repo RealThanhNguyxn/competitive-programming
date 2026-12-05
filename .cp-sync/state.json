@@ -17459,6 +17459,17 @@
           "488162640"
         ],
         "submitted_at": "2026-12-05T01:03:34+00:00"
+      },
+      "488162689": {
+        "id": "488162689",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/the-trigram/488162689.cpp",
+        "rank": [
+          1796432855.0,
+          488162689,
+          "488162689"
+        ],
+        "submitted_at": "2026-12-05T01:07:35+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
