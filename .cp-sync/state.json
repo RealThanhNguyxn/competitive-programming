@@ -31,6 +31,21 @@
         ],
         "submitted_at": "2026-12-05T14:12:45+00:00"
       },
+      "[\"abc487_c\"]": {
+        "id": "81322963",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/abc487-c-melonpan/solution.java",
+        "problem_id": "abc487-c",
+        "rank": [
+          -1,
+          -92.0,
+          -1e+100,
+          1796480018.0,
+          81322963,
+          "81322963"
+        ],
+        "submitted_at": "2026-12-05T14:13:38+00:00"
+      },
       "[\"arc232_a\"]": {
         "id": "80093127",
         "judge": "atcoder",
