@@ -71,6 +71,8 @@ bash import-once.sh --archive RealThanhNguyxn/competitive-programming \
 
 SPOJ and VNOJ use dedicated local browser profiles. For DMOJ, enter your account's [API token](https://dmoj.ca/edit/profile/) at the masked prompt without the `Bearer` prefix; no browser sign-in is needed.
 
+The scripts offer a browser menu when they detect installed Chrome or Edge in an interactive terminal. Press Enter for bundled Chromium, or append `-Browser msedge` (PowerShell) or `--browser msedge` (Bash) to choose Edge explicitly. Use `chrome` to choose Chrome. The script opens a dedicated cp-sync profile, not the profile you normally use; sign in there the first time. See [choosing a browser](https://github.com/ThanhNguyxnOrg/cp-sync/blob/main/docs/judges.md#choosing-a-browser-for-spoj-or-vnoj). To use a sign-in in a browser window you start yourself instead, launch Chrome or Edge with `--remote-debugging-port=9222` and a separate `--user-data-dir`, then append `-CdpUrl http://127.0.0.1:9222` (PowerShell) or `--cdp-url http://127.0.0.1:9222` (Bash); see [attaching to a browser you started](https://github.com/ThanhNguyxnOrg/cp-sync/blob/main/docs/judges.md#attaching-to-a-browser-you-started).
+
 Both scripts work in a local clone, preview access, and ask before creating commits and publishing. They push only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and use authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, they print a link to open it yourself. Use `-NoPush` (PowerShell) or `--no-push` (Bash) to keep the commits local. If the preview reports a Cloudflare challenge or HTTP 403, stop automated import for that judge and archive its submissions manually through the official site.
 
 ## Optional daily runner for SPOJ and VNOJ
