@@ -197,6 +197,23 @@
         "submitted_at": "2026-10-17T06:26:15+00:00"
       }
     },
+    "[\"codechef\", \"https://www.codechef.com\", \"thanhnguyxn\", \"best\"]": {
+      "[\"INSTNOODLE\"]": {
+        "id": "1405734613",
+        "judge": "codechef",
+        "path": "platforms/codechef/instnoodle-chef-and-instant-noodles/solution.cpp",
+        "problem_id": "instnoodle",
+        "rank": [
+          -1,
+          -0.0,
+          -3.7,
+          1796486402.0,
+          1405734613,
+          "1405734613"
+        ],
+        "submitted_at": "2026-12-05T16:00:02+00:00"
+      }
+    },
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"all-accepted\"]": {
       "360116092": {
         "id": "360116092",
