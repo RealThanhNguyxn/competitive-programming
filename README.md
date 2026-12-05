@@ -1,6 +1,6 @@
 # Competitive Programming Archive
 
-Solutions from LeetCode, Codeforces, and HackerRank are synchronized by [Competitive Programming Sync](https://github.com/marketplace/actions/competitive-programming-sync). The workflow runs at **00:20 UTC** and can also be run manually from the **Actions** tab.
+Solutions from LeetCode, Codeforces, HackerRank, and other configured judges are synchronized by [Competitive Programming Sync](https://github.com/marketplace/actions/competitive-programming-sync). The workflow runs at **00:20 UTC** and can also be run manually from the **Actions** tab.
 
 ## Archive layout
 
@@ -9,6 +9,7 @@ Solutions from LeetCode, Codeforces, and HackerRank are synchronized by [Competi
 | LeetCode | `platforms/leetcode/<problem-number>-<slug>/solution.<ext>` | Latest Accepted solution per language. |
 | Codeforces | `platforms/codeforces/contests/<contest-id>-<slug>/<index>-<slug>/<submission-id>.<ext>` | All Accepted submissions with accessible code. |
 | HackerRank | `platforms/hackerrank/<contest>/<challenge>/<submission-id>.<ext>` | All Accepted submissions with accessible code from Practice and ProjectEuler. |
+| DMOJ | `platforms/dmoj/<problem-code>-<slug>/solution.<ext>` | Best Accepted submission per problem, with a Markdown statement. |
 
 Each saved submission gets its own commit with the original submission date for both the author and committer. The workflow adds a problem `README.md` when available and never replaces one that is already present.
 

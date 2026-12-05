@@ -7,13 +7,14 @@ This repository follows the [Competitive Programming Sync action](https://github
 | LeetCode | `LEETCODE_HANDLE`: the username on the LeetCode profile, not the display name. The old workflow did not need this variable. | `LEETCODE_SESSION` and `LEETCODE_CSRF_TOKEN`: the values of the `LEETCODE_SESSION` and `csrftoken` cookies from the same signed-in session. |
 | Codeforces | `CF_HANDLE`: the handle from the Codeforces profile. | `CF_API_KEY` and `CF_API_SECRET`: obtain both from [API settings](https://codeforces.com/settings/api) for the account being archived. |
 | HackerRank | `HR_USERNAME`: the community username, not the display name. | `HR_COOKIE`: the value of `_hrank_session` or the signed-in browser's full Cookie header value containing it. |
+| DMOJ | `DMOJ_HANDLE`: username from the URL of the DMOJ account whose submissions you want to archive. | `DMOJ_TOKEN`: generate an API token in [Edit Profile](https://dmoj.ca/edit/profile/) and save the value without a `Bearer` prefix. Alternatively set `DMOJ_COOKIE` to the signed-in Cookie header value containing `sessionid`. A token takes precedence. |
 
-See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1.0.1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. All three handle variables are required by this configuration; add `LEETCODE_HANDLE` before the first run if it is not already set. Never paste credentials into the configuration, workflow, or logs.
+See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. Add `LEETCODE_HANDLE` before the first run if it is not already set. The DMOJ step is skipped when `DMOJ_HANDLE` is unset. Never paste credentials into the configuration, workflow, or logs.
 
 ## First run
 
 1. Open **Actions → Competitive Programming Sync → Run workflow** and leave **Preview without committing** checked.
-2. Inspect the **Competitive Programming Sync** step for the expected judge paths and any authentication or source warnings. A successful run with zero matching submissions does not establish that every credential worked; there may be nothing new to import.
+2. Inspect the relevant judge step (for DMOJ, **Archive DMOJ submissions**) for the expected paths and any authentication or source warnings. A successful run with zero matching submissions does not establish that every credential worked; there may be nothing new to import.
 3. Run again with preview unchecked to enable writes for that run. The workflow also runs daily at **00:20 UTC** on the default branch (without preview). The built-in Actions token needs `contents: write` and must be allowed to push to the selected branch.
 
 ## Existing files and checkpoints
