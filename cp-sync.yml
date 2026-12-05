@@ -1,5 +1,8 @@
 author_name: RealThanhNguyxnn
 author_email: 274720769+RealThanhNguyxn@users.noreply.github.com
+migrate_layout: true
+migration_statement_limit: 25
+migration_refresh_from: 6b361a1985d9c967dcac06ef35d0c6354a22d8f4
 
 defaults:
   max_submissions: 150
@@ -13,8 +16,8 @@ judges:
     write_statement: true
   codeforces:
     handle_env: CF_HANDLE
-    mode: all-accepted
+    mode: best
   hackerrank:
     handle_env: HR_USERNAME
-    mode: all-accepted
+    mode: best
     contests: [projecteuler]
