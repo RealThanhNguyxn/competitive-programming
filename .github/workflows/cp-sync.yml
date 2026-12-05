@@ -60,3 +60,11 @@ jobs:
         env:
           CSES_HANDLE: ${{ vars.CSES_HANDLE }}
           CSES_COOKIE: ${{ secrets.CSES_COOKIE }}
+      - name: Archive SPOJ submissions
+        if: ${{ vars.SPOJ_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-spoj.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          spoj-handle: ${{ vars.SPOJ_HANDLE }}
+          spoj-cookie: ${{ secrets.SPOJ_COOKIE }}
