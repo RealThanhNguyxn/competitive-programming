@@ -1,6 +1,21 @@
 {
   "archives": {
     "[\"atcoder\", \"https://atcoder.jp\", \"thanhnguyxn\", \"best\"]": {
+      "[\"abc487_a\"]": {
+        "id": "81322891",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/abc487-a-inch/solution.cpp",
+        "problem_id": "abc487-a",
+        "rank": [
+          -1,
+          -1.0,
+          -1e+100,
+          1796479920.0,
+          81322891,
+          "81322891"
+        ],
+        "submitted_at": "2026-12-05T14:12:00+00:00"
+      },
       "[\"arc232_a\"]": {
         "id": "80093127",
         "judge": "atcoder",
