@@ -17547,6 +17547,17 @@
           "488165013"
         ],
         "submitted_at": "2026-12-05T03:51:08+00:00"
+      },
+      "488167112": {
+        "id": "488167112",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/nlp-similarity-scores/488167112.cpp",
+        "rank": [
+          1796446676.0,
+          488167112,
+          "488167112"
+        ],
+        "submitted_at": "2026-12-05T04:57:56+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
