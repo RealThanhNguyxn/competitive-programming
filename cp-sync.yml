@@ -1,3 +1,6 @@
+author_name: RealThanhNguyxnn
+author_email: 274720769+RealThanhNguyxn@users.noreply.github.com
+
 defaults:
   max_submissions: 150
 
@@ -7,7 +10,6 @@ judges:
     mode: latest-per-language
     legacy_commit_prefix: '[LeetCode Archive Sync]'
     path_template: platforms/leetcode/{problem_index}-{problem_slug}/solution.{ext}
-    commit_message: '[cp-sync: LeetCode] {problem_name} (submission {submission_id})'
     write_statement: true
   codeforces:
     handle_env: CF_HANDLE
