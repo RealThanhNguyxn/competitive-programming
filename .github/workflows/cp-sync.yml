@@ -86,3 +86,12 @@ jobs:
         env:
           TIMUS_HANDLE: ${{ vars.TIMUS_HANDLE }}
           TIMUS_PASSWORD: ${{ secrets.TIMUS_PASSWORD }}
+      - name: Archive DMOJ submissions
+        if: ${{ vars.DMOJ_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-dmoj.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          dmoj-handle: ${{ vars.DMOJ_HANDLE }}
+          dmoj-token: ${{ secrets.DMOJ_TOKEN }}
+          dmoj-cookie: ${{ secrets.DMOJ_COOKIE }}

@@ -1,0 +1,9 @@
+author_name: RealThanhNguyxnn
+author_email: 274720769+RealThanhNguyxn@users.noreply.github.com
+fail_on_judge_error: true
+statement_image_limit: 0
+
+judges:
+  dmoj:
+    mode: best
+    max_submissions: 1
