@@ -8,8 +8,23 @@ This repository follows the [Competitive Programming Sync action](https://github
 | Codeforces | `CF_HANDLE`: the handle from the Codeforces profile. | `CF_API_KEY` and `CF_API_SECRET`: obtain both from [API settings](https://codeforces.com/settings/api) for the account being archived. |
 | HackerRank | `HR_USERNAME`: the community username, not the display name. | `HR_COOKIE`: the value of `_hrank_session` or the signed-in browser's full Cookie header value containing it. |
 | DMOJ | `DMOJ_HANDLE`: username from the URL of the DMOJ account whose submissions you want to archive. | `DMOJ_TOKEN`: generate an API token in [Edit Profile](https://dmoj.ca/edit/profile/) and save the value without a `Bearer` prefix. Alternatively set `DMOJ_COOKIE` to the signed-in Cookie header value containing `sessionid`. A token takes precedence. |
+| CodeChef | `CODECHEF_HANDLE`: the username in the submitting account's `https://www.codechef.com/users/<username>` URL. | `CODECHEF_COOKIE`: the full signed-in Cookie request header value from `www.codechef.com`. |
 
-See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. Add `LEETCODE_HANDLE` before the first run if it is not already set. The DMOJ step is skipped when `DMOJ_HANDLE` is unset. Never paste credentials into the configuration, workflow, or logs.
+See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. Never paste credentials into the configuration, workflow, or logs.
+
+### DMOJ
+
+Set `DMOJ_HANDLE` to enable **Archive DMOJ submissions** in the daily workflow. Preview first with **Preview without committing** checked and the migration and VNOJ verification inputs unchecked. Only run with writes enabled once the preview shows the expected DMOJ path.
+
+If the hosted runner reports a Cloudflare challenge on DMOJ source, the preview cannot verify the source or statement and has not validated the token. The existing `CP_SYNC_SELF_HOSTED` option (runner label `cp-sync`) currently routes SPOJ and VNOJ only; enabling it does not move DMOJ.
+
+### CodeChef
+
+1. Set the Actions variable `CODECHEF_HANDLE` to enable the CodeChef step in the daily workflow.
+2. Sign in to that same CodeChef account and open one of its accepted submissions. In browser DevTools, reload the page and select the request to `www.codechef.com` under **Network**. Under **Headers → Request Headers**, copy only the full value of `Cookie` (all semicolon-separated `name=value` pairs) into the Actions secret `CODECHEF_COOKIE`. Do not include the `Cookie:` prefix or copy a response's `Set-Cookie` header. No password, API key, or separate cookie name is required.
+3. To preview CodeChef, use the [existing daily workflow](../.github/workflows/cp-sync.yml) on `main` with **Preview without committing** checked, **Also run the existing archive layout and image backfill** unchecked, and the VNOJ verification option unchecked. Check **Archive CodeChef submissions** for candidate and source counts. Once the preview shows a submission it would archive, run again with preview unchecked and keep the other options unchecked.
+
+The [CodeChef configuration](../cp-sync-codechef.yml) archives one best accepted solution per problem, plus the statement and its images when available. CodeChef may expose only part of the account's history in Recent Activity.
 
 ## First run
 

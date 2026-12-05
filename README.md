@@ -1,6 +1,6 @@
 # Competitive Programming Archive
 
-Solutions from LeetCode, Codeforces, HackerRank, and other configured judges are synchronized by [Competitive Programming Sync](https://github.com/marketplace/actions/competitive-programming-sync). The workflow runs at **00:20 UTC** and can also be run manually from the **Actions** tab.
+Solutions are synchronized by [Competitive Programming Sync](https://github.com/marketplace/actions/competitive-programming-sync). The workflow runs at **00:20 UTC** and can also be run manually from the **Actions** tab.
 
 ## Archive layout
 
@@ -10,6 +10,7 @@ Solutions from LeetCode, Codeforces, HackerRank, and other configured judges are
 | Codeforces | `platforms/codeforces/contests/<contest-id>-<slug>/<index>-<slug>/<submission-id>.<ext>` | All Accepted submissions with accessible code. |
 | HackerRank | `platforms/hackerrank/<contest>/<challenge>/<submission-id>.<ext>` | All Accepted submissions with accessible code from Practice and ProjectEuler. |
 | DMOJ | `platforms/dmoj/<problem-code>-<slug>/solution.<ext>` | Best Accepted submission per problem, with a Markdown statement. |
+| CodeChef | `platforms/codechef/<problem-code>-<slug>/solution.<ext>` | Best Accepted submission with accessible code for each problem. |
 
 Each saved submission gets its own commit with the original submission date for both the author and committer. The workflow adds a problem `README.md` when available and never replaces one that is already present.
 
@@ -17,4 +18,4 @@ Keep `.cp-sync/state.json` when deleting a solution. Submissions recorded there 
 
 ## Configuration
 
-See [synchronization setup](docs/SYNC_SETUP.md) for the repository variables and secrets, steps to preview a run, and how the workflow avoids importing previously archived work. The workflow is in [`.github/workflows/cp-sync.yml`](.github/workflows/cp-sync.yml); its archive settings are in [`cp-sync.yml`](cp-sync.yml).
+See [synchronization setup](docs/SYNC_SETUP.md) for the repository variables and secrets, steps to preview a run, and how the workflow avoids importing previously archived work. The workflow is in [`.github/workflows/cp-sync.yml`](.github/workflows/cp-sync.yml); base settings are in [`cp-sync.yml`](cp-sync.yml), and DMOJ and CodeChef use [`cp-sync-dmoj.yml`](cp-sync-dmoj.yml) and [`cp-sync-codechef.yml`](cp-sync-codechef.yml), respectively.
