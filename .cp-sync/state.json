@@ -17910,6 +17910,17 @@
           "488171434"
         ],
         "submitted_at": "2026-12-05T06:52:09+00:00"
+      },
+      "488171497": {
+        "id": "488171497",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/standard-deviation-puzzles-1/488171497.txt",
+        "rank": [
+          1796453604.0,
+          488171497,
+          "488171497"
+        ],
+        "submitted_at": "2026-12-05T06:53:24+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
