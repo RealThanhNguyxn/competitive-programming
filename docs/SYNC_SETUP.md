@@ -36,6 +36,28 @@ The CodeChef-only preview can run independently of other judges. Write runs use 
 2. Inspect the relevant judge step (for DMOJ, **Archive DMOJ submissions**) for the expected paths and any authentication or source warnings. A successful run with zero matching submissions does not establish that every credential worked; there may be nothing new to import.
 3. Run again with preview unchecked to enable writes for that run. The workflow also runs daily at **00:20 UTC** on the default branch (without preview). The built-in Actions token needs `contents: write` and must be allowed to push to the selected branch.
 
+## One-time Windows import for SPOJ and VNOJ
+
+Use this option to archive existing submissions without setting up a daily job or adding repository secrets. Install Python 3.11 or later with the `py` launcher and Git for Windows, and configure your Git author name and email. In PowerShell, download the script from the stable `v1` tag. Replace `<vnoj-username>` with your VNOJ profile username before running the command:
+
+```powershell
+Invoke-WebRequest 'https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-sync/v1/scripts/import-once.ps1' -OutFile import-once.ps1
+powershell -ExecutionPolicy Bypass -File .\import-once.ps1 `
+  -Archive RealThanhNguyxn/competitive-programming `
+  -SpojHandle thanhnguyxn `
+  -VnojHandle <vnoj-username>
+```
+
+The script works in a local clone. It signs in through dedicated local browser profiles, shows a dry-run preview, and asks before creating commits and before publishing. It pushes only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and uses authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, it prints a link to open one manually. Review the changes and checks before merging. Append `-NoPush` to keep the commits local, or omit either judge's handle argument to import only the other judge. If the preview reports a Cloudflare challenge or HTTP 403, stop automated import for that judge and archive its submissions manually through the official site.
+
+## Optional daily runner for SPOJ and VNOJ
+
+The [daily workflow](../.github/workflows/cp-sync.yml) can run these two judges on a self-hosted runner. This is separate from the one-time import. Leave the judge handle variables unset if you do not want recurring sync for either judge; with a handle set, the default route is GitHub-hosted.
+
+For self-hosted scheduling, register an isolated runner with the `cp-sync` label, then set `CP_SYNC_SELF_HOSTED=true` in the archive's repository variables. Configure the handle and secret for each judge you want to enable: `SPOJ_HANDLE` / `SPOJ_COOKIE` or `VNOJ_HANDLE` / `VNOJ_COOKIE`. The self-hosted job waits for the hosted job and replaces its SPOJ/VNOJ steps, so they do not run twice. The current workflow uses these credentials; the upstream [`browser_profile` option](https://github.com/ThanhNguyxnOrg/cp-sync/blob/main/docs/judges.md#optional-browser-profile-for-spoj-and-vnoj-local-or-self-hosted) is opt-in and is not configured in the daily job.
+
+Dispatch **Competitive Programming Sync** with **Preview without committing** checked and both **Also run the existing archive layout and image backfill** and **Verify the VNOJ session username without writing** unchecked. Check for a `Would archive platforms/<judge>/...` line in the self-hosted job before enabling writes. Do not run untrusted workflows on a self-hosted runner for this public repository. If the runner is offline, unset `CP_SYNC_SELF_HOSTED` to avoid queuing that job; if the judge still returns a challenge or HTTP 403, disable recurring sync for that judge and archive manually.
+
 ## Existing files and checkpoints
 
 - LeetCode retains the existing problem folder and solution filename format. The last older `[LeetCode Archive Sync]` commit is the migration checkpoint for tracked solution files. A newer submission may update that file without rewriting history. Full checkout history is required to find the checkpoint.
