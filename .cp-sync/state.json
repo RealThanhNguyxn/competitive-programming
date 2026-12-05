@@ -17624,6 +17624,17 @@
           "488168589"
         ],
         "submitted_at": "2026-12-05T05:40:48+00:00"
+      },
+      "488168669": {
+        "id": "488168669",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dip-image-segmentation-1/488168669.txt",
+        "rank": [
+          1796449385.0,
+          488168669,
+          "488168669"
+        ],
+        "submitted_at": "2026-12-05T05:43:05+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
