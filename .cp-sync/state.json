@@ -17789,6 +17789,17 @@
           "488171128"
         ],
         "submitted_at": "2026-12-05T06:45:19+00:00"
+      },
+      "488171154": {
+        "id": "488171154",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/correlation-and-regression-lines-7/488171154.txt",
+        "rank": [
+          1796453153.0,
+          488171154,
+          "488171154"
+        ],
+        "submitted_at": "2026-12-05T06:45:53+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
