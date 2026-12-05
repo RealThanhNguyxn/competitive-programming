@@ -17492,6 +17492,17 @@
           "488162738"
         ],
         "submitted_at": "2026-12-05T01:12:19+00:00"
+      },
+      "488162810": {
+        "id": "488162810",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/nlp-compute-the-perplexity/488162810.cpp",
+        "rank": [
+          1796433583.0,
+          488162810,
+          "488162810"
+        ],
+        "submitted_at": "2026-12-05T01:19:43+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
