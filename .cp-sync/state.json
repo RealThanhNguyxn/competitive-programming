@@ -17668,6 +17668,17 @@
           "488169158"
         ],
         "submitted_at": "2026-12-05T05:56:51+00:00"
+      },
+      "488169181": {
+        "id": "488169181",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dip-morphological-operations-erosion/488169181.txt",
+        "rank": [
+          1796450249.0,
+          488169181,
+          "488169181"
+        ],
+        "submitted_at": "2026-12-05T05:57:29+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
