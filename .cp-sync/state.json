@@ -76,6 +76,21 @@
         ],
         "submitted_at": "2026-12-05T14:17:34+00:00"
       },
+      "[\"abc487_f\"]": {
+        "id": "81323164",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/abc487-f-uninchet/solution.cpp",
+        "problem_id": "abc487-f",
+        "rank": [
+          -1,
+          -67.0,
+          -1e+100,
+          1796480319.0,
+          81323164,
+          "81323164"
+        ],
+        "submitted_at": "2026-12-05T14:18:39+00:00"
+      },
       "[\"arc232_a\"]": {
         "id": "80093127",
         "judge": "atcoder",
