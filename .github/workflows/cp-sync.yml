@@ -135,3 +135,12 @@ jobs:
         env:
           VNOJ_HANDLE: ${{ vars.VNOJ_HANDLE }}
           VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
+      - name: Archive CodeChef submissions
+        if: ${{ vars.CODECHEF_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@v1
+        with:
+          config: cp-sync-codechef.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          CODECHEF_HANDLE: ${{ vars.CODECHEF_HANDLE }}
+          CODECHEF_COOKIE: ${{ secrets.CODECHEF_COOKIE }}
