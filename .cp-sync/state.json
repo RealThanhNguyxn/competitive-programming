@@ -17558,6 +17558,17 @@
           "488167112"
         ],
         "submitted_at": "2026-12-05T04:57:56+00:00"
+      },
+      "488167192": {
+        "id": "488167192",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/nlp-pos-tagging/488167192.txt",
+        "rank": [
+          1796446823.0,
+          488167192,
+          "488167192"
+        ],
+        "submitted_at": "2026-12-05T05:00:23+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
