@@ -48512,10 +48512,11 @@
   },
   "migration": {
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"layout\"]": {
-      "statement": "platforms/codeforces/contests/1866-compfest-15-preliminary-online-mirror-unrated-icpc-rules-teams-preferr/A-ambitious-kid/README.md"
+      "statement": "platforms/codeforces/contests/2215-codeforces-round-1092-unrated-div-1-based-on-thupc-2026-finals/A-interval-mod/README.md"
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"layout\"]": {
-      "statement": "platforms/hackerrank/master/30-queues-stacks/README.md"
+      "statement": "platforms/hackerrank/master/baby-step-giant-step/README.md",
+      "statement_refresh": "platforms/hackerrank/master/zombie-march/README.md"
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"layout\"]": {
       "match": "platforms/leetcode/4220-minimum-operations-to-sort-a-string"

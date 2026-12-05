@@ -2,21 +2,22 @@
 
 [Original problem](https://www.hackerrank.com/challenges/standard-deviation-puzzles-5)
 
-<div class="challenge-body-html"><div class="challenge_problem_statement"><div class="msB challenge_problem_statement_body"><div class="hackdown-content"><style id="MathJax_SVG_styles">.MathJax_SVG_Display {text-align: center; margin: 1em 0em; position: relative; display: block!important; text-indent: 0; max-width: none; max-height: none; min-width: 0; min-height: 0; width: 100%}
-.MathJax_SVG .MJX-monospace {font-family: monospace}
-.MathJax_SVG .MJX-sans-serif {font-family: sans-serif}
-.MathJax_SVG {display: inline; font-style: normal; font-weight: normal; line-height: normal; font-size: 100%; font-size-adjust: none; text-indent: 0; text-align: left; text-transform: none; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; direction: ltr; max-width: none; max-height: none; min-width: 0; min-height: 0; border: 0; padding: 0; margin: 0}
-.MathJax_SVG * {transition: none; -webkit-transition: none; -moz-transition: none; -ms-transition: none; -o-transition: none}
-.mjx-svg-href {fill: blue; stroke: blue}
-</style><svg style="display: none;"><defs id="MathJax_SVG_glyphs"></defs></svg><p>If 10 points were added to each of the 500 scores in a sample having a mean of 45 and standard deviation of 10, the new value of the standard deviation for the sample would be: <span class="MathJax_SVG" id="MathJax-Element-1-Frame" style="font-size: 100%; display: inline-block;"><svg focusable="false" height="2.176ex" role="img" style="vertical-align: -0.338ex;" viewbox="0 -791.3 645.5 936.9" width="1.499ex" xmlns:xlink="http://www.w3.org/1999/xlink"><g fill="currentColor" stroke="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)"><path d="M308 24Q367 24 416 76T466 197Q466 260 414 284Q308 311 278 321T236 341Q176 383 176 462Q176 523 208 573T273 648Q302 673 343 688T407 704H418H425Q521 704 564 640Q565 640 577 653T603 682T623 704Q624 704 627 704T632 705Q645 705 645 698T617 577T585 459T569 456Q549 456 549 465Q549 471 550 475Q550 478 551 494T553 520Q553 554 544 579T526 616T501 641Q465 662 419 662Q362 662 313 616T263 510Q263 480 278 458T319 427Q323 425 389 408T456 390Q490 379 522 342T554 242Q554 216 546 186Q541 164 528 137T492 78T426 18T332 -20Q320 -22 298 -22Q199 -22 144 33L134 44L106 13Q83 -14 78 -18T65 -22Q52 -22 52 -14Q52 -11 110 221Q112 227 130 227H143Q149 221 149 216Q149 214 148 207T144 186T142 153Q144 114 160 87T203 47T255 29T308 24Z" stroke-width="1"></path></g></svg></span>.</p>
-<p>In the answer box, enter the value of <span class="MathJax_SVG" id="MathJax-Element-2-Frame" style="font-size: 100%; display: inline-block;"><svg focusable="false" height="2.176ex" role="img" style="vertical-align: -0.338ex;" viewbox="0 -791.3 645.5 936.9" width="1.499ex" xmlns:xlink="http://www.w3.org/1999/xlink"><g fill="currentColor" stroke="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)"><path d="M308 24Q367 24 416 76T466 197Q466 260 414 284Q308 311 278 321T236 341Q176 383 176 462Q176 523 208 573T273 648Q302 673 343 688T407 704H418H425Q521 704 564 640Q565 640 577 653T603 682T623 704Q624 704 627 704T632 705Q645 705 645 698T617 577T585 459T569 456Q549 456 549 465Q549 471 550 475Q550 478 551 494T553 520Q553 554 544 579T526 616T501 641Q465 662 419 662Q362 662 313 616T263 510Q263 480 278 458T319 427Q323 425 389 408T456 390Q490 379 522 342T554 242Q554 216 546 186Q541 164 528 137T492 78T426 18T332 -20Q320 -22 298 -22Q199 -22 144 33L134 44L106 13Q83 -14 78 -18T65 -22Q52 -22 52 -14Q52 -11 110 221Q112 227 130 227H143Q149 221 149 216Q149 214 148 207T144 186T142 153Q144 114 160 87T203 47T255 29T308 24Z" stroke-width="1"></path></g></svg></span>, correct to one place of decimal.</p>
-<p><strong>Submission Modes and Output Format</strong> <br/>
-You may either solve the problem on pen-and-paper and submit the final answer in the text box, or you may submit an R or Python program to accomplish the above task. Your output should be a floating point/decimal number, correct to 1 place of decimal. </p>
-<ol>
-<li><p>In the text box below, enter a floating point/decimal number, correct to 1 place of decimal. </p></li>
-<li><p>Alternatively, you may submit an <strong>R</strong> program, which uses the above parameters (hard-coded) and computes the answer.</p></li>
-</ol>
-<p>Your answer should resemble something like:</p>
-<pre><code>9.1
-</code></pre>
-<p>(This is <strong>NOT</strong> the answer, just a demonstration of what the answering format should resemble).  </p></div></div></div></div>
+- **Difficulty:** Easy
+
+If 10 points were added to each of the 500 scores in a sample having a mean of 45 and standard deviation of 10, the new value of the standard deviation for the sample would be: $S$.
+
+In the answer box, enter the value of $S$, correct to one place of decimal.
+
+**Submission Modes and Output Format**   
+You may either solve the problem on pen-and-paper and submit the final answer in the text box, or you may submit an R or Python program to accomplish the above task. Your output should be a floating point/decimal number, correct to 1 place of decimal.
+
+1. In the text box below, enter a floating point/decimal number, correct to 1 place of decimal.
+2. Alternatively, you may submit an **R** program, which uses the above parameters (hard-coded) and computes the answer.
+
+Your answer should resemble something like:
+
+```
+9.1
+```
+
+(This is **NOT** the answer, just a demonstration of what the answering format should resemble).
