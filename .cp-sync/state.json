@@ -46,6 +46,21 @@
         ],
         "submitted_at": "2026-12-05T14:13:38+00:00"
       },
+      "[\"abc487_d\"]": {
+        "id": "81323034",
+        "judge": "atcoder",
+        "path": "platforms/atcoder/abc487-d-two-stamps/solution.py",
+        "problem_id": "abc487-d",
+        "rank": [
+          -1,
+          -233.0,
+          -1e+100,
+          1796480109.0,
+          81323034,
+          "81323034"
+        ],
+        "submitted_at": "2026-12-05T14:15:09+00:00"
+      },
       "[\"arc232_a\"]": {
         "id": "80093127",
         "judge": "atcoder",
