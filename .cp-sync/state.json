@@ -17503,6 +17503,17 @@
           "488162810"
         ],
         "submitted_at": "2026-12-05T01:19:43+00:00"
+      },
+      "488163160": {
+        "id": "488163160",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/basic-probability-puzzles-5/488163160.txt",
+        "rank": [
+          1796435505.0,
+          488163160,
+          "488163160"
+        ],
+        "submitted_at": "2026-12-05T01:51:45+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
