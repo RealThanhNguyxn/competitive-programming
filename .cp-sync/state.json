@@ -12076,6 +12076,21 @@
           "8024156"
         ],
         "submitted_at": "2026-12-05T16:13:22+00:00"
+      },
+      "[\"aac1p1\"]": {
+        "id": "8024157",
+        "judge": "dmoj",
+        "path": "platforms/dmoj/aac1p1-an-animal-contest-1-p1-alpaca-shapes/solution.cpp",
+        "problem_id": "aac1p1",
+        "rank": [
+          -1,
+          -0.07949375199999999,
+          -3788.0,
+          1796487252.0,
+          8024157,
+          "8024157"
+        ],
+        "submitted_at": "2026-12-05T16:14:12+00:00"
       }
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"all-accepted\"]": {
