@@ -17525,6 +17525,17 @@
           "488164687"
         ],
         "submitted_at": "2026-12-05T03:39:42+00:00"
+      },
+      "488164961": {
+        "id": "488164961",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/nlp-compute-the-cross-entropy/488164961.cpp",
+        "rank": [
+          1796442543.0,
+          488164961,
+          "488164961"
+        ],
+        "submitted_at": "2026-12-05T03:49:03+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
