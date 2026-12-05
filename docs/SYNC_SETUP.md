@@ -27,10 +27,10 @@ The [CodeChef configuration](../cp-sync-codechef.yml) archives one best accepted
 
 ## One-time Windows import for SPOJ and VNOJ
 
-Use this option to archive existing submissions without setting up a daily job or adding repository secrets. Install Python 3.11 or later with the `py` launcher and Git for Windows, and configure your Git author name and email. In PowerShell, download the pinned script revision that publishes via pull request. Replace `<vnoj-username>` with your VNOJ profile username before running the command:
+Use this option to archive existing submissions without setting up a daily job or adding repository secrets. Install Python 3.11 or later with the `py` launcher and Git for Windows, and configure your Git author name and email. In PowerShell, download the script from the stable `v1` tag. Replace `<vnoj-username>` with your VNOJ profile username before running the command:
 
 ```powershell
-Invoke-WebRequest 'https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-sync/9ae8204f61af069a804c1c2e8b0c1c7972eb129a/scripts/import-once.ps1' -OutFile import-once.ps1
+Invoke-WebRequest 'https://raw.githubusercontent.com/ThanhNguyxnOrg/cp-sync/v1/scripts/import-once.ps1' -OutFile import-once.ps1
 powershell -ExecutionPolicy Bypass -File .\import-once.ps1 `
   -Archive RealThanhNguyxn/competitive-programming `
   -SpojHandle thanhnguyxn `
