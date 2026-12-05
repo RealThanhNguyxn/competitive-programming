@@ -11997,6 +11997,21 @@
           "19525774"
         ],
         "submitted_at": "2026-12-05T14:56:27+00:00"
+      },
+      "[\"3216\"]": {
+        "id": "19525795",
+        "judge": "cses",
+        "path": "platforms/cses/3216-bouncing-ball-cycle/solution.cpp",
+        "problem_id": "3216",
+        "rank": [
+          -1,
+          -1e+100,
+          -1e+100,
+          1796482724.0,
+          19525795,
+          "19525795"
+        ],
+        "submitted_at": "2026-12-05T14:58:44+00:00"
       }
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"all-accepted\"]": {
