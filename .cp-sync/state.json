@@ -17965,6 +17965,17 @@
           "488171615"
         ],
         "submitted_at": "2026-12-05T06:55:56+00:00"
+      },
+      "488171645": {
+        "id": "488171645",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/dip-morphological-operations-dilation-with-an-irregular-structuring-element/488171645.txt",
+        "rank": [
+          1796453802.0,
+          488171645,
+          "488171645"
+        ],
+        "submitted_at": "2026-12-05T06:56:42+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
