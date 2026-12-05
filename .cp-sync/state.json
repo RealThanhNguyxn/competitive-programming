@@ -17613,6 +17613,17 @@
           "488168169"
         ],
         "submitted_at": "2026-12-05T05:30:20+00:00"
+      },
+      "488168589": {
+        "id": "488168589",
+        "judge": "hackerrank",
+        "path": "platforms/hackerrank/master/basic-probability-puzzles-10/488168589.txt",
+        "rank": [
+          1796449248.0,
+          488168589,
+          "488168589"
+        ],
+        "submitted_at": "2026-12-05T05:40:48+00:00"
       }
     },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"latest-per-language\"]": {
@@ -17894,6 +17905,10 @@
       "[\"master\", \"488162294\"]": {
         "reason": "custom assessment",
         "recheck_after": 1799051451
+      },
+      "[\"master\", \"488168520\"]": {
+        "reason": "custom assessment",
+        "recheck_after": 1799051584
       }
     }
   },
