@@ -43611,6 +43611,21 @@
       }
     },
     "[\"kattis\", \"https://open.kattis.com\", \"thanhnguyxn\", \"best\"]": {
+      "[\"randomproblem\"]": {
+        "id": "20980268",
+        "judge": "kattis",
+        "path": "platforms/kattis/randomproblem-a-random-problem/solution.cpp",
+        "problem_id": "randomproblem",
+        "rank": [
+          -1,
+          -1.63,
+          -1e+100,
+          1796530965.0,
+          20980268,
+          "20980268"
+        ],
+        "submitted_at": "2026-12-06T04:22:45+00:00"
+      },
       "[\"snoproblem\"]": {
         "id": "20978941",
         "judge": "kattis",
