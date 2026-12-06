@@ -82,7 +82,13 @@ The scripts offer a browser menu when they detect installed Chrome or Edge in an
 
 To opt DMOJ in, pass one of the browser or CDP flags explicitly in addition to the DMOJ handle. A browser picked from the menu applies only to SPOJ and VNOJ. When prompted, sign in at [DMOJ](https://dmoj.ca/accounts/login/) in the dedicated profile or the browser you started. The importer still uses your DMOJ API token. Use an importer and cp-sync version that both support DMOJ browser mode.
 
-Both scripts work in a local clone, preview access, and ask before creating commits and publishing. They push only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and use authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, they print a link to open it yourself. Use `-NoPush` (PowerShell) or `--no-push` (Bash) to keep the commits local. If the preview reports a Cloudflare challenge or HTTP 403, stop automated import for that judge and archive its submissions manually through the official site.
+Both scripts work in a local clone, preview access, and ask before creating commits and publishing. They push only a `cp-sync/import-<yyyyMMdd-HHmmss>` branch and use authenticated GitHub CLI (`gh`) to open a pull request into `main`; otherwise, they print a link to open it yourself. Use `-NoPush` (PowerShell) or `--no-push` (Bash) to keep the commits local.
+
+### Manual archiving for blocked judges
+
+Even in a signed-in local browser, the importer can encounter a Cloudflare challenge or HTTP 403 on SPOJ history or DMOJ source pages. If your importer supports interactive verification, it waits briefly in the visible cp-sync tab. If prompted, complete the check yourself in that tab, then press Enter in the terminal. The importer does not solve challenges, and it defers work if the site still denies access. On DMOJ, listing submissions through the API does not guarantee access to source downloads.
+
+If you can view your own submission on the judge's official site, copy it to `platforms/<judge>/<problem-folder>/solution.<ext>` on a new branch. Add a `README.md` with the title and official problem link, plus the statement if you can include it. Open a pull request into `main`; do not push directly to `main`.
 
 ## Optional daily runner for SPOJ and VNOJ
 
