@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/01/16/untitled.png" style="width: 365px; height: 370px;" />
+<img alt="" src="images/6ebb2d143ff2415cd27776f6ac1f65a3e01dc10dde5974ce7e505d99c4090ddb.png" style="width: 365px; height: 370px;" />
 <pre>
 <strong>Input:</strong> jobDifficulty = [6,5,4,3,2,1], d = 2
 <strong>Output:</strong> 7

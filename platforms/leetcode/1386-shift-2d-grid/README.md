@@ -12,14 +12,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/11/05/e1.png" style="width: 400px; height: 178px;" />
+<img alt="" src="images/224c8d49f35e02cd6750bfda02c7b634806ef221911874adf28b245627c32e57.png" style="width: 400px; height: 178px;" />
 <pre>
 <strong>Input:</strong> <code>grid</code> = [[1,2,3],[4,5,6],[7,8,9]], k = 1
 <strong>Output:</strong> [[9,1,2],[3,4,5],[6,7,8]]
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/11/05/e2.png" style="width: 400px; height: 166px;" />
+<img alt="" src="images/b773f4a5bd3fba4ed237bd4f392f09caf10898300f1b0830649cc98fbc83eff5.png" style="width: 400px; height: 166px;" />
 <pre>
 <strong>Input:</strong> <code>grid</code> = [[3,8,1,9],[19,7,2,5],[4,6,11,10],[12,0,21,13]], k = 4
 <strong>Output:</strong> [[12,0,21,13],[3,8,1,9],[19,7,2,5],[4,6,11,10]]

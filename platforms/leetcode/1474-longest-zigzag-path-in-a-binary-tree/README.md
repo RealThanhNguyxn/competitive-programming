@@ -15,7 +15,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/01/22/sample_1_1702.png" style="width: 221px; height: 383px;" />
+<img alt="" src="images/9c2ea57595d8fc35a75f171908da28a0818967e17c5f99a5e5788db8a80a4f94.png" style="width: 221px; height: 383px;" />
 <pre>
 <strong>Input:</strong> root = [1,null,1,1,1,null,null,1,1,null,1,null,null,null,1]
 <strong>Output:</strong> 3
@@ -23,7 +23,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/01/22/sample_2_1702.png" style="width: 157px; height: 329px;" />
+<img alt="" src="images/05df31fb103922277ffce23902949dd595a5105f34a3db5ec1802c9dd9fa1eed.png" style="width: 157px; height: 329px;" />
 <pre>
 <strong>Input:</strong> root = [1,1,1,null,1,null,null,1,1,null,1]
 <strong>Output:</strong> 4

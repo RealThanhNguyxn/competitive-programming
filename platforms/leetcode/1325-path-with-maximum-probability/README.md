@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2019/09/20/1558_ex1.png" style="width: 187px; height: 186px;" /></strong></p>
+<p><strong><img alt="" src="images/5ff74bfce48be1d34443074d91e632de7076c538606eda899cb0891b01a8ed88.png" style="width: 187px; height: 186px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 3, edges = [[0,1],[1,2],[0,2]], succProb = [0.5,0.5,0.2], start = 0, end = 2
@@ -17,7 +17,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2019/09/20/1558_ex2.png" style="width: 189px; height: 186px;" /></strong></p>
+<p><strong><img alt="" src="images/79ef1150410af67ca924a0759a278a7f5947820595549cd9da9ee2ef520edf33.png" style="width: 189px; height: 186px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 3, edges = [[0,1],[1,2],[0,2]], succProb = [0.5,0.5,0.3], start = 0, end = 2
@@ -26,7 +26,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2019/09/20/1558_ex3.png" style="width: 215px; height: 191px;" /></strong></p>
+<p><strong><img alt="" src="images/f4a2b677972f0751eaf7342403385cb9d7991e9a16558cc63c6babc02b93daee.png" style="width: 215px; height: 191px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 3, edges = [[0,1]], succProb = [0.5], start = 0, end = 2

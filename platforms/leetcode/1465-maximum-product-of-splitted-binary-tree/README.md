@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/01/21/sample_1_1699.png" style="width: 500px; height: 167px;" />
+<img alt="" src="images/0fdcbaf5ffe427ec84fa683e63c93cf1d2085dc57b093b15e50856d67ea9b00e.png" style="width: 500px; height: 167px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4,5,6]
 <strong>Output:</strong> 110
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/01/21/sample_2_1699.png" style="width: 500px; height: 211px;" />
+<img alt="" src="images/539e5273b6609b5c295ce64b0413354ac2753c916e65e66c45fa3f4bd15a0928.png" style="width: 500px; height: 211px;" />
 <pre>
 <strong>Input:</strong> root = [1,null,2,3,4,null,null,5,6]
 <strong>Output:</strong> 90

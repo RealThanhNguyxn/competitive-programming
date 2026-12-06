@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/23/problem1334example1.png" style="width: 300px; height: 224px;" /></p>
+<p><img alt="" src="images/41b0680431b64c38aa24018ab5049fec0670529a6573be3b244a71a4334be7f1.png" style="width: 300px; height: 224px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[0,1,3],[1,2,1],[1,3,4],[2,3,1]], distanceThreshold = 4
@@ -23,7 +23,7 @@ Cities 0 and 3 have 2 neighboring cities at a distanceThreshold = 4, but we have
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/23/problem1334example0.png" style="width: 300px; height: 224px;" /></p>
+<p><img alt="" src="images/76e09310163e77f2d5066de2705543d273d23c0821f688dd3eedcf9255ce9089.png" style="width: 300px; height: 224px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 5, edges = [[0,1,2],[0,4,8],[1,2,3],[1,4,2],[2,3,1],[3,4,1]], distanceThreshold = 2

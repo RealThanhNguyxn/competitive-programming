@@ -1,4 +1,4 @@
-<img height="172" src="https://assets.leetcode.com/uploads/2026/06/04/image.png" width="284" />
+<img height="172" src="images/9d8ee39d76b806a0bef16336d01b38072f1a0356c8928b16a17901af1e9cbddc.png" width="284" />
 <p>You have a keyboard layout as shown above in the <strong>X-Y</strong> plane, where each English uppercase letter is located at some coordinate.</p>
 
 <ul>

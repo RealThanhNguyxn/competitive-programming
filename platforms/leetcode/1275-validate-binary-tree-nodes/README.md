@@ -6,21 +6,21 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/08/23/1503_ex1.png" style="width: 195px; height: 287px;" />
+<img alt="" src="images/30230b79121fdd88c5e5b6104cc7bfc459e4fe2287df3014aa47c13944da4d78.png" style="width: 195px; height: 287px;" />
 <pre>
 <strong>Input:</strong> n = 4, leftChild = [1,-1,3,-1], rightChild = [2,-1,-1,-1]
 <strong>Output:</strong> true
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/08/23/1503_ex2.png" style="width: 183px; height: 272px;" />
+<img alt="" src="images/17ac207ab040a73be087bb8ecf5f5e920b85470c175c50cdd9e7da4045fbc94e.png" style="width: 183px; height: 272px;" />
 <pre>
 <strong>Input:</strong> n = 4, leftChild = [1,-1,3,-1], rightChild = [2,3,-1,-1]
 <strong>Output:</strong> false
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/08/23/1503_ex3.png" style="width: 82px; height: 174px;" />
+<img alt="" src="images/8ad1eda563f10764adac32048408e51e0d3e853d3e1c0ddb15626174091eb61d.png" style="width: 82px; height: 174px;" />
 <pre>
 <strong>Input:</strong> n = 2, leftChild = [1,0], rightChild = [-1,-1]
 <strong>Output:</strong> false

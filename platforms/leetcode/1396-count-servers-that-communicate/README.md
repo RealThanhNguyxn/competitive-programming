@@ -5,7 +5,7 @@ Return the number of servers&nbsp;that communicate with any other server.</p>
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/11/14/untitled-diagram-6.jpg" style="width: 202px; height: 203px;" /></p>
+<p><img alt="" src="images/9abba6d1c1c94f1b591d0af1d196cbfc6656d8e40874a521fbb72ef261ea1889.jpg" style="width: 202px; height: 203px;" /></p>
 
 <pre>
 <strong>Input:</strong> grid = [[1,0],[0,1]]
@@ -14,7 +14,7 @@ Return the number of servers&nbsp;that communicate with any other server.</p>
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2019/11/13/untitled-diagram-4.jpg" style="width: 203px; height: 203px;" /></strong></p>
+<p><strong><img alt="" src="images/24de51e1c665693e65249e621ddf812a347dff7a30736fd778c413a5d93da3be.jpg" style="width: 203px; height: 203px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> grid = [[1,0],[1,1]]
@@ -24,7 +24,7 @@ Return the number of servers&nbsp;that communicate with any other server.</p>
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/11/14/untitled-diagram-1-3.jpg" style="width: 443px; height: 443px;" /></p>
+<p><img alt="" src="images/be37be5adea50776b34ccb6bf3f5797d6ed91d64797c604df06159357c59588b.jpg" style="width: 443px; height: 443px;" /></p>
 
 <pre>
 <strong>Input:</strong> grid = [[1,1,0,0],[0,0,1,0],[0,0,1,0],[0,0,0,1]]

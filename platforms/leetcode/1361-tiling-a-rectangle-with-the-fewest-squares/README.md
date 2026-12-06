@@ -3,7 +3,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/10/17/sample_11_1592.png" style="width: 154px; height: 106px;" /></p>
+<p><img alt="" src="images/5e69a789a1b31d1efeb285889404c1ac01f8330cb0bac150ba3580c329ab2bbb.png" style="width: 154px; height: 106px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 2, m = 3
@@ -14,7 +14,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/10/17/sample_22_1592.png" style="width: 224px; height: 126px;" /></p>
+<p><img alt="" src="images/7e8f25267f92ff39721067c29b8aa84c43ae350505683f269e4b3c16b8766877.png" style="width: 224px; height: 126px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 5, m = 8
@@ -23,7 +23,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/10/17/sample_33_1592.png" style="width: 224px; height: 189px;" /></p>
+<p><img alt="" src="images/beb32a1e1caa51860a25cb845917803db082822b66945bb5125af7eabbc43588.png" style="width: 224px; height: 189px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 11, m = 13

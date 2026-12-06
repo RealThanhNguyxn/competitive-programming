@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/08/28/1528_ex1.png" style="width: 396px; height: 262px;" />
+<img alt="" src="images/fd021820a65db39c25595182e1637602be8f9f450b4107c4f994da9c83bd4862.png" style="width: 396px; height: 262px;" />
 <pre>
 <strong>Input</strong>
 [&quot;TreeAncestor&quot;, &quot;getKthAncestor&quot;, &quot;getKthAncestor&quot;, &quot;getKthAncestor&quot;]

@@ -4,7 +4,7 @@ Flip operation&nbsp;consists of change&nbsp;<strong>any</strong>&nbsp;single bit
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/01/06/sample_3_1676.png" style="width: 260px; height: 87px;" /></p>
+<p><img alt="" src="images/d3b6e4aca3f4f69c999446d1df7f71ed4b3d51e4fb97a3e87576caf39c7b9012.png" style="width: 260px; height: 87px;" /></p>
 
 <pre>
 <strong>Input:</strong> a = 2, b = 6, c = 5

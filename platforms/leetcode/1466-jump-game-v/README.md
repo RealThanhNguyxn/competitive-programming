@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/01/23/meta-chart.jpeg" style="width: 633px; height: 419px;" />
+<img alt="" src="images/56ca9cf8005581eb84d060635b342f073e5ff25d3def93ac581fc2155729fee9.jpg" style="width: 633px; height: 419px;" />
 <pre>
 <strong>Input:</strong> arr = [6,4,14,6,8,13,9,7,10,6,12], d = 2
 <strong>Output:</strong> 4

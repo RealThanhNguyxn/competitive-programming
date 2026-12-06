@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/12/05/graph-1.png" style="width: 426px; height: 108px;" />
+<img alt="" src="images/41f76f8e5a10bfbca217fa53efd1dc188d42cbe4a47ff7c6e099bd233e2b234e.png" style="width: 426px; height: 108px;" />
 <pre>
 <strong>Input:</strong> head = [1,0,1]
 <strong>Output:</strong> 5

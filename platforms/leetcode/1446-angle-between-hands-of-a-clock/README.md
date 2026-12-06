@@ -4,21 +4,21 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/12/26/sample_1_1673.png" style="width: 300px; height: 296px;" />
+<img alt="" src="images/56ade5af7c4fd669d24014ca52f5c66ae4c8e31ed6c45d97fe0afae8c46a84fd.png" style="width: 300px; height: 296px;" />
 <pre>
 <strong>Input:</strong> hour = 12, minutes = 30
 <strong>Output:</strong> 165
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/12/26/sample_2_1673.png" style="width: 300px; height: 301px;" />
+<img alt="" src="images/7827c3e36f340e60c3fb9f30be6af254354eba3a81234763b253596a8fb76279.png" style="width: 300px; height: 301px;" />
 <pre>
 <strong>Input:</strong> hour = 3, minutes = 30
 <strong>Output:</strong> 75
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/12/26/sample_3_1673.png" style="width: 300px; height: 301px;" />
+<img alt="" src="images/e05ecda301f073088bcbe30b06d29783fac3302b28f5793298c8def56ae7a8fb.png" style="width: 300px; height: 301px;" />
 <pre>
 <strong>Input:</strong> hour = 3, minutes = 15
 <strong>Output:</strong> 7.5

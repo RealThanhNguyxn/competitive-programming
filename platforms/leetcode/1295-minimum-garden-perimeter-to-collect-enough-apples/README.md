@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/08/30/1527_example_1_2.png" style="width: 442px; height: 449px;" />
+<img alt="" src="images/a860e9991dc0807faab4dc090df2cefaf50f38c9a0b79c01cba134864a523114.png" style="width: 442px; height: 449px;" />
 <pre>
 <strong>Input:</strong> neededApples = 1
 <strong>Output:</strong> 8

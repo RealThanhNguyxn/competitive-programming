@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2019/10/21/image.jpg" style="width: 420px; height: 299px;" /></strong></p>
+<p><strong><img alt="" src="images/69d1be62f8d017b1cc9ff8ad1a788bc938d0c82198f75f43daaf2d5dc6780499.jpg" style="width: 420px; height: 299px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> cuboids = [[50,45,20],[95,37,53],[45,23,12]]

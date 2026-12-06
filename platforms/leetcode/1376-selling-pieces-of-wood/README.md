@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/27/ex1.png" style="width: 239px; height: 150px;" />
+<img alt="" src="images/f12ba4222b5461312479793887c0864d6d216af1686ef7f6bf837a2bedce4f7d.png" style="width: 239px; height: 150px;" />
 <pre>
 <strong>Input:</strong> m = 3, n = 5, prices = [[1,4,2],[2,2,7],[2,1,3]]
 <strong>Output:</strong> 19
@@ -21,7 +21,7 @@ It can be shown that 19 is the maximum amount of money that can be earned.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/27/ex2new.png" style="width: 250px; height: 175px;" />
+<img alt="" src="images/e3804e19fc868faa892b1ef89ced042dc1e318767dd79f0555cfb9eac5116658.png" style="width: 250px; height: 175px;" />
 <pre>
 <strong>Input:</strong> m = 4, n = 6, prices = [[3,2,10],[1,4,2],[4,1,3]]
 <strong>Output:</strong> 32

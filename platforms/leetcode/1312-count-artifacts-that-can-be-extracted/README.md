@@ -19,7 +19,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/09/16/untitled-diagram.jpg" style="width: 216px; height: 216px;" />
+<img alt="" src="images/4f74436647bdc5d2d86a01c5296bec8818eb86b76e5c844522746f3a5a452dbb.jpg" style="width: 216px; height: 216px;" />
 <pre>
 <strong>Input:</strong> n = 2, artifacts = [[0,0,0,0],[0,1,1,1]], dig = [[0,0],[0,1]]
 <strong>Output:</strong> 1
@@ -31,7 +31,7 @@ Thus, we return 1.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/09/16/untitled-diagram-1.jpg" style="width: 216px; height: 216px;" />
+<img alt="" src="images/0a55d8eef4df95e11dc948a0f7514b744037c4d7280e7076f855396156ac16e4.jpg" style="width: 216px; height: 216px;" />
 <pre>
 <strong>Input:</strong> n = 2, artifacts = [[0,0,0,0],[0,1,1,1]], dig = [[0,0],[0,1],[1,1]]
 <strong>Output:</strong> 2

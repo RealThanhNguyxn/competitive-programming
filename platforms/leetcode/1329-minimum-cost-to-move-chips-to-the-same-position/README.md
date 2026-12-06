@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/15/chips_e1.jpg" style="width: 750px; height: 217px;" />
+<img alt="" src="images/40719d3d3c4d579abdaeef54ca5c68cb34c472abfd03736b1d838437c02acefb.jpg" style="width: 750px; height: 217px;" />
 <pre>
 <strong>Input:</strong> position = [1,2,3]
 <strong>Output:</strong> 1
@@ -21,7 +21,7 @@ Total cost is 1.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/15/chip_e2.jpg" style="width: 750px; height: 306px;" />
+<img alt="" src="images/59dbb6406edde2b2898e48c50cbd195c058ae9c8dfb5b4129bece3766fe04a92.jpg" style="width: 750px; height: 306px;" />
 <pre>
 <strong>Input:</strong> position = [2,2,2,3,3]
 <strong>Output:</strong> 2

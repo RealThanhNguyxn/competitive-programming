@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/21/chess1.jpg" style="width: 400px; height: 400px;" />
+<img alt="" src="images/4dbfc1f85874aaf4c64bce8dc98403f568ddaf16f65735948e90b59116bbdf56.jpg" style="width: 400px; height: 400px;" />
 <pre>
 <strong>Input:</strong> queens = [[0,1],[1,0],[4,0],[0,4],[3,3],[2,4]], king = [0,0]
 <strong>Output:</strong> [[0,1],[1,0],[3,3]]
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/21/chess2.jpg" style="width: 400px; height: 400px;" />
+<img alt="" src="images/e8073c7dc0297400f2ce6ea982091eed2ca246c2b80fce564569294a0c86a835.jpg" style="width: 400px; height: 400px;" />
 <pre>
 <strong>Input:</strong> queens = [[0,0],[1,1],[2,2],[3,4],[3,5],[4,4],[4,5]], king = [3,3]
 <strong>Output:</strong> [[2,2],[3,4],[4,4]]

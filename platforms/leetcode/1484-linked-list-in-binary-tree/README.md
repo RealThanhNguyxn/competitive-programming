@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/02/12/sample_1_1720.png" style="width: 220px; height: 280px;" /></strong></p>
+<p><strong><img alt="" src="images/ba41f1e13100745788d859b83b1c43a3834f2ccfce9878f7fc1c7ccea65ef21e.png" style="width: 220px; height: 280px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> head = [4,2,8], root = [1,4,4,null,2,2,null,1,null,6,8,null,null,null,null,1,3]

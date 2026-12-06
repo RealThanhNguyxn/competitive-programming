@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/28/griddrawio-2.png" style="width: 301px; height: 281px;" />
+<img alt="" src="images/3df733c0b3466d074341bcd9d99352b97db699b5d52048acb12e73e6bdcd130e.png" style="width: 301px; height: 281px;" />
 <pre>
 <strong>Input:</strong> grid = [[5,3],[4,0],[2,1]], moveCost = [[9,8],[1,5],[10,12],[18,6],[2,4],[14,3]]
 <strong>Output:</strong> 17

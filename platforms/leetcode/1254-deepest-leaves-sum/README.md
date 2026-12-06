@@ -1,7 +1,7 @@
 Given the <code>root</code> of a binary tree, return <em>the sum of values of its deepest leaves</em>.
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/07/31/1483_ex1.png" style="width: 273px; height: 265px;" />
+<img alt="" src="images/2a6ebad8fa7c26488994643e27776c74fa9586485a65684fb58e85499202822c.png" style="width: 273px; height: 265px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,3,4,5,null,6,7,null,null,null,null,8]
 <strong>Output:</strong> 15

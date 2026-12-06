@@ -6,7 +6,7 @@
 <p><strong class="example">Example 1:</strong></p>
 
 <div class="example-block">
-<p><img alt="" src="https://assets.leetcode.com/uploads/2026/10/27/sample_3_1610.png" style="width: 250px; height: 157px;" /></p>
+<p><img alt="" src="images/da16fb19c85b4f71e09b78da5e8e1836660ed55008e67f2dfcd32c95c0ea1f69.png" style="width: 250px; height: 157px;" /></p>
 
 <p><strong>Input:</strong> <span class="example-io">grid = [[1,1,1,1,1,1,1,0],[1,0,0,0,0,1,1,0],[1,0,1,0,1,1,1,0],[1,0,0,0,0,1,0,1],[1,1,1,1,1,1,1,0]]</span></p>
 
@@ -26,7 +26,7 @@
 <p><strong class="example">Example 2:</strong></p>
 
 <div class="example-block">
-<p><img alt="" src="https://assets.leetcode.com/uploads/2026/10/27/sample_4_1610.png" style="width: 200px; height: 123px;" /></p>
+<p><img alt="" src="images/68c02826d2f801db61454a6027bf03d5fb6640f0f40305e65c51053629c530fd.png" style="width: 200px; height: 123px;" /></p>
 
 <p><strong>Input:</strong> <span class="example-io">grid = [[0,0,1,0,0],[0,1,0,1,0],[0,1,1,1,0]]</span></p>
 

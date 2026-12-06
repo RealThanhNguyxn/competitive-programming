@@ -15,7 +15,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/22/xo1-grid.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/0d9366b0c7611d9d9f62f36f70a0c6d389745d1fe930b38dc6ca0e4cd61b8b04.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> moves = [[0,0],[2,0],[1,1],[2,1],[2,2]]
 <strong>Output:</strong> &quot;A&quot;
@@ -23,7 +23,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/22/xo2-grid.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/7f49df8d7a3d966f1b24b1983b276b620bc1b4f4082f9e501a8af5050c926aac.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> moves = [[0,0],[1,1],[0,1],[0,2],[1,0],[2,0]]
 <strong>Output:</strong> &quot;B&quot;
@@ -31,7 +31,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/22/xo3-grid.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/177cab1737334d9783d391bc23b0e23dd56859b7a04c94d67ee3092b1ecfa8f3.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> moves = [[0,0],[1,1],[2,0],[1,0],[1,2],[2,1],[0,1],[0,2],[2,2]]
 <strong>Output:</strong> &quot;Draw&quot;

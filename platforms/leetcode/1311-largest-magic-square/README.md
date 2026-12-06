@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/29/magicsquare-grid.jpg" style="width: 413px; height: 335px;" />
+<img alt="" src="images/786f23b0238198b75118665b91f8e42af1ea739a111079134087106b51e63ee0.jpg" style="width: 413px; height: 335px;" />
 <pre>
 <strong>Input:</strong> grid = [[7,1,4,5,6],[2,5,1,6,4],[1,5,4,3,2],[1,2,7,3,4]]
 <strong>Output:</strong> 3
@@ -16,7 +16,7 @@ Every row sum, column sum, and diagonal sum of this magic square is equal to 12.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/29/magicsquare2-grid.jpg" style="width: 333px; height: 255px;" />
+<img alt="" src="images/3382cc54aaa59e60016e59006cdc50efd19409d7586df7061504f839c958d1a2.jpg" style="width: 333px; height: 255px;" />
 <pre>
 <strong>Input:</strong> grid = [[5,1,3,1],[9,3,3,1],[1,3,3,8]]
 <strong>Output:</strong> 2

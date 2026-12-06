@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/05/29/queue-plane.jpg" style="width: 600px; height: 247px;" /></p>
+<p><img alt="" src="images/87bd98ba61e80cd72ecdaabeb138d51615b9308df19162ecc67ec7adedc13ca8.jpg" style="width: 600px; height: 247px;" /></p>
 
 <pre>
 <strong>Input:</strong> heights = [10,6,8,5,11,9]

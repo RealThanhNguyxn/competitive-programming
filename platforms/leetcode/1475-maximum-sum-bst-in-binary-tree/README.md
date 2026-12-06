@@ -11,7 +11,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/01/30/sample_1_1709.png" style="width: 320px; height: 250px;" /></p>
+<p><img alt="" src="images/acf3a01aa1bab928c15fbaa94048f6cfbd8f50cf44c32473705b93d89f22def4.png" style="width: 320px; height: 250px;" /></p>
 
 <pre>
 <strong>Input:</strong> root = [1,4,3,2,4,2,5,null,null,null,null,null,null,4,6]
@@ -21,7 +21,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/01/30/sample_2_1709.png" style="width: 134px; height: 180px;" /></p>
+<p><img alt="" src="images/cabdf3ce47c8d387e8a0aac736811e6ae966d3ec7f0382a76b9db79be10f421f.png" style="width: 134px; height: 180px;" /></p>
 
 <pre>
 <strong>Input:</strong> root = [4,3,null,1,2]

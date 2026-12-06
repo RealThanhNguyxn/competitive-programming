@@ -5,7 +5,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2019/10/15/untitled-diagram-2.jpg" style="width: 336px; height: 336px;" /></p>
+<p><img alt="" src="images/7e274a194becd32bfe210e2eab34cff18fffb738e89ded8fd4d817724464f69d.jpg" style="width: 336px; height: 336px;" /></p>
 
 <pre>
 <strong>Input:</strong> coordinates = [[1,2],[2,3],[3,4],[4,5],[5,6],[6,7]]
@@ -14,7 +14,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2019/10/09/untitled-diagram-1.jpg" style="width: 348px; height: 336px;" /></strong></p>
+<p><strong><img alt="" src="images/c0599cdc1059feeeb57d7768186403c8b4554fde1034d6408e4fb51b42c2a521.jpg" style="width: 348px; height: 336px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> coordinates = [[1,1],[2,2],[3,4],[4,5],[5,6],[7,7]]

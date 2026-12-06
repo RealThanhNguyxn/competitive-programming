@@ -21,7 +21,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/11/06/untitled-diagram-4-1.jpg" style="width: 320px; height: 119px;" />
+<img alt="" src="images/06344edab20e12d10b04112db2e63d583333c788403aee3125415b23d60c1007.jpg" style="width: 320px; height: 119px;" />
 <pre>
 <strong>Input</strong>
 [&quot;FindElements&quot;,&quot;find&quot;,&quot;find&quot;]
@@ -34,7 +34,7 @@ findElements.find(1); // return False
 findElements.find(2); // return True </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/11/06/untitled-diagram-4.jpg" style="width: 400px; height: 198px;" />
+<img alt="" src="images/6c42c0731b296d01e28f3f1f0abf2afdba619c804034b1770341e2df84d817c7.jpg" style="width: 400px; height: 198px;" />
 <pre>
 <strong>Input</strong>
 [&quot;FindElements&quot;,&quot;find&quot;,&quot;find&quot;,&quot;find&quot;]
@@ -48,7 +48,7 @@ findElements.find(3); // return True
 findElements.find(5); // return False</pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/11/07/untitled-diagram-4-1-1.jpg" style="width: 306px; height: 274px;" />
+<img alt="" src="images/4a0dca764a75c9d51e605febad93b17173a7e0b695ff9d87927589b4057538de.jpg" style="width: 306px; height: 274px;" />
 <pre>
 <strong>Input</strong>
 [&quot;FindElements&quot;,&quot;find&quot;,&quot;find&quot;,&quot;find&quot;,&quot;find&quot;]

@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2019/11/09/e1.png" style="width: 600px; height: 243px;" />
+<img alt="" src="images/1f066f0e680879a2a2dbb77cead9c0c4277dfa3f7c1247c6e3c93265f4956c53.png" style="width: 600px; height: 243px;" />
 <pre>
 <strong>Input:</strong> piles = [[1,100,3],[7,8,9]], k = 2
 <strong>Output:</strong> 101
