@@ -86,7 +86,7 @@ Both scripts work in a local clone, preview access, and ask before creating comm
 
 ### Manual archiving for blocked judges
 
-Even in a signed-in local browser, the importer can encounter a Cloudflare challenge or HTTP 403 on SPOJ history or DMOJ source pages. On DMOJ, listing submissions through the API does not guarantee that the importer can download the source. If a judge is still blocked, stop automated import for that judge.
+Even in a signed-in local browser, the importer can encounter a Cloudflare challenge or HTTP 403 on SPOJ history or DMOJ source pages. If your importer supports interactive verification, it waits briefly in the visible cp-sync tab. If prompted, complete the check yourself in that tab, then press Enter in the terminal. The importer does not solve challenges, and it defers work if the site still denies access. On DMOJ, listing submissions through the API does not guarantee access to source downloads.
 
 If you can view your own submission on the judge's official site, copy it to `platforms/<judge>/<problem-folder>/solution.<ext>` on a new branch. Add a `README.md` with the title and official problem link, plus the statement if you can include it. Open a pull request into `main`; do not push directly to `main`.
 
