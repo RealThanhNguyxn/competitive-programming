@@ -6,6 +6,8 @@ Solutions are synchronized by [Competitive Programming Sync](https://github.com/
 
 Import existing SPOJ, VNOJ, or DMOJ submissions without setting up recurring sync. The [one-time local import guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/main/docs/judges.md#one-time-local-import) has setup steps and commands for Windows (PowerShell) and macOS/Linux (Bash).
 
+SPOJ history and DMOJ source downloads can still be blocked by Cloudflare during local imports. If you can view your own source on the judge's website, [archive it manually through a pull request](docs/SYNC_SETUP.md#manual-archiving-for-blocked-judges).
+
 ## Archive layout
 
 | Platform | Solution path | What is kept |
