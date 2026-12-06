@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/29/screenshot-2020-12-30-at-40536-pm.png" style="width: 500px; height: 240px;" />
+<img alt="" src="images/de49748cc8fb6673a76237de1d7520ae0b18ac5a817b0b6a14f912749a576d05.png" style="width: 500px; height: 240px;" />
 <pre>
 <strong>Input:</strong> matrix = [[0,0,1],[1,1,1],[1,0,1]]
 <strong>Output:</strong> 4
@@ -13,7 +13,7 @@ The largest submatrix of 1s, in bold, has an area of 4.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/12/29/screenshot-2020-12-30-at-40852-pm.png" style="width: 500px; height: 62px;" />
+<img alt="" src="images/477cb3f6fd1c1ae0ea1ca658cee297b243cba7f397927f294e470aae662b00a5.png" style="width: 500px; height: 62px;" />
 <pre>
 <strong>Input:</strong> matrix = [[1,0,1,0,1]]
 <strong>Output:</strong> 3

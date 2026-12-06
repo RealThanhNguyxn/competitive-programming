@@ -18,7 +18,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/25/ic234-q3-ex1.png" style="width: 500px; height: 244px;" />
+<img alt="" src="images/79c01cccb593b11e3586e16edf1cf97e832542023bafb4f987a34ad217f22c5f.png" style="width: 500px; height: 244px;" />
 <pre>
 <strong>Input:</strong> obstacles = [0,1,2,3,0]
 <strong>Output:</strong> 2 
@@ -27,7 +27,7 @@ Note that the frog can jump over obstacles only when making side jumps (as shown
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/25/ic234-q3-ex2.png" style="width: 500px; height: 196px;" />
+<img alt="" src="images/08cb0d9a102b6ec653d93b8ffd0b069759aa4c6347203e035dfbc05bae1cef8c.png" style="width: 500px; height: 196px;" />
 <pre>
 <strong>Input:</strong> obstacles = [0,1,1,3,3,0]
 <strong>Output:</strong> 0
@@ -35,7 +35,7 @@ Note that the frog can jump over obstacles only when making side jumps (as shown
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/25/ic234-q3-ex3.png" style="width: 500px; height: 196px;" />
+<img alt="" src="images/ea932a3781bcc945b0ebd6b98e734d93f768905933e0faf254e1776caec5c48d.png" style="width: 500px; height: 196px;" />
 <pre>
 <strong>Input:</strong> obstacles = [0,2,1,0,3,0]
 <strong>Output:</strong> 2

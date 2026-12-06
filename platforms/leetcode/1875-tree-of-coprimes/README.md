@@ -11,7 +11,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2021/01/06/untitled-diagram.png" style="width: 191px; height: 281px;" /></strong></p>
+<p><strong><img alt="" src="images/15949044e5b42ef9c5c35ce64dabdbaae777ee9a04e69a4f010896ef7fb5f774.png" style="width: 191px; height: 281px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> nums = [2,3,3,2], edges = [[0,1],[1,2],[1,3]]
@@ -27,7 +27,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/01/06/untitled-diagram1.png" style="width: 441px; height: 291px;" /></p>
+<p><img alt="" src="images/139d8c4998e98533bd4a2f5df1da93751a3373e1e37801ee8d2dadcf33ef2332.png" style="width: 441px; height: 291px;" /></p>
 
 <pre>
 <strong>Input:</strong> nums = [5,6,10,2,3,6,15], edges = [[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]]

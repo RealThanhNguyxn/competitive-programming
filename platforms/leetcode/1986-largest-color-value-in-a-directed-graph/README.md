@@ -9,7 +9,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/04/21/leet1.png" style="width: 400px; height: 182px;" /></p>
+<p><img alt="" src="images/1d0528c6d6c6e6b59214ea047d2dc3186d8d541f7d7e5d14994c73236a8eaefe.png" style="width: 400px; height: 182px;" /></p>
 
 <pre>
 <strong>Input:</strong> colors = &quot;abaca&quot;, edges = [[0,1],[0,2],[2,3],[3,4]]
@@ -19,7 +19,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/04/21/leet2.png" style="width: 85px; height: 85px;" /></p>
+<p><img alt="" src="images/43e777b83b1b18664427b118fac934661362f89f00a7e8b48561f35e55bc8709.png" style="width: 85px; height: 85px;" /></p>
 
 <pre>
 <strong>Input:</strong> colors = &quot;a&quot;, edges = [[0,0]]

@@ -16,7 +16,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/17/image-1.png" style="width: 149px; height: 309px;" />
+<img alt="" src="images/5048ead3234eaf2cd5883551204c099dd24254171c520a3b026d373148dc0a18.png" style="width: 149px; height: 309px;" />
 <pre>
 <strong>Input:</strong> nums = [6,10,3]
 <strong>Output:</strong> 5

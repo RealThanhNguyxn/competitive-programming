@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/01/10/screenshot-2021-01-11-at-60048-pm.png" style="width: 400px; height: 103px;" /></p>
+<p><img alt="" src="images/663b7b24de33dd443338cd0d9135c193d887545ce99f3b180e42bab1969eb68b.png" style="width: 400px; height: 103px;" /></p>
 
 <pre>
 <strong>Input:</strong> events = [[1,2,4],[3,4,3],[2,3,1]], k = 2
@@ -16,7 +16,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/01/10/screenshot-2021-01-11-at-60150-pm.png" style="width: 400px; height: 103px;" /></p>
+<p><img alt="" src="images/de01f4ea1ef34c932fca2d47cb9e039448d6000d86bf62532c5dba7fcbe8d649.png" style="width: 400px; height: 103px;" /></p>
 
 <pre>
 <strong>Input:</strong> events = [[1,2,4],[3,4,3],[2,3,10]], k = 2
@@ -26,7 +26,7 @@ Notice that you cannot attend any other event as they overlap, and that you do <
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2021/01/10/screenshot-2021-01-11-at-60703-pm.png" style="width: 400px; height: 126px;" /></strong></p>
+<p><strong><img alt="" src="images/46ce547bbbc2a73c5cebc83bbf91c768fcfac3b69b036d793532ece8dd04f958.png" style="width: 400px; height: 126px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> events = [[1,1,1],[2,2,2],[3,3,3],[4,4,4]], k = 3

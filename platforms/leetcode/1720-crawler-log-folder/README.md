@@ -17,7 +17,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/09/09/sample_11_1957.png" style="width: 775px; height: 151px;" /></p>
+<p><img alt="" src="images/af793eb4334326b6623bc6c229592839f345b108c8f2fe15a1876ddafb809172.png" style="width: 775px; height: 151px;" /></p>
 
 <pre>
 <strong>Input:</strong> logs = [&quot;d1/&quot;,&quot;d2/&quot;,&quot;../&quot;,&quot;d21/&quot;,&quot;./&quot;]
@@ -27,7 +27,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/09/09/sample_22_1957.png" style="width: 600px; height: 270px;" /></p>
+<p><img alt="" src="images/876fdfd2c348fa9c29c55a906457df7c6bd7433321510b8822b5197b979fa491.png" style="width: 600px; height: 270px;" /></p>
 
 <pre>
 <strong>Input:</strong> logs = [&quot;d1/&quot;,&quot;d2/&quot;,&quot;./&quot;,&quot;d3/&quot;,&quot;../&quot;,&quot;d31/&quot;]

@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/26/trios1.png" style="width: 388px; height: 164px;" />
+<img alt="" src="images/0b84e0a5a566e7e7cf12ceb8b7c2b187c5974885cb3363713d59d07efa27e255.png" style="width: 388px; height: 164px;" />
 <pre>
 <strong>Input:</strong> n = 6, edges = [[1,2],[1,3],[3,2],[4,1],[5,2],[3,6]]
 <strong>Output:</strong> 3
@@ -16,7 +16,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/01/26/trios2.png" style="width: 388px; height: 164px;" />
+<img alt="" src="images/88778146d9cef36b935940ebe80494bf24a67fc2bcebc8ce9ab48b42dcca03ae.png" style="width: 388px; height: 164px;" />
 <pre>
 <strong>Input:</strong> n = 7, edges = [[1,3],[4,1],[4,3],[2,5],[5,6],[6,7],[7,5],[2,6]]
 <strong>Output:</strong> 0

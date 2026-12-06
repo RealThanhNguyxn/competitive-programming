@@ -12,7 +12,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/11/10/q1.gif" style="width: 682px; height: 240px;" /></strong></p>
+<p><strong><img alt="" src="images/8db7e370c43a4076965da9737f977701c5c4c26b38e412d1051f48d9b14c9a7f.gif" style="width: 682px; height: 240px;" /></strong></p>
 
 <pre>
 <strong>Input</strong>

@@ -15,7 +15,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/04/08/rotatingtheboxleetcodewithstones.png" style="width: 300px; height: 150px;" /></p>
+<p><img alt="" src="images/f0ee9e36cc56a2aaa155a5f0349f7505757125f031261dfc3f1e167215e2cc0f.png" style="width: 300px; height: 150px;" /></p>
 
 <pre>
 <strong>Input:</strong> boxGrid = [[&quot;#&quot;,&quot;.&quot;,&quot;#&quot;]]
@@ -26,7 +26,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/04/08/rotatingtheboxleetcode2withstones.png" style="width: 375px; height: 195px;" /></p>
+<p><img alt="" src="images/faf97bf24fc2c5429297947b2fd5b3a4c56296d769a38c9ca04267b5073dede6.png" style="width: 375px; height: 195px;" /></p>
 
 <pre>
 <strong>Input:</strong> boxGrid = [[&quot;#&quot;,&quot;.&quot;,&quot;*&quot;,&quot;.&quot;],
@@ -39,7 +39,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/04/08/rotatingtheboxleetcode3withstone.png" style="width: 400px; height: 218px;" /></p>
+<p><img alt="" src="images/65a7d84006f8c0cc116184a87d67c0a4a843d72fa4759ac71197ee02a843832e.png" style="width: 400px; height: 218px;" /></p>
 
 <pre>
 <strong>Input:</strong> boxGrid = [[&quot;#&quot;,&quot;#&quot;,&quot;*&quot;,&quot;.&quot;,&quot;*&quot;,&quot;.&quot;],

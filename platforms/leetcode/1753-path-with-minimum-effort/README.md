@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/10/04/ex1.png" style="width: 300px; height: 300px;" /></p>
+<p><img alt="" src="images/527f4b0666791d9f73a67503abb88abe783b427f55a318e6ce46134cc3127b45.png" style="width: 300px; height: 300px;" /></p>
 
 <pre>
 <strong>Input:</strong> heights = [[1,2,2],[3,8,2],[5,3,5]]
@@ -18,7 +18,7 @@ This is better than the route of [1,2,2,2,5], where the maximum absolute differe
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/10/04/ex2.png" style="width: 300px; height: 300px;" /></p>
+<p><img alt="" src="images/5fa34f093a605ed0929c181b0748813a4529b22848523772a7dd49ddbd8a0e58.png" style="width: 300px; height: 300px;" /></p>
 
 <pre>
 <strong>Input:</strong> heights = [[1,2,3],[3,8,4],[5,3,5]]
@@ -27,7 +27,7 @@ This is better than the route of [1,2,2,2,5], where the maximum absolute differe
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/10/04/ex3.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/a35bd0b9ce061aace5786128509ad3d0812b1187ebe040ee42ae88b8df733226.png" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> heights = [[1,2,1,1,1],[1,2,1,2,1],[1,2,1,2,1],[1,2,1,2,1],[1,1,1,2,1]]
 <strong>Output:</strong> 0

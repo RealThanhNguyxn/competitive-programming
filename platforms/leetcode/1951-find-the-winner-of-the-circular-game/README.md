@@ -14,7 +14,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/25/ic234-q2-ex11.png" style="width: 500px; height: 345px;" />
+<img alt="" src="images/140f6924e4feedb7722c2c0a9156073ea7c7502703869d8bbac1418990c32003.png" style="width: 500px; height: 345px;" />
 <pre>
 <strong>Input:</strong> n = 5, k = 2
 <strong>Output:</strong> 3

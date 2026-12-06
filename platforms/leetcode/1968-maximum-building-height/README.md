@@ -16,7 +16,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/08/ic236-q4-ex1-1.png" style="width: 400px; height: 253px;" />
+<img alt="" src="images/510f8c2215c09e08728d7acb77c298952839e69dc176a107bfe96767cc763cdd.png" style="width: 400px; height: 253px;" />
 <pre>
 <strong>Input:</strong> n = 5, restrictions = [[2,1],[4,1]]
 <strong>Output:</strong> 2
@@ -24,7 +24,7 @@
 We can build the buildings with heights [0,1,2,1,2], and the tallest building has a height of 2.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/08/ic236-q4-ex2.png" style="width: 500px; height: 269px;" />
+<img alt="" src="images/31b18b44d9a2a6a79b7537e24f6bdb41301951be38d10b11693a53e0b1aa99f2.png" style="width: 500px; height: 269px;" />
 <pre>
 <strong>Input:</strong> n = 6, restrictions = []
 <strong>Output:</strong> 5
@@ -33,7 +33,7 @@ We can build the buildings with heights [0,1,2,3,4,5], and the tallest building 
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/04/08/ic236-q4-ex3.png" style="width: 500px; height: 187px;" />
+<img alt="" src="images/301427e7f440d592f4d30101518ebd0c1569bf75678c0713b861aa6dc8a3cb88.png" style="width: 500px; height: 187px;" />
 <pre>
 <strong>Input:</strong> n = 10, restrictions = [[5,3],[2,5],[7,4],[10,3]]
 <strong>Output:</strong> 5

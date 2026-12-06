@@ -20,7 +20,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2021/01/10/screenshot-2021-01-11-at-82045-am.png" style="width: 220px; height: 219px;" /></strong></p>
+<p><strong><img alt="" src="images/d2ea35c6bc2676ee82071f5b6d431b6131766eda29c4f5b6e1f0e9e547e3a571.png" style="width: 220px; height: 219px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> isWater = [[0,1],[0,0]]
@@ -31,7 +31,7 @@ The blue cell is the water cell, and the green cells are the land cells.
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2021/01/10/screenshot-2021-01-11-at-82050-am.png" style="width: 300px; height: 296px;" /></strong></p>
+<p><strong><img alt="" src="images/2a13180562e21b21cff709940050740121ca193ff1edb1d727a1c8761dc97700.png" style="width: 300px; height: 296px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> isWater = [[0,0,1],[1,0,0],[0,0,0]]

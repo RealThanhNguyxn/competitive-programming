@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/19/points3.png" style="width: 276px; height: 371px;" />​
+<img alt="" src="images/2f5a17ca53f2125c9cb266fdd1d1e92263522c5c159afc1df1f4fbc7d722de44.png" style="width: 276px; height: 371px;" />​
 <pre>
 <strong>Input:</strong> points = [[8,7],[9,9],[7,4],[9,7]]
 <strong>Output:</strong> 1

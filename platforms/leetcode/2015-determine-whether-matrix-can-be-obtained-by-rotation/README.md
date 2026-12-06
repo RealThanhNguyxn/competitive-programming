@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/20/grid3.png" style="width: 301px; height: 121px;" />
+<img alt="" src="images/40c845a4198d69ea18d6df7f2cebe79f08472cdcaae7ad973b6ec10311c12dbc.png" style="width: 301px; height: 121px;" />
 <pre>
 <strong>Input:</strong> mat = [[0,1],[1,0]], target = [[1,0],[0,1]]
 <strong>Output:</strong> true
@@ -10,7 +10,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/20/grid4.png" style="width: 301px; height: 121px;" />
+<img alt="" src="images/2aef299366f2f2dce35773d062a13d86bfdd1b35537aad9362376bf8278a4322.png" style="width: 301px; height: 121px;" />
 <pre>
 <strong>Input:</strong> mat = [[0,1],[1,1]], target = [[1,0],[0,1]]
 <strong>Output:</strong> false
@@ -18,7 +18,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/05/26/grid4.png" style="width: 661px; height: 184px;" />
+<img alt="" src="images/799fefc96ca39070b3098876ced0c8d7ee4d54f691f3644983c8e164fd71f424.png" style="width: 661px; height: 184px;" />
 <pre>
 <strong>Input:</strong> mat = [[0,0,0],[0,1,0],[1,1,1]], target = [[1,1,1],[0,1,0],[0,0,0]]
 <strong>Output:</strong> true

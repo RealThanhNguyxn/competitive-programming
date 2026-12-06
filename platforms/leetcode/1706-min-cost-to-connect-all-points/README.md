@@ -6,12 +6,12 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/26/d.png" style="width: 214px; height: 268px;" />
+<img alt="" src="images/e1301e6e8b978a7dda8a91456de819cff28ab2b189aa954e57c27aa76c3e8c23.png" style="width: 214px; height: 268px;" />
 <pre>
 <strong>Input:</strong> points = [[0,0],[2,2],[3,10],[5,2],[7,0]]
 <strong>Output:</strong> 20
 <strong>Explanation:</strong> 
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/26/c.png" style="width: 214px; height: 268px;" />
+<img alt="" src="images/bd22b0e37fc5253f15cb9e758b21a2237fa0ed4a6cea82946a3820790ab3dcad.png" style="width: 214px; height: 268px;" />
 We can connect the points as shown above to get the minimum cost of 20.
 Notice that there is a unique path between every pair of points.
 </pre>

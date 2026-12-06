@@ -11,7 +11,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/09/21/p1.png" style="width: 161px; height: 181px;" /></strong></p>
+<p><strong><img alt="" src="images/8507701d5fb7f0b455dd949726fee01a336b0ad18c0fe6ba52d47deb5ad0d033.png" style="width: 161px; height: 181px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[1,2],[2,3],[2,4]]

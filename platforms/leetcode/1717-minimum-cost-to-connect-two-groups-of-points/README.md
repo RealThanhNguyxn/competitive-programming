@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/03/ex1.jpg" style="width: 322px; height: 243px;" />
+<img alt="" src="images/f1b23f52cc5ea2b3e8774d4ac7e962593db8de78a07fa6837aba4cc976e0d741.jpg" style="width: 322px; height: 243px;" />
 <pre>
 <strong>Input:</strong> cost = [[15, 96], [36, 2]]
 <strong>Output:</strong> 17
@@ -17,7 +17,7 @@ This results in a total cost of 17.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/03/ex2.jpg" style="width: 322px; height: 403px;" />
+<img alt="" src="images/8abb467a3c7cb7ea0cd7f404302e241e3156ac5f02f942bdad429b5a73498b94.jpg" style="width: 322px; height: 403px;" />
 <pre>
 <strong>Input:</strong> cost = [[1, 3, 5], [4, 1, 1], [1, 5, 3]]
 <strong>Output:</strong> 4

@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/15/sample_1_1966.png" style="width: 362px; height: 229px;" />
+<img alt="" src="images/b17ce9e657bd3f959543123451d55264cf12fd2e6a3db37a5e014b42fdcc2352.png" style="width: 362px; height: 229px;" />
 <pre>
 <strong>Input:</strong> root = [1,10,4,3,null,7,9,12,8,6,null,null,2]
 <strong>Output:</strong> true
@@ -23,7 +23,7 @@ Since levels 0 and 2 are all odd and increasing and levels 1 and 3 are all even 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/15/sample_2_1966.png" style="width: 363px; height: 167px;" />
+<img alt="" src="images/3268a2fd5fd5baea775fba7d15c12c988e5b4bb724524824258fe310cca90ce1.png" style="width: 363px; height: 167px;" />
 <pre>
 <strong>Input:</strong> root = [5,4,2,3,3,7]
 <strong>Output:</strong> false
@@ -35,7 +35,7 @@ Node values in level 2 must be in strictly increasing order, so the tree is not 
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/09/22/sample_1_333_1966.png" style="width: 363px; height: 167px;" />
+<img alt="" src="images/7cd1363d8aba9ef7dd752cf0a37bb9aecbcbd12ac519aa8d33e27af73c5cc82f.png" style="width: 363px; height: 167px;" />
 <pre>
 <strong>Input:</strong> root = [5,9,1,3,5,7]
 <strong>Output:</strong> false

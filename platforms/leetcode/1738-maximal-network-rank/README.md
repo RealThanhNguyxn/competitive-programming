@@ -9,7 +9,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/09/21/ex1.png" style="width: 292px; height: 172px;" /></strong></p>
+<p><strong><img alt="" src="images/e89e0f719a3b7209efd60c4262d67fd00cd3f6512e911e021f6dda612eaddc75.png" style="width: 292px; height: 172px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 4, roads = [[0,1],[0,3],[1,2],[1,3]]
@@ -19,7 +19,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/09/21/ex2.png" style="width: 292px; height: 172px;" /></strong></p>
+<p><strong><img alt="" src="images/b7caaef2f3561c3398e1c2115ce6ba158752bb3ac1b755bbc1fcf85cf5296364.png" style="width: 292px; height: 172px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 5, roads = [[0,1],[0,3],[1,2],[1,3],[2,3],[2,4]]

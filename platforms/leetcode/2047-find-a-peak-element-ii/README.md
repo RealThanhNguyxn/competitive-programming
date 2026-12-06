@@ -9,7 +9,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/06/08/1.png" style="width: 206px; height: 209px;" /></p>
+<p><img alt="" src="images/c4af0cce53f55d96b33b250516bf201bdf2d7e96289f87e43a0176ea91bad98f.png" style="width: 206px; height: 209px;" /></p>
 
 <pre>
 <strong>Input:</strong> mat = [[1,4],[3,2]]
@@ -19,7 +19,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2021/06/07/3.png" style="width: 254px; height: 257px;" /></strong></p>
+<p><strong><img alt="" src="images/8b1c05bf3e7d51803089371390a9f986db4695a8b07c18dbd52e7a35b753f967.png" style="width: 254px; height: 257px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> mat = [[10,20,15],[21,30,14],[7,16,32]]

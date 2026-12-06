@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/23/product1.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/b4220c5f7de39c530572289375bdb489089f806147bf210e560517cb0f247fdb.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> grid = [[-1,-2,-3],[-2,-3,-3],[-3,-3,-2]]
 <strong>Output:</strong> -1
@@ -16,7 +16,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/23/product2.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/c4ca969b39e486551356989f5f56955f62d61a99603594c54626557a17dc28ed.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,-2,1],[1,-2,1],[3,-4,1]]
 <strong>Output:</strong> 8
@@ -24,7 +24,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/23/product3.jpg" style="width: 164px; height: 165px;" />
+<img alt="" src="images/bf69509564a04b81f63f121e8ad4fab4f36cc3d560d7599dc3c164a12b68727c.jpg" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,3],[0,-4]]
 <strong>Output:</strong> 0

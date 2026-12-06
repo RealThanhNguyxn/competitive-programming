@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/25/chrome_2021-03-25_22-34-16.png" style="width: 500px; height: 418px;" />
+<img alt="" src="images/031ee5f84c619a86fca2d1c0bfdd507ec84f8de8a4723476396f8ca4c3f04011.png" style="width: 500px; height: 418px;" />
 <pre>
 <strong>Input:</strong> points = [[1,3],[3,3],[5,3],[2,2]], queries = [[2,3,1],[4,3,1],[1,1,2]]
 <strong>Output:</strong> [3,2,2]
@@ -17,7 +17,7 @@ queries[0] is the green circle, queries[1] is the red circle, and queries[2] is 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/03/25/chrome_2021-03-25_22-42-07.png" style="width: 500px; height: 390px;" />
+<img alt="" src="images/1d70ebd750fe336ea0005e2da8272d5c4ea50205ff623613187f0c78e2a41d09.png" style="width: 500px; height: 390px;" />
 <pre>
 <strong>Input:</strong> points = [[1,1],[2,2],[3,3],[4,4],[5,5]], queries = [[1,2,2],[2,2,2],[4,3,2],[4,3,3]]
 <strong>Output:</strong> [2,3,2,4]

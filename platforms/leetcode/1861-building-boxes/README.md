@@ -10,7 +10,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/01/04/3-boxes.png" style="width: 135px; height: 143px;" /></p>
+<p><img alt="" src="images/96038ef5f261925f3e42e1b8e580d555f4cc5377917529b1f888607a0e96f5c4.png" style="width: 135px; height: 143px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 3
@@ -21,7 +21,7 @@ These boxes are placed in the corner of the room, where the corner is on the lef
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/01/04/4-boxes.png" style="width: 135px; height: 179px;" /></p>
+<p><img alt="" src="images/fd4517efe96349bd9cafce92cd1511fa1f315248e6b2daa4be4aa995071942f1.png" style="width: 135px; height: 179px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 4
@@ -32,7 +32,7 @@ These boxes are placed in the corner of the room, where the corner is on the lef
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2021/01/04/10-boxes.png" style="width: 271px; height: 257px;" /></p>
+<p><img alt="" src="images/3ccce97e7b07d43ede3dfa016a5fef4ffc08b48b46e402e700b37e91570ed0fa.png" style="width: 271px; height: 257px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 10

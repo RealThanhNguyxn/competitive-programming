@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/22/colorthegrid.png" style="width: 200px; height: 50px;" />
+<img alt="" src="images/b6c6babee5095c82a83191af41a198feb418e5820ef8933a439cef67a0c90f74.png" style="width: 200px; height: 50px;" />
 <pre>
 <strong>Input:</strong> m = 1, n = 1
 <strong>Output:</strong> 3

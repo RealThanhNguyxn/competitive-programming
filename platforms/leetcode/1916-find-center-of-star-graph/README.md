@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/02/24/star_graph.png" style="width: 331px; height: 321px;" />
+<img alt="" src="images/834d3a136952e20a8c6dfdbb15bced80e3fc8d1f99dbfc9427e5da482dbf05da.png" style="width: 331px; height: 321px;" />
 <pre>
 <strong>Input:</strong> edges = [[1,2],[2,3],[4,2]]
 <strong>Output:</strong> 2

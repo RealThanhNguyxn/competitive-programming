@@ -26,7 +26,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/18/1.png" style="width: 529px; height: 241px;" />
+<img alt="" src="images/7f77514b9fec9ad73ff629dfc2d7a2e4aa299603b227a4dce483e27b8a5bafa2.png" style="width: 529px; height: 241px;" />
 <pre>
 <strong>Input:</strong> segments = [[1,4,5],[4,7,7],[1,7,9]]
 <strong>Output:</strong> [[1,4,14],[4,7,16]]
@@ -36,7 +36,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/18/2.png" style="width: 532px; height: 219px;" />
+<img alt="" src="images/30085d6c827fe9c3fc95ec38f02fcf0b4fdd5c03700cec8905ece6867e1b01e9.png" style="width: 532px; height: 219px;" />
 <pre>
 <strong>Input:</strong> segments = [[1,7,9],[6,8,15],[8,10,7]]
 <strong>Output:</strong> [[1,6,9],[6,7,24],[7,8,15],[8,10,7]]
@@ -48,7 +48,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/04/c1.png" style="width: 529px; height: 289px;" />
+<img alt="" src="images/57471edb21d5903179b2c7577746f1fac0d2afd50a080e26ab44c2aa778ea770.png" style="width: 529px; height: 289px;" />
 <pre>
 <strong>Input:</strong> segments = [[1,4,5],[1,4,7],[4,7,1],[4,7,11]]
 <strong>Output:</strong> [[1,4,12],[4,7,12]]
