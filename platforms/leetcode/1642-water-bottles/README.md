@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/07/01/sample_1_1875.png" style="width: 500px; height: 245px;" />
+<img alt="" src="images/563cefe1749ed826b0d653c67f3b2db49b7e8082e1c4bafb8e10dca889780e6a.png" style="width: 500px; height: 245px;" />
 <pre>
 <strong>Input:</strong> numBottles = 9, numExchange = 3
 <strong>Output:</strong> 13
@@ -15,7 +15,7 @@ Number of water bottles you can drink: 9 + 3 + 1 = 13.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/07/01/sample_2_1875.png" style="width: 500px; height: 183px;" />
+<img alt="" src="images/a1f07b83f679482f2f9dfa801aba2076f1902f31e9316cdd8a392fb38d100c13.png" style="width: 500px; height: 183px;" />
 <pre>
 <strong>Input:</strong> numBottles = 15, numExchange = 4
 <strong>Output:</strong> 19

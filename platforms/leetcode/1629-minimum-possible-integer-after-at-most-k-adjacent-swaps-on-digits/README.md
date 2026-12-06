@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/17/q4_1.jpg" style="width: 500px; height: 40px;" />
+<img alt="" src="images/9169417c8ea7d522f7a6f1c62af936e95f09a34b76b5417d70bc814389e13e2c.jpg" style="width: 500px; height: 40px;" />
 <pre>
 <strong>Input:</strong> num = &quot;4321&quot;, k = 4
 <strong>Output:</strong> &quot;1342&quot;

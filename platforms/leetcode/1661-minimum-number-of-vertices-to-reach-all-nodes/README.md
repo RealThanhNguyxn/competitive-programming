@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/07/07/untitled22.png" style="width: 231px; height: 181px;" /></p>
+<p><img alt="" src="images/62897ab70d39a44f06ef9f69d8b245e1cccbb8efb73ce8fecc77c02931223d58.png" style="width: 231px; height: 181px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 6, edges = [[0,1],[0,2],[2,5],[3,4],[4,2]]
@@ -16,7 +16,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/07/07/untitled.png" style="width: 201px; height: 201px;" /></p>
+<p><img alt="" src="images/85815f06af00173a13f519304839a9eda0bf89202e3fe806833eab4c3250ba15.png" style="width: 201px; height: 201px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 5, edges = [[0,1],[2,1],[3,1],[1,4],[2,4]]

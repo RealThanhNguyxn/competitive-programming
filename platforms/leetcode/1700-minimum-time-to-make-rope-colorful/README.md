@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/13/ballon1.jpg" style="width: 404px; height: 243px;" />
+<img alt="" src="images/17fe7577b09ba4b37ebd30b024598e85e31febbacd220133e3e25774e82b9de8.jpg" style="width: 404px; height: 243px;" />
 <pre>
 <strong>Input:</strong> colors = &quot;abaac&quot;, neededTime = [1,2,3,4,5]
 <strong>Output:</strong> 3
@@ -15,7 +15,7 @@ Bob can remove the blue balloon at index 2. This takes 3 seconds.
 There are no longer two consecutive balloons of the same color. Total time = 3.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/13/balloon2.jpg" style="width: 244px; height: 243px;" />
+<img alt="" src="images/2788e2dba40f1b1d2f91b552577a06820a4cd3079bea239efd4c76dad01b59e6.jpg" style="width: 244px; height: 243px;" />
 <pre>
 <strong>Input:</strong> colors = &quot;abc&quot;, neededTime = [1,2,3]
 <strong>Output:</strong> 0
@@ -23,7 +23,7 @@ There are no longer two consecutive balloons of the same color. Total time = 3.<
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/13/balloon3.jpg" style="width: 404px; height: 243px;" />
+<img alt="" src="images/675b061a4cc60d4762080e7f22d39ee9d8e2ccf469de374f9b85089581e8387c.jpg" style="width: 404px; height: 243px;" />
 <pre>
 <strong>Input:</strong> colors = &quot;aabaa&quot;, neededTime = [1,2,3,4,1]
 <strong>Output:</strong> 2

@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/04/29/sample_1_1806.png" style="width: 248px; height: 211px;" />
+<img alt="" src="images/377269294f8e363b1803702c3ddea1e8d2759e3bc75d9906710974dbd1acf971.png" style="width: 248px; height: 211px;" />
 <pre>
 <strong>Input:</strong> darts = [[-2,0],[2,0],[0,2],[0,-2]], r = 2
 <strong>Output:</strong> 4
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/04/29/sample_2_1806.png" style="width: 306px; height: 244px;" />
+<img alt="" src="images/eee9070d693ef68c668a7cfee7a52b9ffb19cf1832614ea56cbf0ae1c2cb5d6d.png" style="width: 306px; height: 244px;" />
 <pre>
 <strong>Input:</strong> darts = [[-3,0],[3,0],[2,6],[5,4],[0,9],[7,8]], r = 5
 <strong>Output:</strong> 5

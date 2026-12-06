@@ -1,5 +1,5 @@
 <p>You are given three integers <code>n</code>, <code>m</code> and <code>k</code>. Consider the following algorithm to find the maximum element of an array of positive integers:</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/04/02/e.png" style="width: 424px; height: 372px;" />
+<img alt="" src="images/d24db3e2c6b28aa552e42888187d0e8bceca022d386802e79511e5df93740b06.png" style="width: 424px; height: 372px;" />
 <p>You should build the array arr which has the following properties:</p>
 
 <ul>

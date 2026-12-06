@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/05/07/sample_11_1816.png" style="width: 454px; height: 154px;" />
+<img alt="" src="images/ea4ab9abe0af50976bc904fb1fd6426c6eaa84fbee1b6f1598edf204e07d299a.png" style="width: 454px; height: 154px;" />
 <pre>
 <strong>Input:</strong> houses = [1,4,8,10,20], k = 3
 <strong>Output:</strong> 5
@@ -15,7 +15,7 @@ Minimum total distance from each houses to nearest mailboxes is |3-1| + |4-3| + 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/05/07/sample_2_1816.png" style="width: 433px; height: 154px;" />
+<img alt="" src="images/b781f3cc2f44584113b208e1b7717e189862f3cd443d21ff38eaed7f953985bd.png" style="width: 433px; height: 154px;" />
 <pre>
 <strong>Input:</strong> houses = [2,3,5,12,18], k = 2
 <strong>Output:</strong> 9

@@ -1,4 +1,4 @@
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/02/14/cinema_seats_1.png" style="width: 400px; height: 149px;" /></p>
+<p><img alt="" src="images/19b80bac4b1c94907d426e48a0c6e873b1e6088f9591e802a207438a8890dd5a.png" style="width: 400px; height: 149px;" /></p>
 
 <p>A cinema has <code>n</code> rows of seats, numbered from 1 to <code>n</code>. Each row has 10 seats, numbered from 1 to 10.</p>
 
@@ -19,7 +19,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/02/14/cinema_seats_3.png" style="width: 400px; height: 96px;" /></p>
+<p><img alt="" src="images/8ae8900f0b8586dc7a73e9a400c0cfcbc6f1820184315cfcd8eda827366697f9.png" style="width: 400px; height: 96px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 3, reservedSeats = [[1,2],[1,3],[1,8],[2,6],[3,1],[3,10]]

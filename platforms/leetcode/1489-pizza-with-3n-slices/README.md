@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/18/sample_3_1723.png" style="width: 500px; height: 266px;" />
+<img alt="" src="images/23db46da655e272038f0e8edc7a9cf6aff01ae0d28fe22caa6a1c7b2ede1066f.png" style="width: 500px; height: 266px;" />
 <pre>
 <strong>Input:</strong> slices = [1,2,3,4,5,6]
 <strong>Output:</strong> 10
@@ -19,7 +19,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/18/sample_4_1723.png" style="width: 500px; height: 299px;" />
+<img alt="" src="images/543ecdebc533340d8d338f1362855c3a2a34d97ea6230d25824dcf7de65a70cb.png" style="width: 500px; height: 299px;" />
 <pre>
 <strong>Input:</strong> slices = [8,9,8,6,1,1]
 <strong>Output:</strong> 16

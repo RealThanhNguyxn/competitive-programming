@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/27/ones1-grid.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/5f0b1e9b9466f444eb3d3047311bfa4431e8304dfd0783f3afc5259dbb262738.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> mat = [[1,0,1],[1,1,0],[1,1,0]]
 <strong>Output:</strong> 13
@@ -16,7 +16,7 @@ Total number of rectangles = 6 + 2 + 3 + 1 + 1 = 13.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/27/ones2-grid.jpg" style="width: 324px; height: 245px;" />
+<img alt="" src="images/e05d33d6dd9b8c32524493fe4a01c9ff0c57f6c751db0ad2ad7793103cb1cb01.jpg" style="width: 324px; height: 245px;" />
 <pre>
 <strong>Input:</strong> mat = [[0,1,1,0],[0,1,1,1],[1,1,1,0]]
 <strong>Output:</strong> 24

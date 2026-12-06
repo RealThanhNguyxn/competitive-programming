@@ -5,7 +5,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/04/02/test_sample_1.png" style="width: 263px; height: 156px;" /></strong></p>
+<p><strong><img alt="" src="images/bdc4e704f16486b639dae1d0eb33a98d3d0ca3f5ea5ef44f30968077a58b8e79.png" style="width: 263px; height: 156px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> root = [3,1,4,3,null,1,5]
@@ -18,7 +18,7 @@ Node 3 -&gt; (3,1,3) is the maximum value in the path.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/04/02/test_sample_2.png" style="width: 157px; height: 161px;" /></strong></p>
+<p><strong><img alt="" src="images/ebf8cfd4f8e539b887928c2c71eebf1d66b85695e6a611866ee7264aa4f39739.png" style="width: 157px; height: 161px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> root = [3,3,null,4,2]

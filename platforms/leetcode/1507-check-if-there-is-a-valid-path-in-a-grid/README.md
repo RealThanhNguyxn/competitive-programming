@@ -8,7 +8,7 @@
 	<li><code>5</code> which means a street connecting the left cell and the upper cell.</li>
 	<li><code>6</code> which means a street connecting the right cell and the upper cell.</li>
 </ul>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/03/05/main.png" style="width: 450px; height: 708px;" />
+<img alt="" src="images/0d6f3b52babfa6f0da82e33ff0f5c0d545948675b651e48b6a8c59814d46708f.png" style="width: 450px; height: 708px;" />
 <p>You will initially start at the street of the upper-left cell <code>(0, 0)</code>. A valid path in the grid is a path that starts from the upper left cell <code>(0, 0)</code> and ends at the bottom-right cell <code>(m - 1, n - 1)</code>. <strong>The path should only follow the streets</strong>.</p>
 
 <p><strong>Notice</strong> that you are <strong>not allowed</strong> to change any street.</p>
@@ -17,7 +17,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/03/05/e1.png" style="width: 455px; height: 311px;" />
+<img alt="" src="images/17b5688448e28e1e3f14a8e4e52dc8cf33afe40e2ccad6930af638ad47178a5a.png" style="width: 455px; height: 311px;" />
 <pre>
 <strong>Input:</strong> grid = [[2,4,3],[6,5,2]]
 <strong>Output:</strong> true
@@ -25,7 +25,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/03/05/e2.png" style="width: 455px; height: 293px;" />
+<img alt="" src="images/9513622296720dcb7ef804e992286127715f022f9a3f9bbf3015e210d412cb86.png" style="width: 455px; height: 293px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2,1],[1,2,1]]
 <strong>Output:</strong> false

@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/10/screen-shot-2020-06-10-at-123929-pm.png" style="width: 400px; height: 358px;" />
+<img alt="" src="images/dc99e366d7a8d0013b6f1d8655f3588ac444961de5f4ed57f99348476860194b.png" style="width: 400px; height: 358px;" />
 <pre>
 <strong>Input:</strong> path = &quot;NES&quot;
 <strong>Output:</strong> false 
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/10/screen-shot-2020-06-10-at-123843-pm.png" style="width: 400px; height: 339px;" />
+<img alt="" src="images/bf41b7545b5d4ccc735d5816f574af1249e053b69e47633284c70d0ded8843ed.png" style="width: 400px; height: 339px;" />
 <pre>
 <strong>Input:</strong> path = &quot;NESWW&quot;
 <strong>Output:</strong> true

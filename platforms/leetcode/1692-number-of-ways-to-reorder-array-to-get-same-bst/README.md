@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2026/02/23/1569_ex0.png" style="width: 160px; height: 160px;" />
+<img alt="" src="images/ff3c4f64a6302445c7d0818f9bc53a32899b3148d22900bd7d23a6f946e1248b.png" style="width: 160px; height: 160px;" />
 <pre>
 <strong>Input:</strong> nums = [2,1,3]
 <strong>Output:</strong> 1
@@ -18,7 +18,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2026/02/23/1569_ex.png" style="width: 270px; height: 270px;" />
+<img alt="" src="images/ca1ee7604173a63950f7a16ecdfa9ba1147c786a19b1bfa5f5f72819c4911d92.png" style="width: 270px; height: 270px;" />
 <pre>
 <strong>Input:</strong> nums = [3,4,5,1,2]
 <strong>Output:</strong> 5
@@ -31,7 +31,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2026/02/23/1569_ex2.png" style="width: 205px; height: 205px;" />
+<img alt="" src="images/12a579b2d4c8194967850120621467a1d2f37308e553ca8c33722d947b904de7.png" style="width: 205px; height: 205px;" />
 <pre>
 <strong>Input:</strong> nums = [1,2,3]
 <strong>Output:</strong> 0

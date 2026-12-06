@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/23/special1.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/d2ec2abdc2e47eb4a17347a064057853ad7428c199173dae095fb9602b73123a.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> mat = [[1,0,0],[0,0,1],[1,0,0]]
 <strong>Output:</strong> 1

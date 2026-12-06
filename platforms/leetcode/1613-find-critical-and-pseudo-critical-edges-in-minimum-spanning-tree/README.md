@@ -7,21 +7,21 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/06/04/ex1.png" style="width: 259px; height: 262px;" /></p>
+<p><img alt="" src="images/2aa610829dcc7ffb30730f864e66481bd95342e107bc724b7e63696c47d0a8a3.png" style="width: 259px; height: 262px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 5, edges = [[0,1,1],[1,2,1],[2,3,2],[0,3,2],[0,4,3],[3,4,3],[1,4,6]]
 <strong>Output:</strong> [[0,1],[2,3,4,5]]
 <strong>Explanation:</strong> The figure above describes the graph.
 The following figure shows all the possible MSTs:
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/04/msts.png" style="width: 540px; height: 553px;" />
+<img alt="" src="images/72e94792464d7fd945736d58812e32c58c25e9ced555d949483f6cb2f15b2614.png" style="width: 540px; height: 553px;" />
 Notice that the two edges 0 and 1 appear in all MSTs, therefore they are critical edges, so we return them in the first list of the output.
 The edges 2, 3, 4, and 5 are only part of some MSTs, therefore they are considered pseudo-critical edges. We add them to the second list of the output.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/06/04/ex2.png" style="width: 247px; height: 253px;" /></p>
+<p><img alt="" src="images/43812b1b68694e0a872bc7581cdd46505a3885f135112e78d7666dec10a86e63.png" style="width: 247px; height: 253px;" /></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[0,1,1],[1,2,1],[2,3,1],[0,3,1]]

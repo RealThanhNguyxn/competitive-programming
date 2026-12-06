@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/20/sample_4_1728.png" style="width: 258px; height: 167px;" />
+<img alt="" src="images/58826c840cbf537bf83275eaf85807b92ba2a3c71ab4c2410876c2bcb480fdf7.png" style="width: 258px; height: 167px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">radius = 1, xCenter = 0, yCenter = 0, x1 = 1, y1 = -1, x2 = 3, y2 = 1</span></p>
 
@@ -38,7 +38,7 @@
 </div>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/20/sample_2_1728.png" style="width: 150px; height: 135px;" />
+<img alt="" src="images/b0b09670332a947b6eb41c884e184f21da8f17756b6df9e9bfc8d2478dc596d3.png" style="width: 150px; height: 135px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">radius = 1, xCenter = 0, yCenter = 0, x1 = -1, y1 = 0, x2 = 0, y2 = 1</span></p>
 

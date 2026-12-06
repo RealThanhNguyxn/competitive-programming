@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/08/11/q3v1.jpg" style="width: 562px; height: 195px;" />
+<img alt="" src="images/922567948b91dc0fe9a4fbce95c8f50d64ff77a8674d66c9e212f9730f7a73a5.jpg" style="width: 562px; height: 195px;" />
 <pre>
 <strong>Input:</strong> position = [1,2,3,4,7], m = 3
 <strong>Output:</strong> 3

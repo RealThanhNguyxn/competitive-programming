@@ -17,7 +17,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/13/grid1.png" style="width: 400px; height: 390px;" />
+<img alt="" src="images/4f36e14b441a5ca5bbed604e35fa5fa0c883ca532d144b803e61dd6cdb12c202.png" style="width: 400px; height: 390px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1,1],[2,2,2,2],[1,1,1,1],[2,2,2,2]]
 <strong>Output:</strong> 3
@@ -27,7 +27,7 @@ The total cost = 3.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/13/grid2.png" style="width: 350px; height: 341px;" />
+<img alt="" src="images/8bf8e88419956df295aee6cdf99cbc51ddb2e9cb36515fbe22253056ed78aa84.png" style="width: 350px; height: 341px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,3],[3,2,2],[1,1,4]]
 <strong>Output:</strong> 0
@@ -35,7 +35,7 @@ The total cost = 3.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/13/grid3.png" style="width: 200px; height: 192px;" />
+<img alt="" src="images/95960a195fe515ec1350db725770635bf032b10b43373840df9fff06e30e4ded.png" style="width: 200px; height: 192px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2],[4,3]]
 <strong>Output:</strong> 1

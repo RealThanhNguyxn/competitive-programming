@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/07/09/q1.jpg" style="width: 321px; height: 243px;" />
+<img alt="" src="images/c47bbdc59238f34fa9a5bdb574f7d7dddd1ccf2df5e9bd91f6977db56d691aa4.jpg" style="width: 321px; height: 243px;" />
 <pre>
 <strong>Input:</strong> s = &quot;codeleet&quot;, <code>indices</code> = [4,5,6,7,0,2,1,3]
 <strong>Output:</strong> &quot;leetcode&quot;

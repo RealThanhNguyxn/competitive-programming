@@ -1,4 +1,4 @@
-<p><img alt="" src="https://assets.leetcode.com/uploads/2020/07/09/change.png" style="width: 635px; height: 312px;" /></p>
+<p><img alt="" src="images/8e54ec2ea6b3c6f3d6f58c827cdcade08fe5dc706dc377d3dfeb0d4bc9c97056.png" style="width: 635px; height: 312px;" /></p>
 
 <p>Winston was given the above mysterious function <code>func</code>. He has an integer array <code>arr</code> and an integer <code>target</code> and he wants to find the values <code>l</code> and <code>r</code> that make the value <code>|func(arr, l, r) - target|</code> minimum possible.</p>
 

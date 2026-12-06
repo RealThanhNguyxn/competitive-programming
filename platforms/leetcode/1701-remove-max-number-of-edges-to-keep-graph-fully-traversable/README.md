@@ -13,7 +13,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/08/19/ex1.png" style="width: 179px; height: 191px;" /></strong></p>
+<p><strong><img alt="" src="images/99424cc69f65850f29ffd0098d0df6a56867c38d8341192053289a65f5a9bd02.png" style="width: 179px; height: 191px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[3,1,2],[3,2,3],[1,1,3],[1,2,4],[1,1,2],[2,3,4]]
@@ -23,7 +23,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/08/19/ex2.png" style="width: 178px; height: 190px;" /></strong></p>
+<p><strong><img alt="" src="images/638efa186a26ceb329d0b57d1a83410c25d47a71c21e8c82333124d05a2eee62.png" style="width: 178px; height: 190px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[3,1,2],[3,2,3],[1,1,4],[2,1,4]]
@@ -33,7 +33,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2020/08/19/ex3.png" style="width: 178px; height: 190px;" /></strong></p>
+<p><strong><img alt="" src="images/5ff65615a22f12cf2e432a0da6e91f3ada6286b39445daf64d980057a65265b4.png" style="width: 178px; height: 190px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[3,2,3],[1,1,2],[2,3,4]]

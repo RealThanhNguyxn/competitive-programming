@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/24/land1.jpg" style="width: 500px; height: 169px;" />
+<img alt="" src="images/d58a470a11fcbb797f842ca7354d7e615de903504dca30dc7aa2b6e5441048d4.jpg" style="width: 500px; height: 169px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,1,0],[0,1,1,0],[0,0,0,0]]
 
@@ -18,7 +18,7 @@ Change land grid[1][1] and grid[0][2] to water and get 2 disconnected island.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/24/land2.jpg" style="width: 404px; height: 85px;" />
+<img alt="" src="images/a3d035d976c1281b4249f07cc0103de1b138bc462270351d96eb9876cf3b3c96.jpg" style="width: 404px; height: 85px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1]]
 <strong>Output:</strong> 2

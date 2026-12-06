@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/17/ants.jpg" style="width: 450px; height: 610px;" />
+<img alt="" src="images/9f26ef75b93b7523dd4c42116abb59641f8e16127bb41f7fa620e6aca0dc9188.jpg" style="width: 450px; height: 610px;" />
 <pre>
 <strong>Input:</strong> n = 4, left = [4,3], right = [0,1]
 <strong>Output:</strong> 4
@@ -21,7 +21,7 @@ The last moment when an ant was on the plank is t = 4 seconds. After that, it fa
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/17/ants2.jpg" style="width: 639px; height: 101px;" />
+<img alt="" src="images/84f78ab599408ebb8dcf6d79b0b14c2e0abc54799530a607f6162367e388f434.jpg" style="width: 639px; height: 101px;" />
 <pre>
 <strong>Input:</strong> n = 7, left = [], right = [0,1,2,3,4,5,6,7]
 <strong>Output:</strong> 7
@@ -29,7 +29,7 @@ The last moment when an ant was on the plank is t = 4 seconds. After that, it fa
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/06/17/ants3.jpg" style="width: 639px; height: 100px;" />
+<img alt="" src="images/4dc1ae463584077bc5f5120cb6f87b279b899094e8d8aceb3fb9f6d487c3c652.jpg" style="width: 639px; height: 100px;" />
 <pre>
 <strong>Input:</strong> n = 7, left = [0,1,2,3,4,5,6,7], right = []
 <strong>Output:</strong> 7

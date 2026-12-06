@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/04/15/sample_1_1791.png" style="width: 428px; height: 181px;" />
+<img alt="" src="images/1b501b3dbad610bb99880b9bafbe9774761391247c9ed8d1794589ee4ba67663.png" style="width: 428px; height: 181px;" />
 <pre>
 <strong>Input:</strong> nums = [1,0,0,0,1,0,0,1], k = 2
 <strong>Output:</strong> true
@@ -10,7 +10,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/04/15/sample_2_1791.png" style="width: 320px; height: 173px;" />
+<img alt="" src="images/93acf8b6a190bb9c23192ca1736cef2c2ca2177b63437ec8228eca3fa97c7a31.png" style="width: 320px; height: 173px;" />
 <pre>
 <strong>Input:</strong> nums = [1,0,0,1,0,1], k = 2
 <strong>Output:</strong> false

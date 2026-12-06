@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/21/e1.png" style="width: 544px; height: 426px;" />
+<img alt="" src="images/05adb703297ed2261b630023eab1a95b10d00a36d8eaa30026ebf50670742e32.png" style="width: 544px; height: 426px;" />
 <pre>
 <strong>Input:</strong> tree = [7,4,3,null,null,6,19], target = 3
 <strong>Output:</strong> 3
@@ -16,14 +16,14 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/21/e2.png" style="width: 221px; height: 159px;" />
+<img alt="" src="images/e13f163ed73c22db627ef06bcef209401b93dced1c25a930eeafbb77f2a4d777.png" style="width: 221px; height: 159px;" />
 <pre>
 <strong>Input:</strong> tree = [7], target =  7
 <strong>Output:</strong> 7
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/02/21/e3.png" style="width: 459px; height: 486px;" />
+<img alt="" src="images/337dad7a6502549f910da96023b16c4238ca9f99d39a819856e9cfd22f3d7073.png" style="width: 459px; height: 486px;" />
 <pre>
 <strong>Input:</strong> tree = [8,null,6,null,5,null,4,null,3,null,2,null,1], target = 4
 <strong>Output:</strong> 4

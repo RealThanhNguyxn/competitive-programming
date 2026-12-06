@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/05/22/leetcode_parallel_courses_1.png" style="width: 269px; height: 147px;" />
+<img alt="" src="images/d0c6407c51c9c76387aeb25534c4e6e7b86f9a78349a882ffc031527f3487758.png" style="width: 269px; height: 147px;" />
 <pre>
 <strong>Input:</strong> n = 4, relations = [[2,1],[3,1],[1,4]], k = 2
 <strong>Output:</strong> 3
@@ -17,7 +17,7 @@ In the third semester, you can take course 4.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/05/22/leetcode_parallel_courses_2.png" style="width: 271px; height: 211px;" />
+<img alt="" src="images/6179027d6d23874be64b93b7d52c7f41d3b8b0697ce1f0e0ffcb65678edc9f3b.png" style="width: 271px; height: 211px;" />
 <pre>
 <strong>Input:</strong> n = 5, relations = [[2,1],[3,1],[4,1],[1,5]], k = 2
 <strong>Output:</strong> 4

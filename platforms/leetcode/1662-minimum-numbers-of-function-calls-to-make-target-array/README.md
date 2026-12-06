@@ -1,5 +1,5 @@
 <p>You are given an integer array <code>nums</code>. You have an integer array <code>arr</code> of the same length with all values set to <code>0</code> initially. You also have the following <code>modify</code> function:</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/07/10/sample_2_1887.png" style="width: 573px; height: 294px;" />
+<img alt="" src="images/b86ae660d4e6eb9564fd1b641940d2d2b4dc500b9c4e54ec9882c0b316a70ff7.png" style="width: 573px; height: 294px;" />
 <p>You want to use the modify function to convert <code>arr</code> to <code>nums</code> using the minimum number of calls.</p>
 
 <p>Return <em>the minimum number of function calls to make </em><code>nums</code><em> from </em><code>arr</code>.</p>
