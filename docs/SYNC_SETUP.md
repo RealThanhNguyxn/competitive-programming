@@ -9,7 +9,7 @@ This repository follows the [Competitive Programming Sync action](https://github
 | HackerRank | `HR_USERNAME`: the community username, not the display name. | `HR_COOKIE`: the value of `_hrank_session` or the signed-in browser's full Cookie header value containing it. |
 | DMOJ | `DMOJ_HANDLE`: username from the URL of the DMOJ account whose submissions you want to archive. | `DMOJ_TOKEN`: generate an API token in [Edit Profile](https://dmoj.ca/edit/profile/) and save the value without a `Bearer` prefix. Alternatively set `DMOJ_COOKIE` to the signed-in Cookie header value containing `sessionid`. A token takes precedence. |
 | CodeChef | `CODECHEF_HANDLE`: the username in the submitting account's `https://www.codechef.com/users/<username>` URL. | `CODECHEF_COOKIE`: the full signed-in Cookie request header value from `www.codechef.com`. |
-| Kattis | `KATTIS_HANDLE`: the `username` value from `[user]` in your [Open Kattis `.kattisrc`](https://open.kattis.com/download/kattisrc). | `KATTIS_TOKEN`: the `token` value from the same section and account. No browser cookie or password is needed. |
+| Kattis | `KATTIS_HANDLE`: your Open Kattis username from `/users/<handle>`, not your display name. | `KATTIS_PASSWORD`: your Open Kattis password. Alternatively, set `KATTIS_COOKIE` to the signed-in `KattisSiteCookie` value or the full Cookie request header value. The cookie takes precedence. |
 | Timus (optional) | `TIMUS_HANDLE`: the numeric author ID in `author.aspx?id=...`, not the display name or full Judge ID. | `TIMUS_JUDGE_ID`: the full Judge ID including its two-letter suffix. `TIMUS_PASSWORD`: the password for that Timus account. No browser cookie is needed. |
 
 See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. Never paste credentials into the configuration, workflow, or logs.
@@ -34,9 +34,16 @@ The CodeChef-only preview can run independently of other judges. Write runs use 
 
 ### Kattis
 
-Sign in to Open Kattis before downloading `.kattisrc`. Copy only the values above into Actions **Variables** and **Secrets**; do not upload the whole file. The [daily workflow](../.github/workflows/cp-sync.yml) runs **Archive Kattis submissions** only when `KATTIS_HANDLE` is set. [`cp-sync-kattis.yml`](../cp-sync-kattis.yml) enables best Accepted mode and writes statements when available. A problem folder under `platforms/kattis/` contains `solution.<ext>`, a `README.md` when the statement is available, and any downloaded statement images.
+Set `KATTIS_HANDLE` in Actions **Variables**. In Actions **Secrets**, set one of the following for that account:
 
-To preview Kattis, use the existing **Competitive Programming Sync** workflow with **Preview without committing** checked and **Run only CodeChef** unchecked. In the **Archive Kattis submissions** step, look for `Would archive platforms/kattis/...`. A green run with no such lines does not verify source access; check the step warnings. If login fails, re-download `.kattisrc` and verify both values are from the same account.
+- `KATTIS_PASSWORD`: your Open Kattis password, used with the [email login form](https://open.kattis.com/login/email). This is recommended for scheduled syncs because it does not depend on an expiring browser session.
+- `KATTIS_COOKIE`: sign in to [Open Kattis](https://open.kattis.com/), then copy the `KattisSiteCookie` value from browser DevTools, or copy the full Cookie request header value for `open.kattis.com`. If both secrets are set, the workflow uses the cookie first. Refresh it when the session expires, or remove it to use the password.
+
+The `.kattisrc` token can submit solutions but cannot read submission history. If you used the old setup, remove the `KATTIS_TOKEN` secret.
+
+The [daily workflow](../.github/workflows/cp-sync.yml) runs **Archive Kattis submissions** only when `KATTIS_HANDLE` is set. [`cp-sync-kattis.yml`](../cp-sync-kattis.yml) enables best Accepted mode and writes statements when available. A problem folder under `platforms/kattis/` contains `solution.<ext>`, a `README.md` when the statement is available, and any downloaded statement images.
+
+To preview Kattis, use the existing **Competitive Programming Sync** workflow with **Preview without committing** checked and **Run only CodeChef** unchecked. In the **Archive Kattis submissions** step, look for `Would archive platforms/kattis/...`. A green run with no such lines does not verify source access; check the step warnings. If login fails, verify the username and password belong to the same account, or refresh the cookie.
 
 ## First run
 

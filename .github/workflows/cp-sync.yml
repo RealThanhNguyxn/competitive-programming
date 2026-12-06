@@ -95,7 +95,8 @@ jobs:
           dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         env:
           KATTIS_HANDLE: ${{ vars.KATTIS_HANDLE }}
-          KATTIS_TOKEN: ${{ secrets.KATTIS_TOKEN }}
+          KATTIS_PASSWORD: ${{ secrets.KATTIS_PASSWORD }}
+          KATTIS_COOKIE: ${{ secrets.KATTIS_COOKIE }}
       - name: Archive CSES submissions
         if: ${{ vars.CSES_HANDLE != '' }}
         uses: ThanhNguyxnOrg/cp-sync@v1
