@@ -27,4 +27,4 @@ Keep `.cp-sync/state.json` when deleting a solution. Submissions recorded there 
 ## Configuration
 
 See [synchronization setup](docs/SYNC_SETUP.md) for the repository variables and secrets, steps to preview a run, and how the workflow avoids importing previously archived work. The workflow is in [`.github/workflows/cp-sync.yml`](.github/workflows/cp-sync.yml); base settings are in [`cp-sync.yml`](cp-sync.yml), and DMOJ and CodeChef use [`cp-sync-dmoj.yml`](cp-sync-dmoj.yml) and [`cp-sync-codechef.yml`](cp-sync-codechef.yml), respectively.
-Kattis uses [`cp-sync-kattis.yml`](cp-sync-kattis.yml).
+Kattis uses [`cp-sync-kattis.yml`](cp-sync-kattis.yml). Set `KATTIS_HANDLE` and use the `KATTIS_PASSWORD` secret for email login, or set `KATTIS_COOKIE` to use a signed-in browser session instead. The cookie takes precedence if both are set. The `.kattisrc` token cannot read submission history; see [Kattis setup](docs/SYNC_SETUP.md#kattis).
