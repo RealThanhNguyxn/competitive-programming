@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/19/ex1drawio.png" style="width: 269px; height: 170px;" />
+<img alt="" src="images/8934da163643f341f3bed591a63762662d7f8eb63d486f36ed24096a56689990.png" style="width: 269px; height: 170px;" />
 <pre>
 <strong>Input:</strong> values = [0,32,10,43], edges = [[0,1,10],[1,2,15],[0,3,10]], maxTime = 49
 <strong>Output:</strong> 75
@@ -18,7 +18,7 @@ The nodes visited are 0, 1, and 3, giving a maximal path quality of 0 + 32 + 43 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/19/ex2drawio.png" style="width: 269px; height: 170px;" />
+<img alt="" src="images/2af670f76299700d3d814159e15b5d9de2601382f209b478d3783adaa4f4ed47.png" style="width: 269px; height: 170px;" />
 <pre>
 <strong>Input:</strong> values = [5,10,15,20], edges = [[0,1,10],[1,2,10],[0,3,10]], maxTime = 30
 <strong>Output:</strong> 25
@@ -28,7 +28,7 @@ The nodes visited are 0 and 3, giving a maximal path quality of 5 + 20 = 25.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/19/ex31drawio.png" style="width: 236px; height: 170px;" />
+<img alt="" src="images/e7fbfc1980cba13782f1abf7a39d8e861ba423373529a2a3f8f8cbdd6a1c8196.png" style="width: 236px; height: 170px;" />
 <pre>
 <strong>Input:</strong> values = [1,2,3,4], edges = [[0,1,10],[1,2,11],[2,3,12],[1,3,13]], maxTime = 50
 <strong>Output:</strong> 7

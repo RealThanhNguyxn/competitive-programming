@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="example-1" src="https://assets.leetcode.com/uploads/2021/10/02/ex1.png" style="width: 240px; height: 106px;" />
+<img alt="example-1" src="images/47a45cd4d7e8929a898820f0bb9a524cd23cab10aa37ee74aa7d582147077447.png" style="width: 240px; height: 106px;" />
 <pre>
 <strong>Input:</strong> nums = [3,9,7,3]
 <strong>Output:</strong> 2
@@ -22,7 +22,7 @@ The absolute difference between the sums of the arrays is abs((-36) - (36)) = 72
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="example-3" src="https://assets.leetcode.com/uploads/2021/10/02/ex3.png" style="width: 316px; height: 106px;" />
+<img alt="example-3" src="images/05a1051d1cf41c410abafa6e0c7050764107e21092cba7d9386bda2c14272d9f.png" style="width: 316px; height: 106px;" />
 <pre>
 <strong>Input:</strong> nums = [2,-1,0,4,-2,-9]
 <strong>Output:</strong> 0

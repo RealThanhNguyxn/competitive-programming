@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/11/01/example1.png" style="width: 482px; height: 162px;" />
+<img alt="" src="images/d6085560b6bd687f6b569b645f55088c94d43fc4a4477896b79add622f86a862.png" style="width: 482px; height: 162px;" />
 <pre>
 <strong>Input:</strong> hamsters = &quot;H..H&quot;
 <strong>Output:</strong> 2
@@ -20,7 +20,7 @@ It can be shown that if we place only one food bucket, one of the hamsters will 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/11/01/example2.png" style="width: 602px; height: 162px;" />
+<img alt="" src="images/cdaf91f6dd71c2ebee9c4c65b45d9a439d9158e3aad81e5650767f8f2158b5f4.png" style="width: 602px; height: 162px;" />
 <pre>
 <strong>Input:</strong> hamsters = &quot;.H.H.&quot;
 <strong>Output:</strong> 1
@@ -28,7 +28,7 @@ It can be shown that if we place only one food bucket, one of the hamsters will 
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/11/01/example3.png" style="width: 602px; height: 162px;" />
+<img alt="" src="images/7beb299a2c9b44da96f038ad3a65d6fe2ccbe00d5b6b9fe441c3890d1d607114.png" style="width: 602px; height: 162px;" />
 <pre>
 <strong>Input:</strong> hamsters = &quot;.HHH.&quot;
 <strong>Output:</strong> -1

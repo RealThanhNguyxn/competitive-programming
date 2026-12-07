@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="example-1" src="https://assets.leetcode.com/uploads/2021/08/24/two-palindromic-subsequences.png" style="width: 550px; height: 124px;" />
+<img alt="example-1" src="images/9e3c4d973003406f29a56bab83a261d032be1e43ed4dd81e5cb384c13bc45285.png" style="width: 550px; height: 124px;" />
 <pre>
 <strong>Input:</strong> s = &quot;leetcodecom&quot;
 <strong>Output:</strong> 9

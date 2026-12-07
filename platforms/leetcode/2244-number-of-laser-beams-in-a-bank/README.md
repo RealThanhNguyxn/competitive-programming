@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/24/laser1.jpg" style="width: 400px; height: 368px;" />
+<img alt="" src="images/36d50aca63c4858aa0154ad280523c9b6afbd21a9165206959518df15acf7b7c.jpg" style="width: 400px; height: 368px;" />
 <pre>
 <strong>Input:</strong> bank = [&quot;011001&quot;,&quot;000000&quot;,&quot;010100&quot;,&quot;001000&quot;]
 <strong>Output:</strong> 8
@@ -31,7 +31,7 @@ This is because the 2<sup>nd</sup> row contains security devices, which breaks t
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/24/laser2.jpg" style="width: 244px; height: 325px;" />
+<img alt="" src="images/e9c38d3a53278b38853cd64f7e4bc696ced2745d6cb57c99fc00c21c331ddbc4.jpg" style="width: 244px; height: 325px;" />
 <pre>
 <strong>Input:</strong> bank = [&quot;000&quot;,&quot;111&quot;,&quot;000&quot;]
 <strong>Output:</strong> 0

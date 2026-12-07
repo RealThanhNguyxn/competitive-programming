@@ -20,7 +20,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="example-1" src="https://assets.leetcode.com/uploads/2021/10/09/example-1.png" style="width: 498px; height: 268px;" />
+<img alt="example-1" src="images/73b88a34727cb15ec9a98ce07b18418c58a35914b6481119fb2d919ee73a0a15.png" style="width: 498px; height: 268px;" />
 <pre>
 <strong>Input</strong>
 [&quot;Robot&quot;, &quot;step&quot;, &quot;step&quot;, &quot;getPos&quot;, &quot;getDir&quot;, &quot;step&quot;, &quot;step&quot;, &quot;step&quot;, &quot;getPos&quot;, &quot;getDir&quot;]

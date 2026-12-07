@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<strong><img alt="" src="https://assets.leetcode.com/uploads/2021/10/07/ex1.png" style="width: 392px; height: 232px;" /></strong>
+<strong><img alt="" src="images/2664cca18373af11b71f34cfc08008f3ca7bf8504105c976d5b32d7e43ffb36e.png" style="width: 392px; height: 232px;" /></strong>
 
 <pre>
 <strong>Input:</strong> n = 3, relations = [[1,3],[2,3]], time = [3,2,5]
@@ -25,7 +25,7 @@ Thus, the earliest time we can start course 3 is at month 3, and the total time 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<strong><img alt="" src="https://assets.leetcode.com/uploads/2021/10/07/ex2.png" style="width: 500px; height: 365px;" /></strong>
+<strong><img alt="" src="images/61fe0e99bfd27283b400b80c327f624c980d26d2e7f011fc69142d484cfc9658.png" style="width: 500px; height: 365px;" /></strong>
 
 <pre>
 <strong>Input:</strong> n = 5, relations = [[1,5],[2,5],[3,5],[3,4],[4,5]], time = [1,2,3,4,5]

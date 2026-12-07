@@ -25,7 +25,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/29/untitled.png" style="width: 375px; height: 246px;" />
+<img alt="" src="images/b4a7e67b857cc1b54b70daa026089012052d6b6f3371e246ef45c3d12887e077.png" style="width: 375px; height: 246px;" />
 <pre>
 <strong>Input</strong>
 [&quot;LockingTree&quot;, &quot;lock&quot;, &quot;unlock&quot;, &quot;unlock&quot;, &quot;lock&quot;, &quot;upgrade&quot;, &quot;lock&quot;]

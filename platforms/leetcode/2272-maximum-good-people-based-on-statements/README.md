@@ -19,7 +19,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/01/15/logic1.jpg" style="width: 600px; height: 262px;" />
+<img alt="" src="images/7d0cc0816312a5ab1fa4fcac1cf4699d77d4b66697cff5e85da63c3f030f6439.jpg" style="width: 600px; height: 262px;" />
 <pre>
 <strong>Input:</strong> statements = [[2,1,2],[1,2,2],[2,0,2]]
 <strong>Output:</strong> 2
@@ -47,7 +47,7 @@ Note that there is more than one way to arrive at this conclusion.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/01/15/logic2.jpg" style="width: 600px; height: 262px;" />
+<img alt="" src="images/b9d654a540ee5c1c2c09b142016d86c2faedf859665ce57b38db26f9c0770878.jpg" style="width: 600px; height: 262px;" />
 <pre>
 <strong>Input:</strong> statements = [[2,0],[0,2]]
 <strong>Output:</strong> 1

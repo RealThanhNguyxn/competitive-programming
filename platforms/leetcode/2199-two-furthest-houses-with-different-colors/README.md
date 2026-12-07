@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/31/eg1.png" style="width: 610px; height: 84px;" />
+<img alt="" src="images/3dc9ea8bd3b110967bb8c6ef762b4aed917d814cc069fdd880512833de607c16.png" style="width: 610px; height: 84px;" />
 <pre>
 <strong>Input:</strong> colors = [<u><strong>1</strong></u>,1,1,<strong><u>6</u></strong>,1,1,1]
 <strong>Output:</strong> 3
@@ -17,7 +17,7 @@ Note that houses 3 and 6 can also produce the optimal answer.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/31/eg2.png" style="width: 426px; height: 84px;" />
+<img alt="" src="images/ab6357e81aeb6104688f98f63d76702df8d392d743d032711711519f5b09e4de.png" style="width: 426px; height: 84px;" />
 <pre>
 <strong>Input:</strong> colors = [<u><strong>1</strong></u>,8,3,8,<u><strong>3</strong></u>]
 <strong>Output:</strong> 4

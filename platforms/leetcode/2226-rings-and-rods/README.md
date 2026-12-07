@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/23/ex1final.png" style="width: 258px; height: 130px;" />
+<img alt="" src="images/805fd23db7e0e26a1c8e17652104c128ec434fb485b4e36d7bd8b6e00fa35758.png" style="width: 258px; height: 130px;" />
 <pre>
 <strong>Input:</strong> rings = &quot;B0B6G0R6R0R6G9&quot;
 <strong>Output:</strong> 1
@@ -25,7 +25,7 @@ Thus, the number of rods with all three colors is 1.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/23/ex2final.png" style="width: 266px; height: 130px;" />
+<img alt="" src="images/61d655d898cd1acc4b3afa882b1ddb4361b4e5efb5bd59c279cedd07861b5b85.png" style="width: 266px; height: 130px;" />
 <pre>
 <strong>Input:</strong> rings = &quot;B0R0G0R9R0B0G0&quot;
 <strong>Output:</strong> 1

@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/06/desmos-eg-3.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/9a0366856d2fa33f8cd644e10f73cf6864ee70916ace9b98390f1f6742454179.png" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> bombs = [[2,1,3],[6,1,4]]
 <strong>Output:</strong> 2
@@ -20,7 +20,7 @@ So the maximum bombs that can be detonated is max(1, 2) = 2.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/06/desmos-eg-2.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/dc02f32f2259a33319ca73ac4012ecc49dc80d9d3d2f5141e0223abda0f0e640.png" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> bombs = [[1,1,5],[10,10,5]]
 <strong>Output:</strong> 1
@@ -29,7 +29,7 @@ So the maximum bombs that can be detonated is max(1, 2) = 2.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/07/desmos-eg1.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/9c3bbf4755e459954339560a51bcf34e8328f9cafe42a706d644931b5359d42d.png" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> bombs = [[1,2,3],[2,3,1],[3,4,2],[4,5,3],[5,6,4]]
 <strong>Output:</strong> 5

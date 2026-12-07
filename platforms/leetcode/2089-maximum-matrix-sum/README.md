@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/16/pc79-q2ex1.png" style="width: 401px; height: 81px;" />
+<img alt="" src="images/c12ad1b632fd16fef3e108fe261374946b1e5390ef9bce8461447a772e2a0aa0.png" style="width: 401px; height: 81px;" />
 <pre>
 <strong>Input:</strong> matrix = [[1,-1],[-1,1]]
 <strong>Output:</strong> 4
@@ -20,7 +20,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/16/pc79-q2ex2.png" style="width: 321px; height: 121px;" />
+<img alt="" src="images/cf8e75a8dafb7c9ac3af9742fde2c2ed8caf4a4c9c3764ad26670634d4da0925.png" style="width: 321px; height: 121px;" />
 <pre>
 <strong>Input:</strong> matrix = [[1,2,3],[-1,-2,-3],[1,2,3]]
 <strong>Output:</strong> 16

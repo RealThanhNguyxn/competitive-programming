@@ -23,7 +23,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/16/example1drawio.png" style="width: 200px; height: 151px;" />
+<img alt="" src="images/cc845a314d44d3d705a610f1251bedb170758532f187c326695d72169db764c2.png" style="width: 200px; height: 151px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2,0,1],[1,3,0,1],[0,2,5,1]], pricing = [2,5], start = [0,0], k = 3
 <strong>Output:</strong> [[0,1],[1,1],[2,1]]
@@ -38,7 +38,7 @@ Thus, the 3 highest ranked items in the price range are (0,1), (1,1), and (2,1).
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/16/example2drawio1.png" style="width: 200px; height: 151px;" />
+<img alt="" src="images/105130572eb8c527ec5311b049cb447d555a252644d68308c5c967b5b1023058.png" style="width: 200px; height: 151px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2,0,1],[1,3,3,1],[0,2,5,1]], pricing = [2,3], start = [2,3], k = 2
 <strong>Output:</strong> [[2,1],[1,2]]
@@ -53,7 +53,7 @@ Thus, the 2 highest ranked items in the price range are (2,1) and (1,2).
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/30/example3.png" style="width: 149px; height: 150px;" />
+<img alt="" src="images/5571ce2a6d61c7714e7cb4d431802bea60641d031d39ef508778b433c96857f4.png" style="width: 149px; height: 150px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1],[0,0,1],[2,3,4]], pricing = [2,3], start = [0,0], k = 3
 <strong>Output:</strong> [[2,1],[2,0]]

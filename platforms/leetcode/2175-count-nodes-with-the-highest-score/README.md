@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="example-1" src="https://assets.leetcode.com/uploads/2021/10/03/example-1.png" style="width: 604px; height: 266px;" />
+<img alt="example-1" src="images/870e7b43c10923596bab78aebac896c79c3f4c6a7700eaf1e452e3933771cc80.png" style="width: 604px; height: 266px;" />
 <pre>
 <strong>Input:</strong> parents = [-1,2,0,2,0]
 <strong>Output:</strong> 3
@@ -20,7 +20,7 @@ The highest score is 4, and three nodes (node 1, node 3, and node 4) have the hi
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="example-2" src="https://assets.leetcode.com/uploads/2021/10/03/example-2.png" style="width: 95px; height: 143px;" />
+<img alt="example-2" src="images/763fb18869852e7497d8d3019754ac2f838687cf070011ec6f10e65e69a9f09e.png" style="width: 95px; height: 143px;" />
 <pre>
 <strong>Input:</strong> parents = [-1,2,0]
 <strong>Output:</strong> 2

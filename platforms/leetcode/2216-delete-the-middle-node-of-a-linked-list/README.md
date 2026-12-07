@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/16/eg1drawio.png" style="width: 500px; height: 77px;" />
+<img alt="" src="images/7a82dd7ca239661507cf7bea294b96ddb1e3aca09ed65749c7a9691982ac09bd.png" style="width: 500px; height: 77px;" />
 <pre>
 <strong>Input:</strong> head = [1,3,4,7,1,2,6]
 <strong>Output:</strong> [1,3,4,1,2,6]
@@ -19,7 +19,7 @@ We return the new list after removing this node.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/16/eg2drawio.png" style="width: 250px; height: 43px;" />
+<img alt="" src="images/e252cba60d167d69e44332016f98260759efe2a29491c0f6c17d7827553b413c.png" style="width: 250px; height: 43px;" />
 <pre>
 <strong>Input:</strong> head = [1,2,3,4]
 <strong>Output:</strong> [1,2,4]
@@ -29,7 +29,7 @@ For n = 4, node 2 with value 3 is the middle node, which is marked in red.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/16/eg3drawio.png" style="width: 150px; height: 58px;" />
+<img alt="" src="images/222576397011043d0585a572276611ac8b5fdd09e359cb5fdd59b5e060a89088.png" style="width: 150px; height: 58px;" />
 <pre>
 <strong>Input:</strong> head = [2,1]
 <strong>Output:</strong> [2]

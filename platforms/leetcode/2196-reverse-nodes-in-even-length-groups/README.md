@@ -14,7 +14,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/25/eg1.png" style="width: 699px; height: 124px;" />
+<img alt="" src="images/b4c38bf46c5785a378c9262f3adfdd4db2348729327491e64685d01a28b11703.png" style="width: 699px; height: 124px;" />
 <pre>
 <strong>Input:</strong> head = [5,2,6,3,9,1,7,3,8,4]
 <strong>Output:</strong> [5,6,2,3,9,1,4,8,3,7]
@@ -26,7 +26,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/25/eg2.png" style="width: 284px; height: 114px;" />
+<img alt="" src="images/1ae030fbe16f20d074d4e86b14e37e27a5a57ec70d4bdfa8d68252c99c095486.png" style="width: 284px; height: 114px;" />
 <pre>
 <strong>Input:</strong> head = [1,1,0,6]
 <strong>Output:</strong> [1,0,1,6]
@@ -37,7 +37,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/17/ex3.png" style="width: 348px; height: 114px;" />
+<img alt="" src="images/aa396e7534d3ed2418833f8d04e0737d3d42260326799fb1334585b30e2e3642.png" style="width: 348px; height: 114px;" />
 <pre>
 <strong>Input:</strong> head = [1,1,0,6,5]
 <strong>Output:</strong> [1,0,1,5,6]

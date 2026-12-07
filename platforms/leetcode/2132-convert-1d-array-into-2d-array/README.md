@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img src="https://assets.leetcode.com/uploads/2021/08/26/image-20210826114243-1.png" style="width: 500px; height: 174px;" />
+<img src="images/73d7c1e9aa43bfd8e495039bb4abddbaad28436128df6c8d1b2ecabaff1aaa0b.png" style="width: 500px; height: 174px;" />
 <pre>
 <strong>Input:</strong> original = [1,2,3,4], m = 2, n = 2
 <strong>Output:</strong> [[1,2],[3,4]]

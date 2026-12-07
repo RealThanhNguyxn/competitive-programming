@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/03/eg1drawio.png" style="width: 250px; height: 70px;" />
+<img alt="" src="images/18023a64625224943081f4d96c71709f7cf1fafa2ba3336009d7fb0637997300.png" style="width: 250px; height: 70px;" />
 <pre>
 <strong>Input:</strong> head = [5,4,2,1]
 <strong>Output:</strong> 6
@@ -21,7 +21,7 @@ Thus, the maximum twin sum of the linked list is 6.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/03/eg2drawio.png" style="width: 250px; height: 70px;" />
+<img alt="" src="images/f0b85c3ff90cf6fdaa19c48ad762f458c8e4c8b047a26689374de9b58fa95317.png" style="width: 250px; height: 70px;" />
 <pre>
 <strong>Input:</strong> head = [4,2,2,3]
 <strong>Output:</strong> 7
@@ -33,7 +33,7 @@ Thus, the maximum twin sum of the linked list is max(7, 4) = 7.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/03/eg3drawio.png" style="width: 200px; height: 88px;" />
+<img alt="" src="images/a702dea362804d120b2fd75dbbf5a03a43b7c1ea79d8de6081ef9746d48d836d.png" style="width: 200px; height: 88px;" />
 <pre>
 <strong>Input:</strong> head = [1,100000]
 <strong>Output:</strong> 100001

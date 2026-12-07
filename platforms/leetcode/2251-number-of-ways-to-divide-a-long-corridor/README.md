@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/04/1.png" style="width: 410px; height: 199px;" />
+<img alt="" src="images/4456264b769cbe4341a6b6575e2598b38f739e475fc2292b7a4e5d734eaf57d1.png" style="width: 410px; height: 199px;" />
 <pre>
 <strong>Input:</strong> corridor = &quot;SSPPSPS&quot;
 <strong>Output:</strong> 3
@@ -18,7 +18,7 @@ Note that in each of the ways, <strong>each</strong> section has exactly <strong
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/04/2.png" style="width: 357px; height: 68px;" />
+<img alt="" src="images/81f64f9ede498fc53e64a98ad6530e2c1e4b9b99b365a208749eecc2ec7c0940.png" style="width: 357px; height: 68px;" />
 <pre>
 <strong>Input:</strong> corridor = &quot;PPSPSP&quot;
 <strong>Output:</strong> 1
@@ -27,7 +27,7 @@ Installing any would create some section that does not have exactly two seats.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/12/3.png" style="width: 115px; height: 68px;" />
+<img alt="" src="images/6b903fad8e358de8f66bf1283e6a569274a58c41d4e4d733090f6d9cd67e23ba.png" style="width: 115px; height: 68px;" />
 <pre>
 <strong>Input:</strong> corridor = &quot;S&quot;
 <strong>Output:</strong> 0

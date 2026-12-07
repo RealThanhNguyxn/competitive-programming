@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/c1.png" style="width: 118px; height: 163px;" />
+<img alt="" src="images/b06afe3252741770117ac0bd131861af11776f9d3ca8c7b7d60f69ae41300a4c.png" style="width: 118px; height: 163px;" />
 <pre>
 <strong>Input:</strong> parents = [-1,0,1,1], queries = [[0,2],[3,2],[2,5]]
 <strong>Output:</strong> [2,3,7]
@@ -17,7 +17,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/29/c2.png" style="width: 256px; height: 221px;" />
+<img alt="" src="images/23da76b1a3d6ee65ffd5b64d40fb88e2f1153ab0813de09b06eb9e162b4936a6.png" style="width: 256px; height: 221px;" />
 <pre>
 <strong>Input:</strong> parents = [3,7,-1,2,0,7,0,2], queries = [[4,6],[1,15],[0,5]]
 <strong>Output:</strong> [6,14,7]

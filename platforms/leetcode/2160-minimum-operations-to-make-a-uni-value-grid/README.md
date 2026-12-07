@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/21/gridtxt.png" style="width: 164px; height: 165px;" />
+<img alt="" src="images/d8e5a726b111830e3c42440f04d057bc2dc2d971586b86195d44e2e14a61aabe.png" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> grid = [[2,4],[6,8]], x = 2
 <strong>Output:</strong> 4
@@ -20,7 +20,7 @@ A total of 4 operations were used.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/21/gridtxt-1.png" style="width: 164px; height: 165px;" />
+<img alt="" src="images/18df478eaf71dcb9d67517de53a3ff82f8d571141ce87c58415a677bb9649b87.png" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,5],[2,3]], x = 1
 <strong>Output:</strong> 5
@@ -28,7 +28,7 @@ A total of 4 operations were used.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/21/gridtxt-2.png" style="width: 164px; height: 165px;" />
+<img alt="" src="images/31872718c8178ab33d19ca10e4728d40cb0938183f6e134bfe19a4daa6aa7918.png" style="width: 164px; height: 165px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2],[3,4]], x = 2
 <strong>Output:</strong> -1

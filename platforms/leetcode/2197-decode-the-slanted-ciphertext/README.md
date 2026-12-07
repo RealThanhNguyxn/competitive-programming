@@ -1,15 +1,15 @@
 <p>A string <code>originalText</code> is encoded using a <strong>slanted transposition cipher</strong> to a string <code>encodedText</code> with the help of a matrix having a <strong>fixed number of rows</strong> <code>rows</code>.</p>
 
 <p><code>originalText</code> is placed first in a top-left to bottom-right manner.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/07/exa11.png" style="width: 300px; height: 185px;" />
+<img alt="" src="images/01109b8b13e4cdc6db4771730fe6fe031dd153c1579a2c5f56da887b0ed1c626.png" style="width: 300px; height: 185px;" />
 <p>The blue cells are filled first, followed by the red cells, then the yellow cells, and so on, until we reach the end of <code>originalText</code>. The arrow indicates the order in which the cells are filled. All empty cells are filled with <code>&#39; &#39;</code>. The number of columns is chosen such that the rightmost column will <strong>not be empty</strong> after filling in <code>originalText</code>.</p>
 
 <p><code>encodedText</code> is then formed by appending all characters of the matrix in a row-wise fashion.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/07/exa12.png" style="width: 300px; height: 200px;" />
+<img alt="" src="images/e0f4dead2ffe23f7a8d817c65bac074746b025c3412a13d30dc69bfc24968bc0.png" style="width: 300px; height: 200px;" />
 <p>The characters in the blue cells are appended first to <code>encodedText</code>, then the red cells, and so on, and finally the yellow cells. The arrow indicates the order in which the cells are accessed.</p>
 
 <p>For example, if <code>originalText = &quot;cipher&quot;</code> and <code>rows = 3</code>, then we encode it in the following manner:</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/25/desc2.png" style="width: 281px; height: 211px;" />
+<img alt="" src="images/88a2ccbc75b25c9da8c0ff6cd688843be529d83821ea509f373b28c63d04c00f.png" style="width: 281px; height: 211px;" />
 <p>The blue arrows depict how <code>originalText</code> is placed in the matrix, and the red arrows denote the order in which <code>encodedText</code> is formed. In the above example, <code>encodedText = &quot;ch   ie   pr&quot;</code>.</p>
 
 <p>Given the encoded string <code>encodedText</code> and number of rows <code>rows</code>, return <em>the original string</em> <code>originalText</code>.</p>
@@ -26,7 +26,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/26/exam1.png" style="width: 250px; height: 168px;" />
+<img alt="" src="images/61072c3606ca76701d18d723d33f2b00050664f00bdd0f8a729c812ce7600b2d.png" style="width: 250px; height: 168px;" />
 <pre>
 <strong>Input:</strong> encodedText = &quot;iveo    eed   l te   olc&quot;, rows = 4
 <strong>Output:</strong> &quot;i love leetcode&quot;
@@ -35,7 +35,7 @@ The blue arrows show how we can find originalText from encodedText.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/26/eg2.png" style="width: 300px; height: 51px;" />
+<img alt="" src="images/a410ab3efe6d853917a742e665ff0c6de91172695569d822f753b0cc3311065f.png" style="width: 300px; height: 51px;" />
 <pre>
 <strong>Input:</strong> encodedText = &quot;coding&quot;, rows = 1
 <strong>Output:</strong> &quot;coding&quot;

@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/11/eg-1.png" style="width: 282px; height: 217px;" />
+<img alt="" src="images/b1f32766eddc9502647c775d88d0e6cb70ec99e1091f4158a1ce0fa8c7a71ca5.png" style="width: 282px; height: 217px;" />
 <pre>
 <strong>Input:</strong> startPos = [1, 0], homePos = [2, 3], rowCosts = [5, 4, 3], colCosts = [8, 2, 6, 7]
 <strong>Output:</strong> 18

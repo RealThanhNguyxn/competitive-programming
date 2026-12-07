@@ -24,7 +24,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/30/1.png" style="width: 506px; height: 210px;" />
+<img alt="" src="images/0498dd5aee0e5783d68ad4e6273882492ad4c4c48d2e859a25712a1b2492e239.png" style="width: 506px; height: 210px;" />
 <pre>
 <strong>Input:</strong> startAt = 1, moveCost = 2, pushCost = 1, targetSeconds = 600
 <strong>Output:</strong> 6
@@ -41,7 +41,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/30/2.png" style="width: 505px; height: 73px;" />
+<img alt="" src="images/991ebbc424cd07ebb76c4517a5b38b561f8bceba1242e93881961b952e96768f.png" style="width: 505px; height: 73px;" />
 <pre>
 <strong>Input:</strong> startAt = 0, moveCost = 1, pushCost = 2, targetSeconds = 76
 <strong>Output:</strong> 6

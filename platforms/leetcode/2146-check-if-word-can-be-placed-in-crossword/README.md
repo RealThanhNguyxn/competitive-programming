@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/04/crossword-ex1-1.png" style="width: 478px; height: 180px;" />
+<img alt="" src="images/82e85481992d9a89f49999c3dee6b60125191c67caa460aa89cb98046da23645.png" style="width: 478px; height: 180px;" />
 <pre>
 <strong>Input:</strong> board = [[&quot;#&quot;, &quot; &quot;, &quot;#&quot;], [&quot; &quot;, &quot; &quot;, &quot;#&quot;], [&quot;#&quot;, &quot;c&quot;, &quot; &quot;]], word = &quot;abc&quot;
 <strong>Output:</strong> true
@@ -21,14 +21,14 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/04/crossword-ex2-1.png" style="width: 180px; height: 180px;" />
+<img alt="" src="images/224963e55301c07788835d107277f4d66880572f6c76288aa77a140e292173b6.png" style="width: 180px; height: 180px;" />
 <pre>
 <strong>Input:</strong> board = [[&quot; &quot;, &quot;#&quot;, &quot;a&quot;], [&quot; &quot;, &quot;#&quot;, &quot;c&quot;], [&quot; &quot;, &quot;#&quot;, &quot;a&quot;]], word = &quot;ac&quot;
 <strong>Output:</strong> false
 <strong>Explanation:</strong> It is impossible to place the word because there will always be a space/letter above or below it.</pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/04/crossword-ex3-1.png" style="width: 478px; height: 180px;" />
+<img alt="" src="images/069e91f40257dd470412500b245dae9e2d579cd7f42fca4899100dba910d619c.png" style="width: 478px; height: 180px;" />
 <pre>
 <strong>Input:</strong> board = [[&quot;#&quot;, &quot; &quot;, &quot;#&quot;], [&quot; &quot;, &quot; &quot;, &quot;#&quot;], [&quot;#&quot;, &quot; &quot;, &quot;c&quot;]], word = &quot;ca&quot;
 <strong>Output:</strong> true

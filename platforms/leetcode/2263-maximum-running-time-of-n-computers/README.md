@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/01/06/example1-fit.png" style="width: 762px; height: 150px;" />
+<img alt="" src="images/6eabef7fd3d67ceab045738e76b7374ab06245d5332cfa9fcb8e42ee60eb4582.png" style="width: 762px; height: 150px;" />
 <pre>
 <strong>Input:</strong> n = 2, batteries = [3,3,3]
 <strong>Output:</strong> 4
@@ -22,7 +22,7 @@ We can run the two computers simultaneously for at most 4 minutes, so we return 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/01/06/example2.png" style="width: 629px; height: 150px;" />
+<img alt="" src="images/e3c1507c0801580cfd2ab354fa21a4ac35617c377ceea6ae60cf1e5cacf85c48.png" style="width: 629px; height: 150px;" />
 <pre>
 <strong>Input:</strong> n = 2, batteries = [1,1,1,1]
 <strong>Output:</strong> 2

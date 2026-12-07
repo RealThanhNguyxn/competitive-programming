@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2026/01/03/untitled-diagramdrawio.png" style="width: 400px; height: 86px;" />
+<img alt="" src="images/53539aca905c628f2b6840252dcb0658554795371129a0f7f3493ff12520ceda.png" style="width: 400px; height: 86px;" />
 <pre>
 <strong>Input:</strong> events = [[1,3,2],[4,5,2],[2,4,3]]
 <strong>Output:</strong> 4
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="Example 1 Diagram" src="https://assets.leetcode.com/uploads/2026/01/03/2054b.png" style="width: 400px; height: 86px;" />
+<img alt="Example 1 Diagram" src="images/dfe832e95a6228871abdfbc1e47723630a8a22f7bc2a5e3bf8765f1d4854b5f0.png" style="width: 400px; height: 86px;" />
 <pre>
 <strong>Input:</strong> events = [[1,3,2],[4,5,2],[1,5,5]]
 <strong>Output:</strong> 5
@@ -22,7 +22,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2026/01/03/2054c.png" style="width: 400px; height: 74px;" />
+<img alt="" src="images/ef2e49348ba022d727e60862b8a63f12c5d76b7c08d00ed1a56d3c02f4431e7b.png" style="width: 400px; height: 74px;" />
 <pre>
 <strong>Input:</strong> events = [[1,5,3],[1,5,1],[6,6,5]]
 <strong>Output:</strong> 8

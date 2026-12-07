@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="example 1" src="https://assets.leetcode.com/uploads/2021/08/30/longest-subsequence-repeat-k-times.png" style="width: 457px; height: 99px;" />
+<img alt="example 1" src="images/2b60577448561c02e234ddec97417f25d2ef1d3a2ddbc634c5f6f4aebb201e1c.png" style="width: 457px; height: 99px;" />
 <pre>
 <strong>Input:</strong> s = &quot;letsleetcode&quot;, k = 2
 <strong>Output:</strong> &quot;let&quot;

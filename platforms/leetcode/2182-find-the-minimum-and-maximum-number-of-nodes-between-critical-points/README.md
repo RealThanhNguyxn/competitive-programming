@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/13/a1.png" style="width: 148px; height: 55px;" />
+<img alt="" src="images/ec7ea62783afe3060b4c5a93da3e1878d9fd48a9125c4ba71b61213ef6cf769d.png" style="width: 148px; height: 55px;" />
 <pre>
 <strong>Input:</strong> head = [3,1]
 <strong>Output:</strong> [-1,-1]
@@ -18,7 +18,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/13/a2.png" style="width: 624px; height: 46px;" />
+<img alt="" src="images/55f964a3d74d23c93f72164654558ae3e9fa12ae5db3aba661981c3021c7ef6b.png" style="width: 624px; height: 46px;" />
 <pre>
 <strong>Input:</strong> head = [5,3,1,2,5,1,2]
 <strong>Output:</strong> [1,3]
@@ -31,7 +31,7 @@ The maximum distance is between the third and the sixth node. maxDistance = 6 - 
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/10/14/a5.png" style="width: 624px; height: 39px;" />
+<img alt="" src="images/f5ef461ae704ad949e742994445fd32fba2a1f91294f8e162c2ba8b75da6d6d0.png" style="width: 624px; height: 39px;" />
 <pre>
 <strong>Input:</strong> head = [1,3,2,2,3,2,2,2,7]
 <strong>Output:</strong> [3,3]

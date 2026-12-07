@@ -15,7 +15,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong><strong> </strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/12/screenshot-2021-07-12-at-13-40-26-diagram-drawio-diagrams-net.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/87f323ed2eb5333b1af9e6a8f0d3a3c88e51f7f78eae13c5444b7e419c7b9cfa.png" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> points = [[1,2,3],[1,5,1],[3,1,1]]
 <strong>Output:</strong> 9
@@ -27,7 +27,7 @@ Your final score is 11 - 2 = 9.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/12/screenshot-2021-07-12-at-13-42-14-diagram-drawio-diagrams-net.png" style="width: 200px; height: 299px;" />
+<img alt="" src="images/8b59cf65086efdf32953d9d95449038c2fad845df894d82147fb75cb240a2593.png" style="width: 200px; height: 299px;" />
 <pre>
 <strong>Input:</strong> points = [[1,5],[2,3],[4,2]]
 <strong>Output:</strong> 11

@@ -19,7 +19,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/29/e1.png" style="width: 200px; height: 250px;" /> &emsp; &emsp; &emsp; &emsp;<img alt="" src="https://assets.leetcode.com/uploads/2021/09/29/e2.png" style="width: 200px; height: 250px;" />
+<img alt="" src="images/3f4eef5e1d881cb1321d76e87f2965a90a261fbec7b760916ec9dac9d2b60d5d.png" style="width: 200px; height: 250px;" /> &emsp; &emsp; &emsp; &emsp;<img alt="" src="images/9df2e2f3bbfd7b453201e01381be33f5df2093b7fabb02d4295105e7d33097ce.png" style="width: 200px; height: 250px;" />
 <pre>
 <strong>Input:</strong> n = 5, edges = [[1,2],[1,3],[1,4],[3,4],[4,5]], time = 3, change = 5
 <strong>Output:</strong> 13
@@ -42,7 +42,7 @@ Hence the second minimum time is 13 minutes.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/09/29/eg2.png" style="width: 225px; height: 50px;" />
+<img alt="" src="images/158944dba4a4cfcacd749fbb411705eb8cefb94969f6c3dd30af105488d6bece.png" style="width: 225px; height: 50px;" />
 <pre>
 <strong>Input:</strong> n = 2, edges = [[1,2]], time = 3, change = 2
 <strong>Output:</strong> 11

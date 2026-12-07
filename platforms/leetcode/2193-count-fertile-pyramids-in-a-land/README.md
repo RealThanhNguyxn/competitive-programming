@@ -15,12 +15,12 @@
 </ol>
 
 <p>Some examples of valid and invalid pyramidal (and inverse pyramidal) plots are shown below. Black cells indicate fertile cells.</p>
-<img src="https://assets.leetcode.com/uploads/2021/11/08/image.png" style="width: 700px; height: 156px;" />
+<img src="images/78efa9067ab6af792761d1edd8122d77a984c1cb3b07f64f8992c5fd1a6a972b.png" style="width: 700px; height: 156px;" />
 <p>Given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>grid</code> representing the farmland, return <em>the <strong>total number</strong> of pyramidal and inverse pyramidal plots that can be found in</em> <code>grid</code>.</p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/22/1.JPG" style="width: 575px; height: 109px;" />
+<img alt="" src="images/091ea9b2ed43888099da48137d5a9164c0255cc2a5810e5a1107b76d519b65f4.jpg" style="width: 575px; height: 109px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,1,0],[1,1,1,1]]
 <strong>Output:</strong> 2
@@ -30,7 +30,7 @@ Hence total number of pyramidal and inverse pyramidal plots is 2 + 0 = 2.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/22/2.JPG" style="width: 502px; height: 120px;" />
+<img alt="" src="images/bc45d1fecd7e9567ad16f016f3431f4aee7f22344b9664e7c52c3f524b1dc650.jpg" style="width: 502px; height: 120px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1],[1,1,1]]
 <strong>Output:</strong> 2
@@ -39,7 +39,7 @@ Hence the total number of plots is 1 + 1 = 2.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/22/3.JPG" style="width: 676px; height: 148px;" />
+<img alt="" src="images/68c9eb75f02f3e422aa7ca65c0e63b40fee335a698fe551a7977adaef07c94a4.jpg" style="width: 676px; height: 148px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1,1,0],[1,1,1,1,1],[1,1,1,1,1],[0,1,0,0,1]]
 <strong>Output:</strong> 13

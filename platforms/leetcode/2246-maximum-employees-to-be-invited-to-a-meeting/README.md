@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/14/ex1.png" style="width: 236px; height: 195px;" />
+<img alt="" src="images/cdd177c9afeae71ba6c5a0a7d331f8c2d3c36ea673603500544366f3ace3f06b.png" style="width: 236px; height: 195px;" />
 <pre>
 <strong>Input:</strong> favorite = [2,2,1,2]
 <strong>Output:</strong> 3
@@ -32,7 +32,7 @@ The maximum number of employees that can be invited to the meeting is 3.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/14/ex2.png" style="width: 219px; height: 220px;" />
+<img alt="" src="images/24fc160107f5a47a193a4f5ad1011fa15e3d74aa1142f283db8e4dd6dbe1457a.png" style="width: 219px; height: 220px;" />
 <pre>
 <strong>Input:</strong> favorite = [3,0,1,4,1]
 <strong>Output:</strong> 4

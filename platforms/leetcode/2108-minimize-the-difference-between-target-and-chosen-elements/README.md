@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/03/matrix1.png" style="width: 181px; height: 181px;" />
+<img alt="" src="images/028042fdf7283a0615db5b74400b54f37641bcefd4630163804c138b8106e686.png" style="width: 181px; height: 181px;" />
 <pre>
 <strong>Input:</strong> mat = [[1,2,3],[4,5,6],[7,8,9]], target = 13
 <strong>Output:</strong> 0
@@ -20,7 +20,7 @@ The sum of the chosen elements is 13, which equals the target, so the absolute d
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/03/matrix1-1.png" style="width: 61px; height: 181px;" />
+<img alt="" src="images/cc6d92d7d59ce1603862cc690cfb4c45796751e3d6c108c4ecc3945fc63918f5.png" style="width: 61px; height: 181px;" />
 <pre>
 <strong>Input:</strong> mat = [[1],[2],[3]], target = 100
 <strong>Output:</strong> 94
@@ -32,7 +32,7 @@ The sum of the chosen elements is 6, and the absolute difference is 94.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/08/03/matrix1-3.png" style="width: 301px; height: 61px;" />
+<img alt="" src="images/27b6cd00d76e210c4dca5b77067616ed618d9275ac2c934b76b648c761348def.png" style="width: 301px; height: 61px;" />
 <pre>
 <strong>Input:</strong> mat = [[1,2,9,8,7]], target = 6
 <strong>Output:</strong> 1
