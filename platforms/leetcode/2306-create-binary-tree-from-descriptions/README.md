@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/02/09/example1drawio.png" style="width: 300px; height: 236px;" />
+<img alt="" src="images/af1c9d1568559b22f880b4b17ebf4da109e8ba4ed639c69760fe2d34144e94a6.png" style="width: 300px; height: 236px;" />
 <pre>
 <strong>Input:</strong> descriptions = [[20,15,1],[20,17,0],[50,20,1],[50,80,0],[80,19,1]]
 <strong>Output:</strong> [50,20,80,15,17,19]
@@ -20,7 +20,7 @@ The resulting binary tree is shown in the diagram.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/02/09/example2drawio.png" style="width: 131px; height: 300px;" />
+<img alt="" src="images/6d7326045321966bac0b37a4f63a7bdac29ea36dad657f56da3195f64db214ee.png" style="width: 131px; height: 300px;" />
 <pre>
 <strong>Input:</strong> descriptions = [[1,2,1],[2,3,0],[3,4,1]]
 <strong>Output:</strong> [1,2,null,null,3,4]

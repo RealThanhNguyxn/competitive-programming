@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img src="https://assets.leetcode.com/uploads/2022/06/20/image-20220620195403-1.png" style="width: 450px; height: 260px;" />
+<img src="images/19754858d2c875b21e17714f6702b15a24921a217fc18421ea6f45b5969383bd.png" style="width: 450px; height: 260px;" />
 <pre>
 <strong>Input:</strong> edges = [1,0,0,0,0,7,7,5]
 <strong>Output:</strong> 7
@@ -21,7 +21,7 @@ Node 7 has the highest edge score so return 7.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img src="https://assets.leetcode.com/uploads/2022/06/20/image-20220620200212-3.png" style="width: 150px; height: 155px;" />
+<img src="images/b447e225dae43b3bb07ab092179f77ce3e0362dc2159a4c34cf2f3a45f490cda.png" style="width: 150px; height: 155px;" />
 <pre>
 <strong>Input:</strong> edges = [2,0,0,2]
 <strong>Output:</strong> 0

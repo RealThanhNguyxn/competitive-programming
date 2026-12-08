@@ -14,7 +14,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/12/graph11.png" style="width: 190px; height: 231px;" />
+<img alt="" src="images/b185e327147edbb3ecc321c38a2e4ceecbcf9fd368c3a1c4f2a397ae322b2294.png" style="width: 190px; height: 231px;" />
 <pre>
 <strong>Input:</strong> n = 4, roads = [[1,2,9],[2,3,6],[2,4,5],[1,4,7]]
 <strong>Output:</strong> 5
@@ -23,7 +23,7 @@ It can be shown that no other path has less score.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/12/graph22.png" style="width: 190px; height: 231px;" />
+<img alt="" src="images/378ca8a78e955de3b48f683ec31340e85ae13a06a322c53e1f2f9e6bfeca5c94.png" style="width: 190px; height: 231px;" />
 <pre>
 <strong>Input:</strong> n = 4, roads = [[1,2,2],[1,3,4],[3,4,7]]
 <strong>Output:</strong> 2

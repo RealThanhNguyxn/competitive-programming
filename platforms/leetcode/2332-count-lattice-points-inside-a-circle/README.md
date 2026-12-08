@@ -9,7 +9,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/02/exa-11.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/1ecf1503097c8da1f03255402ca165bf5bcf83c57e31f55374cf84a7be6a68f5.png" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> circles = [[2,2,1]]
 <strong>Output:</strong> 5
@@ -20,7 +20,7 @@ Other points such as (1, 1) and (1, 3), which are shown in red, are not consider
 Hence, the number of lattice points present inside at least one circle is 5.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/02/exa-22.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/9926dfdaf8194dcfee28aa99b5ef629ca3d0172e1a6e06a72c0c92a9737e6db9.png" style="width: 300px; height: 300px;" />
 <pre>
 <strong>Input:</strong> circles = [[2,2,2],[3,4,1]]
 <strong>Output:</strong> 16

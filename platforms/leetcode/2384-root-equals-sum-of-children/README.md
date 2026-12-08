@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/08/graph3drawio.png" style="width: 281px; height: 199px;" />
+<img alt="" src="images/5d31109009ecf409853f5d731e6ee242d37de25b1880c766bac619e6400c5104.png" style="width: 281px; height: 199px;" />
 <pre>
 <strong>Input:</strong> root = [10,4,6]
 <strong>Output:</strong> true
@@ -13,7 +13,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/08/graph3drawio-1.png" style="width: 281px; height: 199px;" />
+<img alt="" src="images/8dfa6479196ba6fc75a7f31ea2546abb149a283f8548ed7aa3bc564299f31eee.png" style="width: 281px; height: 199px;" />
 <pre>
 <strong>Input:</strong> root = [5,3,1]
 <strong>Output:</strong> false

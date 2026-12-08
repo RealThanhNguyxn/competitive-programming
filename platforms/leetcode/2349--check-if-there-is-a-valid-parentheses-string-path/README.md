@@ -19,7 +19,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/15/example1drawio.png" style="width: 521px; height: 300px;" />
+<img alt="" src="images/c0ea9903954d7908c9269f6194fc0d57992ec80a9c3a835f67db3627603658aa.png" style="width: 521px; height: 300px;" />
 <pre>
 <strong>Input:</strong> grid = [[&quot;(&quot;,&quot;(&quot;,&quot;(&quot;],[&quot;)&quot;,&quot;(&quot;,&quot;)&quot;],[&quot;(&quot;,&quot;(&quot;,&quot;)&quot;],[&quot;(&quot;,&quot;(&quot;,&quot;)&quot;]]
 <strong>Output:</strong> true
@@ -30,7 +30,7 @@ Note that there may be other valid parentheses string paths.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/15/example2drawio.png" style="width: 165px; height: 165px;" />
+<img alt="" src="images/37f1deae05d64b1481025bacd42ea7a349bb649e0a55cafb9ec28ec028cdf04c.png" style="width: 165px; height: 165px;" />
 <pre>
 <strong>Input:</strong> grid = [[&quot;)&quot;,&quot;)&quot;],[&quot;(&quot;,&quot;(&quot;]]
 <strong>Output:</strong> false

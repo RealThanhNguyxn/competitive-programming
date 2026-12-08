@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/08/26/diagramdrawio.png" style="width: 441px; height: 351px;" />
+<img alt="" src="images/0985a7a06f82ec093b009f61727ead8e2ed3d3d16bee01baac7675838838c77f.png" style="width: 441px; height: 351px;" />
 <pre>
 <strong>Input:</strong> nums = [6,2,2,2,6], edges = [[0,1],[1,2],[1,3],[3,4]] 
 <strong>Output:</strong> 2 

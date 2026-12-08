@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/06/21/ex1.png" style="width: 371px; height: 210px;" />
+<img alt="" src="images/2c7793b88464f5d81b543d6c07a5cedea8906285d575523a943e1b78a6a0fed6.png" style="width: 371px; height: 210px;" />
 <pre>
 <strong>Input:</strong> grid = [[9,9,8,1],[5,6,2,6],[8,2,6,4],[6,2,2,2]]
 <strong>Output:</strong> [[9,9],[8,6]]
@@ -20,7 +20,7 @@
 Notice that each value in the generated matrix corresponds to the largest value of a contiguous 3 x 3 matrix in grid.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/07/02/ex2new2.png" style="width: 436px; height: 240px;" />
+<img alt="" src="images/817372ae1f77d7bfc3172abf6990cf65352a0d139d26577ecf793542a8d82b8f.png" style="width: 436px; height: 240px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1,1,1],[1,1,1,1,1],[1,1,2,1,1],[1,1,1,1,1],[1,1,1,1,1]]
 <strong>Output:</strong> [[2,2,2],[2,2,2],[2,2,2]]

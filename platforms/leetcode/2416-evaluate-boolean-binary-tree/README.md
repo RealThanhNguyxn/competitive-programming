@@ -20,7 +20,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/16/example1drawio1.png" style="width: 700px; height: 252px;" />
+<img alt="" src="images/c3c3e4cf45e0f761bff486dbdac51e40fe0a3425f69c7ab65f31ab0110da1004.png" style="width: 700px; height: 252px;" />
 <pre>
 <strong>Input:</strong> root = [2,1,3,null,null,0,1]
 <strong>Output:</strong> true

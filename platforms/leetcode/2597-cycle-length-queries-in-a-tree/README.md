@@ -25,7 +25,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/25/bexample1.png" style="width: 647px; height: 128px;" />
+<img alt="" src="images/8dce6ed5d30d2efd71b65e2e13e84e31e3dc13d3dd6c5c87a7483e744c625ebe.png" style="width: 647px; height: 128px;" />
 <pre>
 <strong>Input:</strong> n = 3, queries = [[5,3],[4,7],[2,3]]
 <strong>Output:</strong> [4,5,3]
@@ -36,7 +36,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/25/aexample2.png" style="width: 146px; height: 71px;" />
+<img alt="" src="images/3e7982e0283e1295c6d9998928af0af9b1a7214b7e135415dd73af8c1380a953.png" style="width: 146px; height: 71px;" />
 <pre>
 <strong>Input:</strong> n = 2, queries = [[1,2]]
 <strong>Output:</strong> [2]

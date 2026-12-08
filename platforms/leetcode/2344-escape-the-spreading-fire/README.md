@@ -16,7 +16,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/10/ex1new.jpg" style="width: 650px; height: 404px;" />
+<img alt="" src="images/56b15cbd5aaddec41e8beb9f52ef159d125baabef89f9b9e42ee980a8d9bb87e.jpg" style="width: 650px; height: 404px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,2,0,0,0,0,0],[0,0,0,2,2,1,0],[0,2,0,0,1,2,0],[0,0,2,2,2,0,2],[0,0,0,0,0,0,0]]
 <strong>Output:</strong> 3
@@ -25,7 +25,7 @@ You will still be able to safely reach the safehouse.
 Staying for more than 3 minutes will not allow you to safely reach the safehouse.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/10/ex2new2.jpg" style="width: 515px; height: 150px;" />
+<img alt="" src="images/000a74ff9090287d66053698da6fe73667f7e746796fc91b6a784c8c3ce0babc.jpg" style="width: 515px; height: 150px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,0,0,0],[0,1,2,0],[0,2,0,0]]
 <strong>Output:</strong> -1
@@ -35,7 +35,7 @@ Thus, -1 is returned.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/10/ex3new.jpg" style="width: 174px; height: 150px;" />
+<img alt="" src="images/f00ed6489dcd5a6f005473e05cbdb8e1ffe6ad31cdd4bf0433f5efcbc3278943.jpg" style="width: 174px; height: 150px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,0,0],[2,2,0],[1,2,0]]
 <strong>Output:</strong> 1000000000

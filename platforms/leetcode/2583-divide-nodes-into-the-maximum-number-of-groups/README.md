@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/13/example1.png" style="width: 352px; height: 201px;" />
+<img alt="" src="images/4ed08c25f7f179d4d8793403a9fc279f967613eba79277b1c7d093e60e35e76b.png" style="width: 352px; height: 201px;" />
 <pre>
 <strong>Input:</strong> n = 6, edges = [[1,2],[1,4],[1,5],[2,6],[2,3],[4,6]]
 <strong>Output:</strong> 4

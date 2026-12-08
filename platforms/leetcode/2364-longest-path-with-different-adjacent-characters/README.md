@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/25/testingdrawio.png" style="width: 201px; height: 241px;" />
+<img alt="" src="images/4e137d868a5bd4cc0266a500644eb25e11d68aa358b2faf522d988ed21cae353.png" style="width: 201px; height: 241px;" />
 <pre>
 <strong>Input:</strong> parent = [-1,0,0,1,1,2], s = &quot;abacbe&quot;
 <strong>Output:</strong> 3
@@ -15,7 +15,7 @@ It can be proven that there is no longer path that satisfies the conditions.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/25/graph2drawio.png" style="width: 201px; height: 221px;" />
+<img alt="" src="images/a557a8467367940acd07ea83b440194baf8e8371a5b8a3acb3758655545ffef2.png" style="width: 201px; height: 221px;" />
 <pre>
 <strong>Input:</strong> parent = [-1,0,0,0], s = &quot;aabc&quot;
 <strong>Output:</strong> 3

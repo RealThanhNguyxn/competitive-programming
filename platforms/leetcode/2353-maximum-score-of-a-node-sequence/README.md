@@ -15,7 +15,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/15/ex1new3.png" style="width: 290px; height: 215px;" />
+<img alt="" src="images/4c6ac2f89df77c28b8e2fa85aa96997be36dbcfe91ecc828e4c115e6e7976137.png" style="width: 290px; height: 215px;" />
 <pre>
 <strong>Input:</strong> scores = [5,2,9,8,4], edges = [[0,1],[1,2],[2,3],[0,2],[1,3],[2,4]]
 <strong>Output:</strong> 24
@@ -27,7 +27,7 @@ The sequence [0,3,2,4] is not valid since no edge connects nodes 0 and 3.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/17/ex2.png" style="width: 333px; height: 151px;" />
+<img alt="" src="images/69d17e35c7587f9f9adf122f0f140902facb8ff6c916c0ade32b68c18f925d08.png" style="width: 333px; height: 151px;" />
 <pre>
 <strong>Input:</strong> scores = [9,20,6,4,11,12], edges = [[0,3],[5,3],[2,4],[1,3]]
 <strong>Output:</strong> -1

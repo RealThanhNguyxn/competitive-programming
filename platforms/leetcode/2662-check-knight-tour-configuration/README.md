@@ -5,10 +5,10 @@
 <p>Return <code>true</code> <em>if</em> <code>grid</code> <em>represents a valid configuration of the knight&#39;s movements or</em> <code>false</code> <em>otherwise</em>.</p>
 
 <p><strong>Note</strong> that a valid knight move consists of moving two squares vertically and one square horizontally, or two squares horizontally and one square vertically. The figure below illustrates all the possible eight moves of a knight from some cell.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2018/10/12/knight.png" style="width: 300px; height: 300px;" />
+<img alt="" src="images/7c95888cce19c6d296e62c7f9affd63f4cd7fccc707b6f6bc3a5cc643ce4df68.png" style="width: 300px; height: 300px;" />
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/28/yetgriddrawio-5.png" style="width: 251px; height: 251px;" />
+<img alt="" src="images/37f2f5dc4abd613ba69ad09a632a6a831f2bfaffa2a31182984fd6f5aefc13eb.png" style="width: 251px; height: 251px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,11,16,5,20],[17,4,19,10,15],[12,1,8,21,6],[3,18,23,14,9],[24,13,2,7,22]]
 <strong>Output:</strong> true
@@ -16,7 +16,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/28/yetgriddrawio-6.png" style="width: 151px; height: 151px;" />
+<img alt="" src="images/07c11c424809eff794897d324fdaea838f9ddd39075a0f0996802b6652341fb0.png" style="width: 151px; height: 151px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,3,6],[5,8,1],[2,7,4]]
 <strong>Output:</strong> false

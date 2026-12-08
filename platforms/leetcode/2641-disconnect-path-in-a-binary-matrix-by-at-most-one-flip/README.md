@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/07/yetgrid2drawio.png" style="width: 441px; height: 151px;" />
+<img alt="" src="images/d79d55fc23a68a3a39f8e1e02c385d3f2996cf80aaa32022c245dfb00b7800e3.png" style="width: 441px; height: 151px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1],[1,0,0],[1,1,1]]
 <strong>Output:</strong> true
@@ -16,7 +16,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/07/yetgrid3drawio.png" />
+<img alt="" src="images/3345e94cb0f33a0fcf5e3b53d0353d0a431f90040fecf8ff40a1fce3ea119c1a.png" />
 <pre>
 <strong>Input:</strong> grid = [[1,1,1],[1,0,1],[1,1,1]]
 <strong>Output:</strong> false

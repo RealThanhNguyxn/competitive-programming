@@ -6,7 +6,7 @@
 </ul>
 
 <p>Below is a pictorial representation of the state of the grid after minutes 1, 2, and 3.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/01/10/example-copy-2.png" style="width: 500px; height: 279px;" />
+<img alt="" src="images/c57d67854c34852176577d513857c238a509a8cca182a857870d5eac809f35f7.png" style="width: 500px; height: 279px;" />
 <p>Return <em>the number of <strong>colored cells</strong> at the end of </em><code>n</code> <em>minutes</em>.</p>
 
 <p>&nbsp;</p>

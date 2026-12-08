@@ -15,7 +15,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/08/ex1new4.jpg" style="width: 752px; height: 150px;" />
+<img alt="" src="images/2334cb6a0496a4cee82d602a69c97bab3d62f3f756e401b5ac6646151bca317e.jpg" style="width: 752px; height: 150px;" />
 <pre>
 <strong>Input:</strong> key = &quot;the quick brown fox jumps over the lazy dog&quot;, message = &quot;vkbs bs t suepuv&quot;
 <strong>Output:</strong> &quot;this is a secret&quot;
@@ -24,7 +24,7 @@ It is obtained by taking the first appearance of each letter in &quot;<u><strong
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/08/ex2new.jpg" style="width: 754px; height: 150px;" />
+<img alt="" src="images/d3c5d065505ba34535dcb1fd6bd168748584e7afe2064596ca04aaec88f5198d.jpg" style="width: 754px; height: 150px;" />
 <pre>
 <strong>Input:</strong> key = &quot;eljuxhpwnyrdgtqkviszcfmabo&quot;, message = &quot;zwx hnfx lqantp mnoeius ycgk vcnjrdb&quot;
 <strong>Output:</strong> &quot;the five boxing wizards jump quickly&quot;

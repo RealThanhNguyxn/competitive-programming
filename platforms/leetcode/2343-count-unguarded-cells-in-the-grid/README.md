@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/10/example1drawio2.png" style="width: 300px; height: 204px;" />
+<img alt="" src="images/18fa9b2378b7d9f9938bfb1edfa81a4c381cf8ba43e99cf2640297ca2b11cbbd.png" style="width: 300px; height: 204px;" />
 <pre>
 <strong>Input:</strong> m = 4, n = 6, guards = [[0,0],[1,1],[2,3]], walls = [[0,1],[2,2],[1,4]]
 <strong>Output:</strong> 7
@@ -15,7 +15,7 @@ There are a total of 7 unguarded cells, so we return 7.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/10/example2drawio.png" style="width: 200px; height: 201px;" />
+<img alt="" src="images/b4239babbc83bbe01aa1fb79d53f0e2dcdef22839db3310615734a5cbdac3a6d.png" style="width: 200px; height: 201px;" />
 <pre>
 <strong>Input:</strong> m = 3, n = 3, guards = [[1,1]], walls = [[0,1],[1,0],[2,1],[1,2]]
 <strong>Output:</strong> 4

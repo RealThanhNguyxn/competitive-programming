@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/14/binaryytreeedrawio-2.png" style="width: 301px; height: 284px;" />
+<img alt="" src="images/5de48bfc1502dfae5d563179957ebe62fd346671aef4e049399e8eeac67f713b.png" style="width: 301px; height: 284px;" />
 <pre>
 <strong>Input:</strong> root = [5,8,9,2,1,3,7,4,6], k = 2
 <strong>Output:</strong> 13
@@ -21,7 +21,7 @@ The 2<sup>nd</sup> largest level sum is 13.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/12/14/treedrawio-3.png" style="width: 181px; height: 181px;" />
+<img alt="" src="images/4806f3947104d91baba00525c0a8d16b0ba1c301794fb86dc80dbfc3eb3c4618.png" style="width: 181px; height: 181px;" />
 <pre>
 <strong>Input:</strong> root = [1,2,null,3], k = 1
 <strong>Output:</strong> 3

@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="image explanation for example 1" /><img alt="image explanation for example 1" src="https://assets.leetcode.com/uploads/2023/01/18/grid1.jpg" style="width: 321px; height: 81px;" />
+<img alt="" src="image explanation for example 1" /><img alt="image explanation for example 1" src="images/148793f5965482eeda84723a96c51f9cec5f0f6669fff7ea907fdea0c8e448cf.jpg" style="width: 321px; height: 81px;" />
 <pre>
 <strong>Input:</strong> arr = [1,3,4,2], mat = [[1,4],[2,3]]
 <strong>Output:</strong> 2
@@ -14,7 +14,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="image explanation for example 2" src="https://assets.leetcode.com/uploads/2023/01/18/grid2.jpg" style="width: 601px; height: 121px;" />
+<img alt="image explanation for example 2" src="images/e6aab4e1c48f964ebf0dd149dd7cff27f744c3863616b5f41c4f028039396c1d.jpg" style="width: 601px; height: 121px;" />
 <pre>
 <strong>Input:</strong> arr = [2,8,7,4,1,3,5,6,9], mat = [[3,2,5],[1,4,6],[8,7,9]]
 <strong>Output:</strong> 3

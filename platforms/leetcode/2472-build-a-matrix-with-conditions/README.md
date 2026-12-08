@@ -20,7 +20,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/07/06/gridosdrawio.png" style="width: 211px; height: 211px;" />
+<img alt="" src="images/294ab26ebdcfd5861a004e5c57804aa47fef0bd74e76f200e3840300fda92427.png" style="width: 211px; height: 211px;" />
 <pre>
 <strong>Input:</strong> k = 3, rowConditions = [[1,2],[3,2]], colConditions = [[2,1],[3,2]]
 <strong>Output:</strong> [[3,0,0],[0,0,1],[0,2,0]]

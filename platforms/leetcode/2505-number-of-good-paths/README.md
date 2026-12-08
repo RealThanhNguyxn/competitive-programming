@@ -15,7 +15,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/08/04/f9caaac15b383af9115c5586779dec5.png" style="width: 400px; height: 333px;" />
+<img alt="" src="images/14b741645bfe061989af1ffb90f8e7e52bad0be59fd2b6c5eab7ee29263f4ef5.png" style="width: 400px; height: 333px;" />
 <pre>
 <strong>Input:</strong> vals = [1,3,2,1,3], edges = [[0,1],[0,2],[2,3],[2,4]]
 <strong>Output:</strong> 6
@@ -26,7 +26,7 @@ Note that 0 -&gt; 2 -&gt; 3 is not a good path because vals[2] &gt; vals[0].
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/08/04/149d3065ec165a71a1b9aec890776ff.png" style="width: 273px; height: 350px;" />
+<img alt="" src="images/9d519cf70413305071b54bc9a2031e3b46bc455df16e5f938ef6238231abebeb.png" style="width: 273px; height: 350px;" />
 <pre>
 <strong>Input:</strong> vals = [1,1,2,2,3], edges = [[0,1],[1,2],[2,3],[2,4]]
 <strong>Output:</strong> 7
@@ -35,7 +35,7 @@ There are 2 additional good paths: 0 -&gt; 1 and 2 -&gt; 3.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/08/04/31705e22af3d9c0a557459bc7d1b62d.png" style="width: 100px; height: 88px;" />
+<img alt="" src="images/ce2b0fda7156628385e669a69a76deb7be05f09d6a5b09729253904005ca0931.png" style="width: 100px; height: 88px;" />
 <pre>
 <strong>Input:</strong> vals = [1], edges = []
 <strong>Output:</strong> 1

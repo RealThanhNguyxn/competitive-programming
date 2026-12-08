@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/03/01/graph-2.png" style="width: 522px; height: 522px;" />
+<img alt="" src="images/a2bb6d69f699a3c504462720dae5ac82eece15a429b09fd124a439e9c1f4e468.png" style="width: 522px; height: 522px;" />
 <pre>
 <strong>Input:</strong> coins = [1,0,0,0,0,1], edges = [[0,1],[1,2],[2,3],[3,4],[4,5]]
 <strong>Output:</strong> 2
@@ -21,7 +21,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/03/02/graph-4.png" style="width: 522px; height: 522px;" />
+<img alt="" src="images/22ca8928f718be31a144cd694b4fda2d6b7ddde699ea41072b9ff3f8ce570bea.png" style="width: 522px; height: 522px;" />
 <pre>
 <strong>Input:</strong> coins = [0,0,0,1,1,0,0,1], edges = [[0,1],[0,2],[1,3],[1,4],[2,5],[5,6],[5,7]]
 <strong>Output:</strong> 2

@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/02/02/ex1-1.png" style="width: 600px; height: 41px;" />
+<img alt="" src="images/41b138a9bdd652d062181f8493e699fa46ab4d258c3165ab6958e00f0a8828f0.png" style="width: 600px; height: 41px;" />
 <pre>
 <strong>Input:</strong> head = [0,3,1,0,4,5,2,0]
 <strong>Output:</strong> [4,11]
@@ -17,7 +17,7 @@ The above figure represents the given linked list. The modified list contains
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/02/02/ex2-1.png" style="width: 600px; height: 41px;" />
+<img alt="" src="images/833c6a6e8ca19ea2bd719839da45b8d624fd20c336cc0ec557b48ea345286592.png" style="width: 600px; height: 41px;" />
 <pre>
 <strong>Input:</strong> head = [0,1,0,3,0,2,2,0]
 <strong>Output:</strong> [1,3,4]

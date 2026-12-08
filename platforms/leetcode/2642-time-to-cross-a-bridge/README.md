@@ -55,7 +55,7 @@ The whole process ends after 7 minutes. We return 6 because the problem asks for
 <p><strong>Explanation:</strong></p>
 
 <pre>
-<img src="https://assets.leetcode.com/uploads/2024/11/21/378539249-c6ce3c73-40e7-4670-a8b5-7ddb9abede11.png" style="width: 450px; height: 176px;" />
+<img src="images/34b60acbefa697eae55cebc77283193ffabac665e5dcb8f8791f1803bbf01eb8.png" style="width: 450px; height: 176px;" />
 </pre>
 
 <p>The last box reaches the left side at 37 seconds. Notice, how we <strong>do not</strong> put the last boxes down, as that would take more time, and they are already on the left with the workers.</p>

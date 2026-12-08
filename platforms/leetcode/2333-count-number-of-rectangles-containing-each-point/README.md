@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/02/example1.png" style="width: 300px; height: 509px;" />
+<img alt="" src="images/3488e46d50781cfb78226e930d13b88e3fb8fc88bee7082b8ca9e9af62df78be.png" style="width: 300px; height: 509px;" />
 <pre>
 <strong>Input:</strong> rectangles = [[1,2],[2,3],[2,5]], points = [[2,1],[1,4]]
 <strong>Output:</strong> [2,1]
@@ -22,7 +22,7 @@ Therefore, we return [2, 1].
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/02/example2.png" style="width: 300px; height: 312px;" />
+<img alt="" src="images/43aed732b436e73be914471ddd9dcf95e0ff2d7e07f6776b4161056dde1bee29.png" style="width: 300px; height: 312px;" />
 <pre>
 <strong>Input:</strong> rectangles = [[1,1],[2,2],[3,3]], points = [[1,3],[1,1]]
 <strong>Output:</strong> [1,3]

@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/06/01/ex1.jpg" style="width: 150px; height: 153px;" />
+<img alt="" src="images/6fddc5803ee3d3b38b52ade1c39f8d5bbf24eef9ea8fa60bb01d097471331982.jpg" style="width: 150px; height: 153px;" />
 <pre>
 <strong>Input:</strong> grid = [[3,2,1],[1,7,6],[2,7,7]]
 <strong>Output:</strong> 1
@@ -13,7 +13,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/06/01/ex2.jpg" style="width: 200px; height: 209px;" />
+<img alt="" src="images/61f058bf68b0020f7da483894929acbf69c28b172782a171d255097e92f3e2da.jpg" style="width: 200px; height: 209px;" />
 <pre>
 <strong>Input:</strong> grid = [[3,1,2,2],[1,4,4,5],[2,4,2,2],[2,4,2,2]]
 <strong>Output:</strong> 3

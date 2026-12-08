@@ -9,7 +9,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/03/ex1.jpg" style="width: 311px; height: 320px;" />
+<img alt="" src="images/4722fb4d361837a91fc1d9965fa1c34acbdb98ba052cf17ca66d52abc6d95291.jpg" style="width: 311px; height: 320px;" />
 <pre>
 <strong>Input:</strong> grid = [[2,0,0,1],[0,3,1,0],[0,5,2,0],[4,0,0,2]]
 <strong>Output:</strong> true
@@ -19,7 +19,7 @@ Thus, grid is an X-Matrix.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/03/ex2.jpg" style="width: 238px; height: 246px;" />
+<img alt="" src="images/6acf122b5f06af8456c0e00b0d9902a4efbe94c86c913b8ff4aab539af498ac9.jpg" style="width: 238px; height: 246px;" />
 <pre>
 <strong>Input:</strong> grid = [[5,7,0],[0,3,1],[0,5,0]]
 <strong>Output:</strong> false

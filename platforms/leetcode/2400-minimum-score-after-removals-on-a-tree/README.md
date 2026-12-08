@@ -17,7 +17,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/03/ex1drawio.png" style="width: 193px; height: 190px;" />
+<img alt="" src="images/6b0b6cab572121fee6c037607fc6b5bacb4de511f0de329a16ab8364e1f51ef2.png" style="width: 193px; height: 190px;" />
 <pre>
 <strong>Input:</strong> nums = [1,5,5,4,11], edges = [[0,1],[1,2],[1,3],[3,4]]
 <strong>Output:</strong> 9
@@ -30,7 +30,7 @@ It can be shown that no other pair of removals will obtain a smaller score than 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/03/ex2drawio.png" style="width: 287px; height: 150px;" />
+<img alt="" src="images/13ef4eb7e96170323943bf185db06eebd415961b5f54f76c134d2d7897c10863.png" style="width: 287px; height: 150px;" />
 <pre>
 <strong>Input:</strong> nums = [5,5,2,4,4,2], edges = [[0,1],[1,2],[5,2],[4,3],[1,3]]
 <strong>Output:</strong> 0

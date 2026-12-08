@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/01/11/graph3drawio-2.png" style="width: 621px; height: 191px;" />
+<img alt="" src="images/e9430f8f23312425e1152539868f3cce9cc97221f27db59840e512f46f4864c9.png" style="width: 621px; height: 191px;" />
 <pre>
 <strong>Input</strong>
 [&quot;Graph&quot;, &quot;shortestPath&quot;, &quot;shortestPath&quot;, &quot;addEdge&quot;, &quot;shortestPath&quot;]

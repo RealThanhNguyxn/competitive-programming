@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/06/07/graph4drawio-2.png" style="width: 321px; height: 161px;" />
+<img alt="" src="images/5052eba6fec01fbbae258a371fe60c2489940084a35f480a2350a363d4ab976f.png" style="width: 321px; height: 161px;" />
 <pre>
 <strong>Input:</strong> edges = [2,2,3,-1], node1 = 0, node2 = 1
 <strong>Output:</strong> 2
@@ -19,7 +19,7 @@ The maximum of those two distances is 1. It can be proven that we cannot get a n
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/06/07/graph4drawio-4.png" style="width: 195px; height: 161px;" />
+<img alt="" src="images/befa2fe4874ee515766622abdada3cd1f6456ed89ae33e40f5b1142b37a701e6.png" style="width: 195px; height: 161px;" />
 <pre>
 <strong>Input:</strong> edges = [1,2,-1], node1 = 0, node2 = 2
 <strong>Output:</strong> 2

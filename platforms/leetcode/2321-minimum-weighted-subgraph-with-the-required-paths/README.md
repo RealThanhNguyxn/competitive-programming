@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/02/17/example1drawio.png" style="width: 263px; height: 250px;" />
+<img alt="" src="images/f63dbb67a9c0524cea0df44ab0c983b3020966c0c8ca55a70e198d0f9a614563.png" style="width: 263px; height: 250px;" />
 <pre>
 <strong>Input:</strong> n = 6, edges = [[0,2,2],[0,5,6],[1,0,3],[1,4,5],[2,1,1],[2,3,3],[2,3,4],[3,4,2],[4,5,1]], src1 = 0, src2 = 1, dest = 5
 <strong>Output:</strong> 9
@@ -21,7 +21,7 @@ Note that the subgraph [[1,0,3],[0,5,6]] also yields the optimal answer. It is n
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/02/17/example2-1drawio.png" style="width: 350px; height: 51px;" />
+<img alt="" src="images/1736d228f4a3908e8413b15b857a64fd7ef065399f884a2e2838d9883dd3983a.png" style="width: 350px; height: 51px;" />
 <pre>
 <strong>Input:</strong> n = 3, edges = [[0,1,1],[2,1,1]], src1 = 0, src2 = 1, dest = 2
 <strong>Output:</strong> -1

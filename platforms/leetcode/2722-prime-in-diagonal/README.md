@@ -9,7 +9,7 @@
 	<li>An integer <code>val</code> is on one of the <strong>diagonals</strong> of <code>nums</code> if there exists an integer <code>i</code> for which <code>nums[i][i] = val</code> or an <code>i</code> for which <code>nums[i][nums.length - i - 1] = val</code>.</li>
 </ul>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2023/03/06/screenshot-2023-03-06-at-45648-pm.png" style="width: 181px; height: 121px;" /></p>
+<p><img alt="" src="images/e875a120ac45074f364765d8193f98872ef86d0f28ce2c957ca93c3ec2198a1f.png" style="width: 181px; height: 121px;" /></p>
 
 <p>In the above diagram, one diagonal is <strong>[1,5,9]</strong> and another diagonal is<strong> [3,5,7]</strong>.</p>
 

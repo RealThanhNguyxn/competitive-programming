@@ -20,7 +20,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/09/15/example1.jpg" style="width: 500px; height: 320px;" />
+<img alt="" src="images/6c78f4944745ae017c17157363b13cf4fd27a217f9abb6f1189c281e8c01a2d8.jpg" style="width: 500px; height: 320px;" />
 <pre>
 <strong>Input:</strong> robot = [0,4,6], factory = [[2,2],[6,2]]
 <strong>Output:</strong> 4
@@ -34,7 +34,7 @@ The total distance is |2 - 0| + |2 - 4| + |6 - 6| = 4. It can be shown that we c
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/09/15/example-2.jpg" style="width: 500px; height: 329px;" />
+<img alt="" src="images/7d8d115df9adbe0867dc1b6478f1c815c69a170ee1be7b64e898fa863a0bdaca.jpg" style="width: 500px; height: 329px;" />
 <pre>
 <strong>Input:</strong> robot = [1,-1], factory = [[-2,1],[2,1]]
 <strong>Output:</strong> 2

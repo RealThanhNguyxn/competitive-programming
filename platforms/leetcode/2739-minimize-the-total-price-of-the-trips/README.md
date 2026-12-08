@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/03/16/diagram2.png" style="width: 541px; height: 181px;" />
+<img alt="" src="images/eb87c24bbe8ff511969284692f69c494e6ee4e0b06139e885fcfad2cc3a5f706.png" style="width: 541px; height: 181px;" />
 <pre>
 <strong>Input:</strong> n = 4, edges = [[0,1],[1,2],[1,3]], price = [2,2,10,6], trips = [[0,3],[2,1],[2,3]]
 <strong>Output:</strong> 23
@@ -25,7 +25,7 @@ It can be proven, that 23 is the minimum answer that we can achieve.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/03/16/diagram3.png" style="width: 456px; height: 111px;" />
+<img alt="" src="images/ff788d75f99e06ba00aa952af4d44e31ebe8a0624b1db5a686dcb94a18424cae.png" style="width: 456px; height: 111px;" />
 <pre>
 <strong>Input:</strong> n = 2, edges = [[0,1]], price = [2,2], trips = [[0,0]]
 <strong>Output:</strong> 1

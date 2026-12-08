@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/19/q1ex1.jpg" style="width: 600px; height: 135px;" />
+<img alt="" src="images/e2b89d5144e15bc8b932d8d4b11bdbcbe75196c96691e8963248e20278752c75.jpg" style="width: 600px; height: 135px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2,4],[3,3,1]]
 <strong>Output:</strong> 8
@@ -25,7 +25,7 @@ The final answer = 4 + 3 + 1 = 8.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/19/q1ex2.jpg" style="width: 83px; height: 83px;" />
+<img alt="" src="images/4169bc0ea0b9695a797a260d6b530827b1c23e4f4c67094ef4a9ea956bf4a0e0.jpg" style="width: 83px; height: 83px;" />
 <pre>
 <strong>Input:</strong> grid = [[10]]
 <strong>Output:</strong> 10

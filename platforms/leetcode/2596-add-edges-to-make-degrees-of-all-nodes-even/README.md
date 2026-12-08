@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong>Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/26/agraphdrawio.png" style="width: 500px; height: 190px;" />
+<img alt="" src="images/5f8f52d174e9cf6fabe1d3f753ddafa4c9d699e86318fdfc907d13080d608c93.png" style="width: 500px; height: 190px;" />
 <pre>
 <strong>Input:</strong> n = 5, edges = [[1,2],[2,3],[3,4],[4,2],[1,4],[2,5]]
 <strong>Output:</strong> true
@@ -17,14 +17,14 @@ Every node in the resulting graph is connected to an even number of edges.
 </pre>
 
 <p><strong>Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/26/aagraphdrawio.png" style="width: 400px; height: 120px;" />
+<img alt="" src="images/b79c2f66fed57e1ae8299b458d09006a57efe8c4422df027dc7593c8c589f8e3.png" style="width: 400px; height: 120px;" />
 <pre>
 <strong>Input:</strong> n = 4, edges = [[1,2],[3,4]]
 <strong>Output:</strong> true
 <strong>Explanation:</strong> The above diagram shows a valid way of adding two edges.</pre>
 
 <p><strong>Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/10/26/aaagraphdrawio.png" style="width: 150px; height: 158px;" />
+<img alt="" src="images/84d1a5714798bca3c8e39952d39f0969a1810bccc134ddad2850271106ce8aa3.png" style="width: 150px; height: 158px;" />
 <pre>
 <strong>Input:</strong> n = 4, edges = [[1,2],[1,3],[1,4]]
 <strong>Output:</strong> false

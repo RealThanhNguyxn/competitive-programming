@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/11/24/p2example11.png" style="width: 531px; height: 121px;" />
+<img alt="" src="images/b9f78d4d1644536751e6352f356c2eb3bafe74e4c1e2894d0525603b13b4e924.png" style="width: 531px; height: 121px;" />
 <pre>
 <strong>Input:</strong> n = 3, queries = [[1,1,2,2],[0,0,1,1]]
 <strong>Output:</strong> [[1,1,0],[1,2,1],[0,1,1]]
@@ -20,7 +20,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/11/24/p2example22.png" style="width: 261px; height: 82px;" />
+<img alt="" src="images/00d339d261d9b9218714d023305c8fdf3df181a350230f91bc436adef1c81d9f.png" style="width: 261px; height: 82px;" />
 <pre>
 <strong>Input:</strong> n = 2, queries = [[0,0,1,1]]
 <strong>Output:</strong> [[1,1],[1,1]]

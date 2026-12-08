@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/05/tc-3.png" style="width: 267px; height: 169px;" />
+<img alt="" src="images/49c2263ad12a4700f1def35a67c5291f4cef0576e8a5eee01a12ece1f68d821c.png" style="width: 267px; height: 169px;" />
 <pre>
 <strong>Input:</strong> n = 3, edges = [[0,1],[0,2],[1,2]]
 <strong>Output:</strong> 0
@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/05/05/tc-2.png" style="width: 295px; height: 269px;" />
+<img alt="" src="images/029f52ca4c49a5e81832ff873a992473ddf77af1764dff8bbd77bbdf11063c7e.png" style="width: 295px; height: 269px;" />
 <pre>
 <strong>Input:</strong> n = 7, edges = [[0,2],[0,5],[2,4],[1,6],[5,4]]
 <strong>Output:</strong> 14

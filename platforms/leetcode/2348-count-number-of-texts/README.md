@@ -1,5 +1,5 @@
 <p>Alice is texting Bob using her phone. The <strong>mapping</strong> of digits to letters is shown in the figure below.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/03/15/1200px-telephone-keypad2svg.png" style="width: 200px; height: 162px;" />
+<img alt="" src="images/298134a0c91db5427f8624b243e95e3dbc17fbf98beca0156b5a67c024d3daf6.png" style="width: 200px; height: 162px;" />
 <p>In order to <strong>add</strong> a letter, Alice has to <strong>press</strong> the key of the corresponding digit <code>i</code> times, where <code>i</code> is the position of the letter in the key.</p>
 
 <ul>

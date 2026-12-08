@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/06/08/graph4drawio-5.png" style="width: 335px; height: 191px;" />
+<img alt="" src="images/15530f9854b3c560fb47f0586ef5cbf3db3ea47cc9b283e0628dc4434a13a5d3.png" style="width: 335px; height: 191px;" />
 <pre>
 <strong>Input:</strong> edges = [3,3,4,2,3]
 <strong>Output:</strong> 3
@@ -17,7 +17,7 @@ The length of this cycle is 3, so 3 is returned.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/06/07/graph4drawio-1.png" style="width: 171px; height: 161px;" />
+<img alt="" src="images/efb9b1c3460f53a3f42f8b8bad9069d9b900d095f8b8f91ad20ef9c4775aaa91.png" style="width: 171px; height: 161px;" />
 <pre>
 <strong>Input:</strong> edges = [2,-1,3,1]
 <strong>Output:</strong> -1

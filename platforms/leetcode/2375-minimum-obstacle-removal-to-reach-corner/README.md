@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/06/example1drawio-1.png" style="width: 605px; height: 246px;" />
+<img alt="" src="images/7ec0d0470cc470eb950523aae660a4f720c777ccb9837d8e23f298645a4c5ed7.png" style="width: 605px; height: 246px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,1],[1,1,0],[1,1,0]]
 <strong>Output:</strong> 2
@@ -21,7 +21,7 @@ Note that there may be other ways to remove 2 obstacles to create a path.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2022/04/06/example1drawio.png" style="width: 405px; height: 246px;" />
+<img alt="" src="images/e008eb4ee782e231a9390d5c30933554e9524f750b54a6f123685e4180674eb3.png" style="width: 405px; height: 246px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,0,0,0],[0,1,0,1,0],[0,0,0,1,0]]
 <strong>Output:</strong> 0
