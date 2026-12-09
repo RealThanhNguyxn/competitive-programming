@@ -4,14 +4,14 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/01/01/example1.png" style="padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/e4ecae86f0c3707cebf11838f66cb3201af50ceb8def4bf98d285a38a1cee9ca.png" style="padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> grid = [[7,6,3],[6,6,1]], k = 18
 <strong>Output:</strong> 4
 <strong>Explanation:</strong> There are only 4 submatrices, shown in the image above, that contain the top-left element of grid, and have a sum less than or equal to 18.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/01/01/example21.png" style="padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/0dd133c33e401120e68e7e8a3455d246df1ae633702fbe4edf5dc105d1ce09fd.png" style="padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> grid = [[7,2,9],[1,5,0],[2,6,6]], k = 20
 <strong>Output:</strong> 6

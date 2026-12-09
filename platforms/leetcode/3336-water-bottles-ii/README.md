@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/01/28/exampleone1.png" style="width: 948px; height: 482px; padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/e0793184b50c78bbe6b2b4e1adf5aad769cfb1da627a23e6d0ee9f4c4963ee70.png" style="width: 948px; height: 482px; padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> numBottles = 13, numExchange = 6
 <strong>Output:</strong> 15
@@ -21,7 +21,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/01/28/example231.png" style="width: 990px; height: 642px; padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/cfe34f7d8f643553b06487e0f9e00027030be3e42f392037fb838855ed3219c0.png" style="width: 990px; height: 642px; padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> numBottles = 10, numExchange = 3
 <strong>Output:</strong> 13

@@ -13,7 +13,7 @@
 <strong>Input:</strong> m = 3, n = 3, coordinates = [[0,0]]
 <strong>Output:</strong> [3,1,0,0,0]
 <strong>Explanation:</strong> The grid looks like this:
-<img alt="" src="https://assets.leetcode.com/uploads/2023/06/18/screen-shot-2023-06-18-at-44656-am.png" style="width: 150px; height: 128px;" />
+<img alt="" src="images/ce79b1e1736e156e130aa62f89cab9abeecd30529c5a088cbc19734228cc35b0.png" style="width: 150px; height: 128px;" />
 There is only 1 block with one black cell, and it is the block starting with cell [0,0].
 The other 3 blocks start with cells [0,1], [1,0] and [1,1]. They all have zero black cells. 
 Thus, we return [3,1,0,0,0]. 
@@ -25,7 +25,7 @@ Thus, we return [3,1,0,0,0].
 <strong>Input:</strong> m = 3, n = 3, coordinates = [[0,0],[1,1],[0,2]]
 <strong>Output:</strong> [0,2,2,0,0]
 <strong>Explanation:</strong> The grid looks like this:
-<img alt="" src="https://assets.leetcode.com/uploads/2023/06/18/screen-shot-2023-06-18-at-45018-am.png" style="width: 150px; height: 128px;" />
+<img alt="" src="images/a8f1fd3dfe9cdf1cbc5bf9946735815f38ceaf1ff3e96fbf5470d83892690fb1.png" style="width: 150px; height: 128px;" />
 There are 2 blocks with two black cells (the ones starting with cell coordinates [0,0] and [0,1]).
 The other 2 blocks have starting cell coordinates of [1,0] and [1,1]. They both have 1 black cell.
 Therefore, we return [0,2,2,0,0].

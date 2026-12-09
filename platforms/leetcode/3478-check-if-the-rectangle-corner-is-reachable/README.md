@@ -14,7 +14,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/05/18/example2circle1.png" style="width: 346px; height: 264px;" /></p>
+<p><img alt="" src="images/b204359b588bfc620c8de9d45bf921be97cb26e4055aff70c16d88169c4de159.png" style="width: 346px; height: 264px;" /></p>
 
 <p>The black curve shows a possible path between <code>(0, 0)</code> and <code>(3, 4)</code>.</p>
 </div>
@@ -28,7 +28,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/05/18/example1circle.png" style="width: 346px; height: 264px;" /></p>
+<p><img alt="" src="images/d65ef3dd42f8ea7a4612a4473cfcf1f698bcb203b18029ae180135837ac770f9.png" style="width: 346px; height: 264px;" /></p>
 
 <p>No path exists from <code>(0, 0)</code> to <code>(3, 3)</code>.</p>
 </div>
@@ -42,7 +42,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/05/18/example0circle.png" style="width: 346px; height: 264px;" /></p>
+<p><img alt="" src="images/768a06cb61e09d63156c127498ae389e5c7a6c03628d9a8cf327547114640995.png" style="width: 346px; height: 264px;" /></p>
 
 <p>No path exists from <code>(0, 0)</code> to <code>(3, 3)</code>.</p>
 </div>
@@ -56,7 +56,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/04/rectangles.png" style="width: 346px; height: 264px;" /></p>
+<p><img alt="" src="images/d97e3636acd656bcee2826d6491867e024b9a1fd16f813585cf0a86348a2d019.png" style="width: 346px; height: 264px;" /></p>
 </div>
 
 <p>&nbsp;</p>

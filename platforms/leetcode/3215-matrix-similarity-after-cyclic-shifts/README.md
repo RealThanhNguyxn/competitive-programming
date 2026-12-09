@@ -6,13 +6,13 @@
 	<li><strong>Even-indexed</strong> rows (0, 2, 4, ...) are cyclically shifted to the left.</li>
 </ul>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/05/19/lshift.jpg" style="width: 283px; height: 90px;" /></p>
+<p><img src="images/b007f9e647ce00f267eea85a95bad64bd884407cb9ecbdb8a15e6d96e5cab61a.jpg" style="width: 283px; height: 90px;" /></p>
 
 <ul>
 	<li><strong>Odd-indexed</strong> rows (1, 3, 5, ...) are cyclically shifted to the right.</li>
 </ul>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/05/19/rshift-stlone.jpg" style="width: 283px; height: 90px;" /></p>
+<p><img src="images/fe64506d19018ec1aac606051ff123fea8cb20164dec1e43d29ba0ff6a69fd51.jpg" style="width: 283px; height: 90px;" /></p>
 
 <p>Return <code>true</code> if the final modified matrix after <code>k</code> steps is identical to the original matrix, and <code>false</code> otherwise.</p>
 
@@ -28,7 +28,7 @@
 
 <p>In each step left shift is applied to rows 0 and 2 (even indices), and right shift to row 1 (odd index).</p>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/05/19/t1-2.jpg" style="width: 857px; height: 150px;" /></p>
+<p><img src="images/150805968dbe62afdcb01e2ef2adbc2f25a0e233609d7f55109bbc4db88e0042.jpg" style="width: 857px; height: 150px;" /></p>
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
@@ -40,7 +40,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/05/19/t1-3.jpg" style="width: 632px; height: 150px;" /></p>
+<p><img src="images/fc2cae22b7845fc6e35a07b54ae7f42d401257197175302fe6955f3274dd35ed.jpg" style="width: 632px; height: 150px;" /></p>
 </div>
 
 <p><strong class="example">Example 3:</strong></p>

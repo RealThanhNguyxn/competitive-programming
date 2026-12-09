@@ -11,7 +11,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2023/04/18/graph.png" style="width: 300px; height: 300px;" /></strong></p>
+<p><strong class="example"><img alt="" src="images/abab17167f2382d9956a5040044d62be55c998b1aedebae4f9b55ea95baa3adc.png" style="width: 300px; height: 300px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 5, edges = [[4,1,-1],[2,0,-1],[0,3,-1],[4,3,-1]], source = 0, destination = 1, target = 5
@@ -21,7 +21,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2023/04/18/graph-2.png" style="width: 300px; height: 300px;" /></strong></p>
+<p><strong class="example"><img alt="" src="images/6fa674d42ef61c338d4eed07c91d54b567e73390946be136cc6981b44e84e888.png" style="width: 300px; height: 300px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 3, edges = [[0,1,-1],[0,2,5]], source = 0, destination = 2, target = 6
@@ -31,7 +31,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2023/04/19/graph-3.png" style="width: 300px; height: 300px;" /></strong></p>
+<p><strong class="example"><img alt="" src="images/994a4b822a748545a6c53e2f607d83a5106eae32b30090728ab4f0301ced6a74.png" style="width: 300px; height: 300px;" /></strong></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[1,0,4],[1,2,3],[2,3,5],[0,3,-1]], source = 0, destination = 2, target = 6

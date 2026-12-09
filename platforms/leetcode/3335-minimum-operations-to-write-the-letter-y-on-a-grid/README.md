@@ -20,7 +20,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/01/22/y2.png" style="width: 461px; height: 121px;" />
+<img alt="" src="images/9a7dcd8b9c7820c987ae9cc25acbd2a80afbf1780b2d07435de2a92782b0e206.png" style="width: 461px; height: 121px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,2,2],[1,1,0],[0,1,0]]
 <strong>Output:</strong> 3
@@ -29,7 +29,7 @@ It can be shown that 3 is the minimum number of operations needed to write Y on 
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/01/22/y3.png" style="width: 701px; height: 201px;" />
+<img alt="" src="images/07ccad4a7be5a0dd990f5f5d1dbf860578da5ff318b07530040e9c857fcfbf3c.png" style="width: 701px; height: 201px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,1,0,1,0],[2,1,0,1,2],[2,2,2,0,1],[2,2,2,2,2],[2,1,2,2,2]]
 <strong>Output:</strong> 12

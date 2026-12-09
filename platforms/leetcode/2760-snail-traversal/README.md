@@ -4,7 +4,7 @@
 
 <p>&nbsp;</p>
 
-<p><img alt="Traversal Diagram" src="https://assets.leetcode.com/uploads/2023/04/10/screen-shot-2023-04-10-at-100006-pm.png" style="width: 275px; height: 343px;" /></p>
+<p><img alt="Traversal Diagram" src="images/1d9215fb4f1b1b6bd751a9904c9111e464a90889a4d1a8e782fdaf9c596b5fcd.png" style="width: 275px; height: 343px;" /></p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>

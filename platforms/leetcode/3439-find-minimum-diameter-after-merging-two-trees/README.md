@@ -7,7 +7,7 @@
 <p>The <strong>diameter</strong> of a tree is the length of the <em>longest</em> path between any two nodes in the tree.</p>
 
 <p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong><img alt="" src="https://assets.leetcode.com/uploads/2024/04/22/example11-transformed.png" /></p>
+<p><strong class="example">Example 1:</strong><img alt="" src="images/3b3276c111ba3d7808b482a2fbbb89554a82dd978a01a09d6831307c202cde67.png" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">edges1 = [[0,1],[0,2],[0,3]], edges2 = [[0,1]]</span></p>
@@ -20,7 +20,7 @@
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/04/22/example211.png" />
+<img alt="" src="images/73a463c201eb0be59eebbfd8d1543b8ad26cc1f44a257260351ce956a809a0d2.png" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">edges1 = [[0,1],[0,2],[0,3],[2,4],[2,5],[3,6],[2,7]], edges2 = [[0,1],[0,2],[0,3],[2,4],[2,5],[3,6],[2,7]]</span></p>
 

@@ -7,10 +7,10 @@
 <p>Return <em>the <strong>minimum</strong> number of pushes needed to type </em><code>word</code> <em>after remapping the keys</em>.</p>
 
 <p>An example mapping of letters to keys on a telephone keypad is given below. Note that <code>1</code>, <code>*</code>, <code>#</code>, and <code>0</code> do <strong>not</strong> map to any letters.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/12/26/keypaddesc.png" style="width: 329px; height: 313px;" />
+<img alt="" src="images/a04afc00fa60084e1e8deab4c63b9b28e27b69f9f570815377edb5f4f28b6781.png" style="width: 329px; height: 313px;" />
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/12/26/keypadv1e1.png" style="width: 329px; height: 313px;" />
+<img alt="" src="images/abf5bc56c402b1dbadc9cc5975163d7fdf0841f0d5470b84d7f40e3ac42abd17.png" style="width: 329px; height: 313px;" />
 <pre>
 <strong>Input:</strong> word = &quot;abcde&quot;
 <strong>Output:</strong> 5
@@ -25,7 +25,7 @@ It can be shown that no other mapping can provide a lower cost.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/12/26/keypadv1e2.png" style="width: 329px; height: 313px;" />
+<img alt="" src="images/173fe0723f1f8f2fa023df9d487e5d1314c27b1b3a54258591814012a4be9780.png" style="width: 329px; height: 313px;" />
 <pre>
 <strong>Input:</strong> word = &quot;xycdefghij&quot;
 <strong>Output:</strong> 12

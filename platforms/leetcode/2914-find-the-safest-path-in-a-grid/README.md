@@ -17,7 +17,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/07/02/example1.png" style="width: 362px; height: 242px;" />
+<img alt="" src="images/e6cd372110c6455ead8c05f058dc7069d62a5b1a11594f2ea7dbea52f1037718.png" style="width: 362px; height: 242px;" />
 <pre>
 <strong>Input:</strong> grid = [[1,0,0],[0,0,0],[0,0,1]]
 <strong>Output:</strong> 0
@@ -25,7 +25,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/07/02/example2.png" style="width: 362px; height: 242px;" />
+<img alt="" src="images/616e002a4d4f50a6440fd6375470d3dac344779f9273b83449429018534654fe.png" style="width: 362px; height: 242px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,0,1],[0,0,0],[0,0,0]]
 <strong>Output:</strong> 2
@@ -35,7 +35,7 @@ It can be shown that there are no other paths with a higher safeness factor.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/07/02/example3.png" style="width: 362px; height: 242px;" />
+<img alt="" src="images/80c44d3c74681b0527c553b4d57475b489d2d38a4471be7bf220f7aee7b4ee1e.png" style="width: 362px; height: 242px;" />
 <pre>
 <strong>Input:</strong> grid = [[0,0,0,1],[0,0,0,0],[0,0,0,0],[1,0,0,0]]
 <strong>Output:</strong> 2

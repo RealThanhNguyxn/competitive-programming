@@ -11,7 +11,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img height="246" src="https://assets.leetcode.com/uploads/2023/08/26/image-20230826221104-3.png" width="312" /></p>
+<p><img height="246" src="images/e1d66158120903f74944bd2cedc03dec7148489269d86ef753cfc04a472efd3a.png" width="312" /></p>
 
 <pre>
 <strong>Input:</strong> n = 4, edges = [[2,0],[2,1],[1,3]]
@@ -29,7 +29,7 @@ So, answer[3] = 2.
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img height="217" src="https://assets.leetcode.com/uploads/2023/08/26/image-20230826225541-2.png" width="322" /></p>
+<p><img height="217" src="images/d2d58adacdc250f2ec0be1b3578c6569762e936b0f6baf3b1da22e2376f1be35.png" width="322" /></p>
 
 <pre>
 <strong>Input:</strong> n = 3, edges = [[1,2],[2,0]]

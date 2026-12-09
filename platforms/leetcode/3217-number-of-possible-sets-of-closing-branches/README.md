@@ -14,7 +14,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/11/08/example11.png" style="width: 221px; height: 191px;" />
+<img alt="" src="images/e5ff8b66704d5d8d0bd108f409be4e27f6068ba1ad942c01f344dc0f660fcb80.png" style="width: 221px; height: 191px;" />
 <pre>
 <strong>Input:</strong> n = 3, maxDistance = 5, roads = [[0,1,2],[1,2,10],[0,2,10]]
 <strong>Output:</strong> 5
@@ -28,7 +28,7 @@ It can be proven, that there are only 5 possible sets of closing branches.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/11/08/example22.png" style="width: 221px; height: 241px;" />
+<img alt="" src="images/43504129ba55a58d604ddf64b4bd05932e6262a8e4a380e8a52bc349b832ddae.png" style="width: 221px; height: 241px;" />
 <pre>
 <strong>Input:</strong> n = 3, maxDistance = 5, roads = [[0,1,20],[0,1,10],[1,2,2],[0,2,2]]
 <strong>Output:</strong> 7

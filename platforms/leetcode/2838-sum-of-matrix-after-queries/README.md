@@ -11,7 +11,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/05/11/exm1.png" style="width: 681px; height: 161px;" />
+<img alt="" src="images/4facb16ac4a4e5a00b59e96187e32c221bdcd4128ee9575b909d6284639d0d46.png" style="width: 681px; height: 161px;" />
 <pre>
 <strong>Input:</strong> n = 3, queries = [[0,0,1],[1,2,2],[0,2,3],[1,0,4]]
 <strong>Output:</strong> 23
@@ -19,7 +19,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/05/11/exm2.png" style="width: 681px; height: 331px;" />
+<img alt="" src="images/0c7c92847b2f103cbfdf307f89da16f58d63ee3b524dddc6c819359aa637ab4a.png" style="width: 681px; height: 331px;" />
 <pre>
 <strong>Input:</strong> n = 3, queries = [[0,0,4],[0,1,2],[1,0,1],[0,2,3],[1,2,1]]
 <strong>Output:</strong> 17

@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/11/09/screenshot-2023-11-10-012641.png" style="width: 600px; height: 233px;" />
+<img alt="" src="images/cd5c25677f581c453eebfa57dc35ba0384ee836eff0efcb352e43efcde88b452.png" style="width: 600px; height: 233px;" />
 <pre>
 <strong>Input:</strong> edges = [[0,1],[0,2],[0,3],[0,4],[0,5]], cost = [1,2,3,4,5,6]
 <strong>Output:</strong> [120,1,1,1,1,1]
@@ -21,7 +21,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/11/09/screenshot-2023-11-10-012614.png" style="width: 800px; height: 374px;" />
+<img alt="" src="images/3cfcbf390f1fb95497f5bd675d44c1682b8979d29a841f7073d839aad6c54f3b.png" style="width: 800px; height: 374px;" />
 <pre>
 <strong>Input:</strong> edges = [[0,1],[0,2],[1,3],[1,4],[1,5],[2,6],[2,7],[2,8]], cost = [1,4,2,3,5,7,8,-4,2]
 <strong>Output:</strong> [280,140,32,1,1,1,1,1,1]
@@ -33,7 +33,7 @@
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/11/09/screenshot-2023-11-10-012513.png" style="width: 300px; height: 277px;" />
+<img alt="" src="images/07899d666f12bb784acbba581485375f79a88cb4348b7a6a12ba6054b8c76954.png" style="width: 300px; height: 277px;" />
 <pre>
 <strong>Input:</strong> edges = [[0,1],[0,2]], cost = [1,2,-2]
 <strong>Output:</strong> [0,1,1]

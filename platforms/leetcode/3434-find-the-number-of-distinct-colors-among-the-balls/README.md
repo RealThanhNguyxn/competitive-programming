@@ -16,7 +16,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/04/17/ezgifcom-crop.gif" style="width: 455px; height: 145px;" /></p>
+<p><img alt="" src="images/f9845419e8f5cf47deb8fe319af90f304248b09edababe25a895098c4837cef2.gif" style="width: 455px; height: 145px;" /></p>
 
 <ul>
 	<li>After query 0, ball 1 has color 4.</li>
@@ -35,7 +35,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/04/17/ezgifcom-crop2.gif" style="width: 457px; height: 144px;" /></strong></p>
+<p><strong><img alt="" src="images/f376b94d53f61ea322a440c1542ec4ba03a9f719caff25c91821e2062e3017d4.gif" style="width: 457px; height: 144px;" /></strong></p>
 
 <ul>
 	<li>After query 0, ball 0 has color 1.</li>

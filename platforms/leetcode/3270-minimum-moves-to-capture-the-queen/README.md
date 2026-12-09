@@ -21,7 +21,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/12/21/ex1.png" style="width: 600px; height: 600px; padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/f1ae6600073c258d5134d9c0df2be6f0a7da043fecb698b58c9e2e3f329d85d6.png" style="width: 600px; height: 600px; padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> a = 1, b = 1, c = 8, d = 8, e = 2, f = 3
 <strong>Output:</strong> 2
@@ -30,7 +30,7 @@ It is impossible to capture the black queen in less than two moves since it is n
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/12/21/ex2.png" style="width: 600px; height: 600px;padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/6bec7214526247bbfed42142c667be2f37b2ea09c25652f52d996444dc776b8b.png" style="width: 600px; height: 600px;padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> a = 5, b = 3, c = 3, d = 4, e = 5, f = 2
 <strong>Output:</strong> 1

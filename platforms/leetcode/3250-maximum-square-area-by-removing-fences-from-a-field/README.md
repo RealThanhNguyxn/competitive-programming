@@ -11,7 +11,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2023/11/05/screenshot-from-2023-11-05-22-40-25.png" /></p>
+<p><img alt="" src="images/488a2aa0a8ded01b67294faa4181148c6c184720854bb6665dc5247f6607a3b3.png" /></p>
 
 <pre>
 <strong>Input:</strong> m = 4, n = 3, hFences = [2,3], vFences = [2]
@@ -21,7 +21,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2023/11/22/maxsquareareaexample1.png" style="width: 285px; height: 242px;" /></p>
+<p><img alt="" src="images/133dbc5a4016c76264d0e5d0915f300c18b6cc30a1ba1ca57863ae2a0fb6c188.png" style="width: 285px; height: 242px;" /></p>
 
 <pre>
 <strong>Input:</strong> m = 6, n = 7, hFences = [2], vFences = [4]

@@ -14,7 +14,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/16/brb.png" style="width: 300px; height: 240px; padding: 10px;" /></p>
+<p><img alt="" src="images/ba32c5df916b8bd8825184d0545bc1a6fad4419c7404bcd0c028038ce7a5a56b.png" style="width: 300px; height: 240px; padding: 10px;" /></p>
 
 <p>The only possible arrangement is shown above.</p>
 </div>
@@ -28,7 +28,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/16/br.png" style="width: 150px; height: 135px; padding: 10px;" /><br />
+<p><img alt="" src="images/ee77a7b9c7d7960cfae03dd05e4617d162c1e6e712568ec8d23361dd019a398e.png" style="width: 150px; height: 135px; padding: 10px;" /><br />
 The only possible arrangement is shown above.</p>
 </div>
 
@@ -49,7 +49,7 @@ The only possible arrangement is shown above.</p>
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/16/br.png" style="width: 150px; height: 135px; padding: 10px;" /><br />
+<p><img alt="" src="images/ee77a7b9c7d7960cfae03dd05e4617d162c1e6e712568ec8d23361dd019a398e.png" style="width: 150px; height: 135px; padding: 10px;" /><br />
 The only possible arrangement is shown above.</p>
 </div>
 

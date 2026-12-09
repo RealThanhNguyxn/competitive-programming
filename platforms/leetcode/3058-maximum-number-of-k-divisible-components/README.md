@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/08/07/example12-cropped2svg.jpg" style="width: 1024px; height: 453px;" />
+<img alt="" src="images/584d212dbe5c187ed791976b6708411c5f7d0613a480d6d0c9358c2f62967a58.jpg" style="width: 1024px; height: 453px;" />
 <pre>
 <strong>Input:</strong> n = 5, edges = [[0,2],[1,2],[1,3],[2,4]], values = [1,8,1,4,4], k = 6
 <strong>Output:</strong> 2
@@ -18,7 +18,7 @@
 It can be shown that no other valid split has more than 2 connected components.</pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/08/07/example21svg-1.jpg" style="width: 999px; height: 338px;" />
+<img alt="" src="images/3d1ec055d604d52d0849e902d819084c3da4b5539260f36445c520b1d3c3d4e2.jpg" style="width: 999px; height: 338px;" />
 <pre>
 <strong>Input:</strong> n = 7, edges = [[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]], values = [3,0,6,1,5,2,1], k = 3
 <strong>Output:</strong> 3

@@ -19,7 +19,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/01/04/example1alicebob.png" style="width: 427px; height: 350px;" /></p>
+<p><img src="images/1dca7008e361d33e3c053003ec535b77e96415b9c4b66e8bcb70e4d3a77d9e8c.png" style="width: 427px; height: 350px;" /></p>
 
 <p>There is no way to choose <code>A</code> and <code>B</code> such that&nbsp;<code>A</code> is on the upper left side of <code>B</code>.</p>
 </div>
@@ -33,7 +33,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img height="365" src="https://assets.leetcode.com/uploads/2024/06/25/t2.jpg" width="1321" /></p>
+<p><img height="365" src="images/56d77982f1af5882a678f3a39195ec798e057b3e5bc2837d4ff1fe658abb192f.jpg" width="1321" /></p>
 
 <ul>
 	<li>The left one is the pair <code>(points[1], points[0])</code>, where <code>points[1]</code> is on the upper left side of <code>points[0]</code> and the rectangle is empty.</li>
@@ -51,7 +51,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/06/25/t3.jpg" style="width: 1269px; height: 350px;" /></p>
+<p><img src="images/eb72feb74e584363fa7a52e73e1a87d312c70ddb9d16e2c694087eee2d9428ef.jpg" style="width: 1269px; height: 350px;" /></p>
 
 <ul>
 	<li>The left one is the pair <code>(points[2], points[0])</code>, where <code>points[2]</code> is on the upper left side of <code>points[0]</code> and there are no other points on the line they form. Note that it is a valid state when the two points form a line.</li>

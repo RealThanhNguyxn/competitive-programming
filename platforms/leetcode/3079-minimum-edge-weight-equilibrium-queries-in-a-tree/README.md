@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/08/11/graph-6-1.png" style="width: 339px; height: 344px;" />
+<img alt="" src="images/73d239c6e210d8734ff9c2ab98b474b6542a1335bbd5db9a62a715bd9cd318db.png" style="width: 339px; height: 344px;" />
 <pre>
 <strong>Input:</strong> n = 7, edges = [[0,1,1],[1,2,1],[2,3,1],[3,4,2],[4,5,2],[5,6,2]], queries = [[0,3],[3,6],[2,6],[0,6]]
 <strong>Output:</strong> [0,0,1,3]
@@ -25,7 +25,7 @@ For each queries[i], it can be shown that answer[i] is the minimum number of ope
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/08/11/graph-9-1.png" style="width: 472px; height: 370px;" />
+<img alt="" src="images/df90a7cbe36e0792c09f599af373ec98665d0d165c89e76fa4aae2940442e9d7.png" style="width: 472px; height: 370px;" />
 <pre>
 <strong>Input:</strong> n = 8, edges = [[1,2,6],[1,3,4],[2,4,6],[2,5,3],[3,6,6],[3,0,8],[7,0,2]], queries = [[4,6],[0,4],[6,5],[7,4]]
 <strong>Output:</strong> [1,2,2,3]

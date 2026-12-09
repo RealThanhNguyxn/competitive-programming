@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/09/18/ex1-copy.png" style="width: 60px; height: 316px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem;" />
+<img alt="" src="images/2873256a82b6365d220110f60fd8ae87c3067dd225a8e954a3dbd8a431aadb3f.png" style="width: 60px; height: 316px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem;" />
 <pre>
 <strong>Input:</strong> edges = [[0,1],[1,2],[2,3]], coins = [10,10,3,3], k = 5
 <strong>Output:</strong> 11                        
@@ -26,7 +26,7 @@ It can be shown that the maximum points we can get after collecting coins from a
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<strong class="example"> <img alt="" src="https://assets.leetcode.com/uploads/2023/09/18/ex2.png" style="width: 140px; height: 147px; padding: 10px; background: #fff; border-radius: .5rem;" /></strong>
+<strong class="example"> <img alt="" src="images/5b6eddddc868c58caa29d087c8d14549ef101afc938b496cb35f8a3aa8d6d09b.png" style="width: 140px; height: 147px; padding: 10px; background: #fff; border-radius: .5rem;" /></strong>
 
 <pre>
 <strong>Input:</strong> edges = [[0,1],[0,2]], coins = [8,4,4], k = 0

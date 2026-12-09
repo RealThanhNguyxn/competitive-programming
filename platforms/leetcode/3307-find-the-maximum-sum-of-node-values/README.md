@@ -16,7 +16,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/11/09/screenshot-2023-11-10-012513.png" style="width: 300px; height: 277px;padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/07899d666f12bb784acbba581485375f79a88cb4348b7a6a12ba6054b8c76954.png" style="width: 300px; height: 277px;padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> nums = [1,2,1], k = 3, edges = [[0,1],[0,2]]
 <strong>Output:</strong> 6
@@ -27,7 +27,7 @@ It can be shown that 6 is the maximum achievable sum of values.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/01/09/screenshot-2024-01-09-220017.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 300px; height: 239px;" />
+<img alt="" src="images/7294818c3d6f7545aca71eda52606ec0aea17bd5bfc1be8bb41896af746293af.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 300px; height: 239px;" />
 <pre>
 <strong>Input:</strong> nums = [2,3], k = 7, edges = [[0,1]]
 <strong>Output:</strong> 9
@@ -38,7 +38,7 @@ It can be shown that 9 is the maximum achievable sum of values.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/11/09/screenshot-2023-11-10-012641.png" style="width: 600px; height: 233px;padding: 10px; background: #fff; border-radius: .5rem;" />
+<img alt="" src="images/cd5c25677f581c453eebfa57dc35ba0384ee836eff0efcb352e43efcde88b452.png" style="width: 600px; height: 233px;padding: 10px; background: #fff; border-radius: .5rem;" />
 <pre>
 <strong>Input:</strong> nums = [7,7,7,7,7,7], k = 3, edges = [[0,1],[0,2],[0,3],[0,4],[0,5]]
 <strong>Output:</strong> 42

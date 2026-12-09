@@ -13,7 +13,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/04/04/binaryytreeedrawio-4.png" />
+<img alt="" src="images/c71d0854189495e8c3e33374af106ff0c85d0d3f90032c0be61c538f3eac5783.png" />
 <pre>
 <strong>Input:</strong> n = 7, cost = [1,5,2,2,3,3,1]
 <strong>Output:</strong> 6
@@ -27,7 +27,7 @@ It can be shown that this is the minimum answer we can achieve.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/04/04/binaryytreee2drawio.png" style="width: 205px; height: 151px;" />
+<img alt="" src="images/c00a2a41a6f0c898158d24c3e54bc186d32453fe9eeec704e723f3df14751dbe.png" style="width: 205px; height: 151px;" />
 <pre>
 <strong>Input:</strong> n = 3, cost = [5,3,3]
 <strong>Output:</strong> 0

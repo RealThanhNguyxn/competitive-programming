@@ -8,7 +8,7 @@
 
 <p>If instead&nbsp;<code>t = 35ms</code>, The 1st call would be cancelled, the 2nd would be executed at&nbsp;<code>95ms</code>, and the 3rd would be executed at&nbsp;<code>135ms</code>.</p>
 
-<p><img alt="Debounce Schematic" src="https://assets.leetcode.com/uploads/2023/04/08/screen-shot-2023-04-08-at-11048-pm.png" style="width: 800px; height: 242px;" /></p>
+<p><img alt="Debounce Schematic" src="images/f9006b60f71bfc790d63f4cae54d1834139048ebb12f96f270499b06dcae3cf9.png" style="width: 800px; height: 242px;" /></p>
 
 <p>The above diagram&nbsp;shows how debounce will transform&nbsp;events. Each rectangle represents 100ms and the debounce time is 400ms. Each color represents a different set of inputs.</p>
 

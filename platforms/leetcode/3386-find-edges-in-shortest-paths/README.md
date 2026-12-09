@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/03/05/graph35drawio-1.png" style="height: 129px; width: 250px;" />
+<img alt="" src="images/75c9e1b575de09eb264f8256b3808d6f13c35b45a352457e459f24737916fbc0.png" style="height: 129px; width: 250px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 6, edges = [[0,1,4],[0,2,1],[1,3,2],[1,4,3],[1,5,1],[2,3,1],[3,5,3],[4,5,2]]</span></p>
 
@@ -26,7 +26,7 @@
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/03/05/graphhhh.png" style="width: 185px; height: 136px;" />
+<img alt="" src="images/004b9961d18766af49b67a3435be9999641ea61b4c98dd3571193bb87fb28409.png" style="width: 185px; height: 136px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 4, edges = [[2,0,1],[0,1,1],[0,3,4],[3,2,2]]</span></p>
 

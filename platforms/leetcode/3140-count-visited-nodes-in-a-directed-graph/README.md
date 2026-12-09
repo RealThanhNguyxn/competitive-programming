@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/08/31/graaphdrawio-1.png" />
+<img alt="" src="images/143ddaf5e737870f694c7fd65e73e0d472a73818d837e94fefadb1eed667ee98.png" />
 <pre>
 <strong>Input:</strong> edges = [1,2,0,0]
 <strong>Output:</strong> [3,3,3,4]
@@ -24,7 +24,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/08/31/graaph2drawio.png" style="width: 191px; height: 251px;" />
+<img alt="" src="images/8a2d307e4e89af55c4262786229effb4da608a001698e506e79db10ae98ebcda.png" style="width: 191px; height: 251px;" />
 <pre>
 <strong>Input:</strong> edges = [1,2,3,4,0]
 <strong>Output:</strong> [5,5,5,5,5]

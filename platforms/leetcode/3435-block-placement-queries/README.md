@@ -19,7 +19,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/04/22/example0block.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 309px; height: 129px;" /></strong></p>
+<p><strong><img alt="" src="images/e12774e5cccd1ac5b3a8ba7599142e60d275ef5a3eb2048396964c3b64526890.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 309px; height: 129px;" /></strong></p>
 
 <p>For query 0, place an obstacle at <code>x = 2</code>. A block of size at most 2 can be placed before <code>x = 3</code>.</p>
 </div>
@@ -33,7 +33,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/04/22/example1block.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 310px; height: 130px;" /></strong></p>
+<p><strong><img alt="" src="images/350f3a44bb60b7c97c6ce1848bc33392dc45c08b360074b982896dcd833d2384.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 310px; height: 130px;" /></strong></p>
 
 <ul>
 	<li>Place an obstacle at <code>x = 7</code> for query 0. A block of size at most 7 can be placed before <code>x = 7</code>.</li>

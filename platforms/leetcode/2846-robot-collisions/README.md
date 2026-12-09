@@ -17,7 +17,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img height="169" src="https://assets.leetcode.com/uploads/2023/05/15/image-20230516011718-12.png" width="808" /></p>
+<p><img height="169" src="images/c8751fd8fac734981cbd5a56ecd2113073b96d01cfd0a22a810bdc3121aa2492.png" width="808" /></p>
 
 <pre>
 <strong>Input:</strong> positions = [5,4,3,2,1], healths = [2,17,9,15,10], directions = &quot;RRRRR&quot;
@@ -27,7 +27,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img height="176" src="https://assets.leetcode.com/uploads/2023/05/15/image-20230516004433-7.png" width="717" /></p>
+<p><img height="176" src="images/4e1cd7d578ce6013b3459f387b8e7faa4d17978c8510b384fa73476990731054.png" width="717" /></p>
 
 <pre>
 <strong>Input:</strong> positions = [3,5,2,6], healths = [10,10,15,12], directions = &quot;RLRL&quot;
@@ -37,7 +37,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><img height="172" src="https://assets.leetcode.com/uploads/2023/05/15/image-20230516005114-9.png" width="732" /></p>
+<p><img height="172" src="images/ac656dc89460e6468aa7299bd365283bf9d99853b68884faea52f2e12e7eef44.png" width="732" /></p>
 
 <pre>
 <strong>Input:</strong> positions = [1,2,5,6], healths = [10,10,11,11], directions = &quot;RLRL&quot;

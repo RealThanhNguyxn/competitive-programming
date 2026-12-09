@@ -1,6 +1,6 @@
 <p>Alice and Bob are playing a turn-based game on a field, with two lanes of flowers between them. There are <code>x</code> flowers in the first lane between Alice and Bob, and <code>y</code> flowers in the second lane between them.</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/08/27/3021.png" style="width: 300px; height: 150px;" /></p>
+<p><img alt="" src="images/2642f28685e68a9941afa89ac90b459cfed8dcfe8b4461933a6603cb6043f7b0.png" style="width: 300px; height: 150px;" /></p>
 
 <p>The game proceeds as follows:</p>
 

@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/07/18/ex1_copy.png" style="width: 641px; height: 181px;" />
+<img alt="" src="images/a44280bedf8eaa2d6312e6ddcef8803dd9c74944f502aa08d0fa07565f78b535.png" style="width: 641px; height: 181px;" />
 <pre>
 <strong>Input:</strong> head = [18,6,10,3]
 <strong>Output:</strong> [18,6,6,2,10,1,3]
@@ -20,7 +20,7 @@ There are no more adjacent nodes, so we return the linked list.
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/07/18/ex2_copy1.png" style="width: 51px; height: 191px;" />
+<img alt="" src="images/683aeb1b1a022a54fbfc2c345f5bbb8119d2ba731734c271fae1a8b120896567.png" style="width: 51px; height: 191px;" />
 <pre>
 <strong>Input:</strong> head = [7]
 <strong>Output:</strong> [7]

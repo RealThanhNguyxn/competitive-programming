@@ -13,7 +13,7 @@
 <p><strong>Output:</strong> <span class="example-io">11</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/05/11/one.png" style="width: 300px; height: 200px;" />
+<img alt="" src="images/8642990a407224062caa32dadac5b349d00e3c59ac364b55bf8001d59a8a74b2.png" style="width: 300px; height: 200px;" />
 <p>In the first operation, we color all cells in column 1 down to row 3, and in the second operation, we color all cells in column 4 down to the last row. The score of the resulting grid is <code>grid[3][0] + grid[1][2] + grid[3][3]</code> which is equal to 11.</p>
 </div>
 
@@ -25,7 +25,7 @@
 <p><strong>Output:</strong> <span class="example-io">94</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/05/11/two-1.png" style="width: 300px; height: 200px;" />
+<img alt="" src="images/4a15025299d6db5e676a971c96e38a17476e00d30f8783eb584efcc8c14b20a7.png" style="width: 300px; height: 200px;" />
 <p>We perform operations on 1, 2, and 3 down to rows 1, 4, and 0, respectively. The score of the resulting grid is <code>grid[0][0] + grid[1][0] + grid[2][1] + grid[4][1] + grid[1][3] + grid[2][3] + grid[3][3] + grid[4][3] + grid[0][4]</code> which is equal to 94.</p>
 </div>
 

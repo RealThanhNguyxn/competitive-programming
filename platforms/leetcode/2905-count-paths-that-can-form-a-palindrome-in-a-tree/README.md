@@ -9,7 +9,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2023/07/15/treedrawio-8drawio.png" style="width: 281px; height: 181px;" /></p>
+<p><img alt="" src="images/4fdc226080661d66425db44019644a91dcf83dc1ad8a7d580d5bdb91149e2ce0.png" style="width: 281px; height: 181px;" /></p>
 
 <pre>
 <strong>Input:</strong> parent = [-1,0,0,1,1,2], s = &quot;acaabc&quot;

@@ -20,7 +20,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2023/12/21/example0corrected.png" style="width: 832px; height: 275px;" /></p>
+<p><img alt="" src="images/f9c9cbbeb9aafdf1ce5fb4b4668c9870de9a62f784a2b7a2662c4f9ce8cff23a.png" style="width: 832px; height: 275px;" /></p>
 
 <p>There are two regions as illustrated above. The average intensity of the first region is 9, while the average intensity of the second region is 9.67 which is rounded down to 9. The average intensity of both of the regions is (9 + 9) / 2 = 9. As all the pixels belong to either region 1, region 2, or both of them, the intensity of every pixel in the result is 9.</p>
 
@@ -36,7 +36,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2023/12/21/example1corrected.png" /></p>
+<p><img src="images/b2a2977a135015beca96bbb476a3128941f89d03c070294897e2fcef343af82d.png" /></p>
 
 <p>There are two regions as illustrated above. The average intensity of the first region is 25, while the average intensity of the second region is 30. The average intensity of both of the regions is (25 + 30) / 2 = 27.5 which is rounded down to 27.</p>
 

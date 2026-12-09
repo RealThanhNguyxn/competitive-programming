@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/10/11/graph-13-1.png" style="width: 515px; height: 443px;" />
+<img alt="" src="images/b01249a14f3546fc87420e832394bbb06fb4f17310b3986b9349bbffdbcb0754.png" style="width: 515px; height: 443px;" />
 <pre>
 <strong>Input:</strong> edges = [[0,1],[0,2],[0,3],[2,4],[4,5]], values = [5,2,5,2,1,1]
 <strong>Output:</strong> 11
@@ -23,7 +23,7 @@ It can be shown that 11 is the maximum score obtainable by performing any number
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2023/10/11/graph-14-2.png" style="width: 522px; height: 245px;" />
+<img alt="" src="images/9d3d2e900d7a8a30b3c551f7276e5748d7ea98db34615f294f387ea3c7813f8f.png" style="width: 522px; height: 245px;" />
 <pre>
 <strong>Input:</strong> edges = [[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]], values = [20,10,9,7,4,3,5]
 <strong>Output:</strong> 40
