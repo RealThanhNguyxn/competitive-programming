@@ -25,7 +25,7 @@
 	<li>For <code>i = 3</code>, connect node 3 from the first tree to node 0 from the second tree.</li>
 	<li>For <code>i = 4</code>, connect node 4 from the first tree to node 4 from the second tree.</li>
 </ul>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/09/24/3982-1.png" style="width: 600px; height: 169px;" /></div>
+<img alt="" src="images/a7261ab6fdbca7762849712c064ee1488a435fefde9e5dda3d29bc2e485a04ee.png" style="width: 600px; height: 169px;" /></div>
 
 <p><strong class="example">Example 2:</strong></p>
 
@@ -37,7 +37,7 @@
 <p><strong>Explanation:</strong></p>
 
 <p>For every <code>i</code>, connect node <code>i</code> of the first tree with any node of the second tree.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/09/24/3928-2.png" style="height: 281px; width: 500px;" /></div>
+<img alt="" src="images/83a115f2dc25e02b3ca0eec22f38bdcdf19b8027654d9ac588293686c4b29560.png" style="height: 281px; width: 500px;" /></div>
 
 <p>&nbsp;</p>
 <p><strong>Constraints:</strong></p>

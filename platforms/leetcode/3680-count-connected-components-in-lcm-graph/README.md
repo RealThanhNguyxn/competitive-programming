@@ -18,7 +18,7 @@
 
 <p><strong>Explanation:</strong>&nbsp;</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/10/31/example0.png" style="width: 250px; height: 251px;" /></p>
+<p><img alt="" src="images/b4089e9abff6d62099fd49ca659a4d416498f05022c561116919f93095305b99.png" style="width: 250px; height: 251px;" /></p>
 
 <p>&nbsp;</p>
 
@@ -34,7 +34,7 @@
 
 <p><strong>Explanation:</strong>&nbsp;</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/10/31/example1.png" style="width: 250px; height: 252px;" /></p>
+<p><img alt="" src="images/8b8349a0f8c01e081a2d2536880db104ea846510a3389f6e16dfe17ff472dcd7.png" style="width: 250px; height: 252px;" /></p>
 
 <p>The two connected components are <code>(2, 3, 4, 8, 9)</code>, and <code>(12)</code>.</p>
 </div>

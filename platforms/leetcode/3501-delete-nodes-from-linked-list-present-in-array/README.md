@@ -10,7 +10,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/06/11/linkedlistexample0.png" style="width: 400px; height: 66px;" /></strong></p>
+<p><strong><img alt="" src="images/1a332911542112f8ada36aa7e3a5557c17d24cbbbd1637f8972846587200510c.png" style="width: 400px; height: 66px;" /></strong></p>
 
 <p>Remove the nodes with values 1, 2, and 3.</p>
 </div>
@@ -24,7 +24,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/11/linkedlistexample1.png" style="height: 62px; width: 450px;" /></p>
+<p><img alt="" src="images/81acf77eef3657a88a574a8c15ed8850011b33f0b4174239948c0cbbea833742.png" style="height: 62px; width: 450px;" /></p>
 
 <p>Remove the nodes with value 1.</p>
 </div>
@@ -38,7 +38,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/06/11/linkedlistexample2.png" style="width: 400px; height: 83px;" /></strong></p>
+<p><strong><img alt="" src="images/81658557305b411b0c9c1658cd7dfb506e7d552b099108b5bb062473f7abecdc.png" style="width: 400px; height: 83px;" /></strong></p>
 
 <p>No node has value 5.</p>
 </div>

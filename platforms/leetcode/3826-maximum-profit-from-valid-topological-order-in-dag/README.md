@@ -18,7 +18,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/10/screenshot-2025-03-11-at-021131.png" style="width: 200px; height: 89px;" /></p>
+<p><img src="images/4300ece7e0821cfe0595ea3b43ac23716f5cc3f8e866901f08f1f543083acc3c.png" style="width: 200px; height: 89px;" /></p>
 
 <p>Node 1 depends on node 0, so a valid order is <code>[0, 1]</code>.</p>
 
@@ -62,7 +62,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/03/10/screenshot-2025-03-11-at-023558.png" style="width: 200px; height: 124px;" /></p>
+<p><img alt="" src="images/16f115737bd400534e8449ae185a90a45cd0346a38b52cdbc900cf4ec27f19cf.png" style="width: 200px; height: 124px;" /></p>
 
 <p>Nodes 1 and 2 depend on node 0, so the most optimal valid order is <code>[0, 2, 1]</code>.</p>
 

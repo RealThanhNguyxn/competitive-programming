@@ -7,7 +7,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/04/telegram-cloud-photo-size-5-6212982906394101085-m.jpg" style="width: 200px; height: 204px;" /></p>
+<p><img src="images/9def8a6e0847f92e2ef64bd8221ab8f0e9a7836e755bd81d618680ce527164ff.jpg" style="width: 200px; height: 204px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 3, buildings = [[1,2],[2,2],[3,2],[2,1],[2,3]]</span></p>
@@ -32,7 +32,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/04/telegram-cloud-photo-size-5-6212982906394101086-m.jpg" style="width: 200px; height: 204px;" /></p>
+<p><img src="images/47c15734b4104b9caec4db8e0bd1b34272b8c4bdd8de6c1dac8b0aee0987562c.jpg" style="width: 200px; height: 204px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 3, buildings = [[1,1],[1,2],[2,1],[2,2]]</span></p>
@@ -48,7 +48,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/16/telegram-cloud-photo-size-5-6248862251436067566-x.jpg" style="width: 202px; height: 205px;" /></p>
+<p><img src="images/9e59102ce5232c7c5f2a156187535c8c4cc980fc2afde12ceef3f213370569e6.jpg" style="width: 202px; height: 205px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 5, buildings = [[1,3],[3,2],[3,3],[3,5],[5,3]]</span></p>

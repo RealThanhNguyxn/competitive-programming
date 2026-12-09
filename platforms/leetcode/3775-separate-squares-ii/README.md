@@ -16,7 +16,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/01/15/4065example1drawio.png" style="width: 269px; height: 203px;" /></p>
+<p><img alt="" src="images/e4bd5c20ff438a1a0c7d5b5132f942b0e3a47a192d7af17351f5055f3e397007.png" style="width: 269px; height: 203px;" /></p>
 
 <p>Any horizontal line between <code>y = 1</code> and <code>y = 2</code> results in an equal split, with 1 square unit above and 1 square unit below. The minimum y-value is 1.</p>
 </div>
@@ -30,7 +30,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/01/15/4065example2drawio.png" style="width: 269px; height: 203px;" /></p>
+<p><img alt="" src="images/2792cce183338003a8232280abe37def265f277fedbe7e77b5c10592bdd3bbf0.png" style="width: 269px; height: 203px;" /></p>
 
 <p>Since the blue square overlaps with the red square, it will not be counted again. Thus, the line <code>y = 1</code> splits the squares into two equal parts.</p>
 </div>

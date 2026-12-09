@@ -13,7 +13,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/23/screenshot-2025-03-24-at-060006.png" style="width: 200px; height: 72px;" /></p>
+<p><img src="images/a9d205ed58e0e3d66471186365ddb6b7ef8713b59350474b324b6641fd33bd3f.png" style="width: 200px; height: 72px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">edges = [[1,2]]</span></p>
@@ -30,7 +30,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/23/screenshot-2025-03-24-at-055820.png" style="width: 220px; height: 207px;" /></p>
+<p><img src="images/07bd02a794fc5675551a32d154c047ddb8491232d6dd314cee120fbef036d326.png" style="width: 220px; height: 207px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">edges = [[1,2],[1,3],[3,4],[3,5]]</span></p>

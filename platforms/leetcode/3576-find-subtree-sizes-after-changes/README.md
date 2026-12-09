@@ -21,7 +21,7 @@
 <p><strong>Output:</strong> <span class="example-io">[6,3,1,1,1,1]</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/08/15/graphex1drawio.png" style="width: 230px; height: 277px;" />
+<img alt="" src="images/af28bc78d9d9bb8f6e9a26ec72d674af8d2c4e046419a3cb6e858a648133c1bb.png" style="width: 230px; height: 277px;" />
 <p>The parent of node 3 will change from node 1 to node 0.</p>
 </div>
 
@@ -33,7 +33,7 @@
 <p><strong>Output:</strong> <span class="example-io">[5,2,1,1,1]</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/08/20/exgraph2drawio.png" style="width: 160px; height: 308px;" />
+<img alt="" src="images/dc7c33cdd2f3b653cc54a401ab36945ec9f3d4e1e497622e657b2a3bf030d32d.png" style="width: 160px; height: 308px;" />
 <p>The following changes will happen at the same time:</p>
 
 <ul>

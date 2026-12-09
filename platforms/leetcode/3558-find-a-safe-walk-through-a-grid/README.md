@@ -19,7 +19,7 @@
 <p><strong>Explanation:</strong></p>
 
 <p>The final cell can be reached safely by walking along the gray cells below.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/08/04/3868_examples_1drawio.png" style="width: 301px; height: 121px;" /></div>
+<img alt="" src="images/b9c36ee199eba72c5600f66a3dec5c70ddee50f31966bb883cbd41b33897ed13.png" style="width: 301px; height: 121px;" /></div>
 
 <p><strong class="example">Example 2:</strong></p>
 
@@ -31,7 +31,7 @@
 <p><strong>Explanation:</strong></p>
 
 <p>A minimum of 4 health points is needed to reach the final cell safely.</p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/08/04/3868_examples_2drawio.png" style="width: 361px; height: 161px;" /></div>
+<img alt="" src="images/06203bb4e5c3d49baa61dd22c9c20c0d227e4cdca921053206392d3061024b3f.png" style="width: 361px; height: 161px;" /></div>
 
 <p><strong class="example">Example 3:</strong></p>
 
@@ -44,7 +44,7 @@
 
 <p>The final cell can be reached safely by walking along the gray cells below.</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/04/3868_examples_3drawio.png" style="width: 181px; height: 121px;" /></p>
+<p><img alt="" src="images/8d106a13b9a59cbb8f1e08cfea01dd8b3b45bb6fdc7b5f7d2a4881c2e72167fc.png" style="width: 181px; height: 121px;" /></p>
 
 <p>Any path that does not go through the cell <code>(1, 1)</code> is unsafe since your health will drop to 0 when reaching the final cell.</p>
 </div>

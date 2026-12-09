@@ -2,7 +2,7 @@
 
 <p>Below is the chessboard for reference.</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/07/17/screenshot-2021-02-20-at-22159-pm.png" style="width: 400px; height: 396px;" /></p>
+<p><img alt="" src="images/f43fb74b1cbe7c80d5237bd108bc83b7eade66f472a74a77c96d15fd9dff30cf.png" style="width: 400px; height: 396px;" /></p>
 
 <p>Return <code>true</code> if these two squares have the same color and <code>false</code> otherwise.</p>
 

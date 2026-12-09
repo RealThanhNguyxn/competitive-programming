@@ -29,7 +29,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/04/15/powergrid.jpg" style="width: 361px; height: 42px;" /></p>
+<p><img alt="" src="images/73130d79b935b14f15eaeca647921c936fcba4ab88ee62a7f9b5d14b4db329e6.jpg" style="width: 361px; height: 42px;" /></p>
 
 <ul>
 	<li data-end="223" data-start="143">Initially, all stations <code>{1, 2, 3, 4, 5}</code> are online and form a single power grid.</li>

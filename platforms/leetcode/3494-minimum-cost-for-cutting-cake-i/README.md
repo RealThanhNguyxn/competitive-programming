@@ -30,7 +30,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/04/ezgifcom-animated-gif-maker-1.gif" style="width: 280px; height: 320px;" /></p>
+<p><img alt="" src="images/02fe9055bb9949e0bf832b08e303b22264a9376e87940c44e7a7de99fadf6d53.gif" style="width: 280px; height: 320px;" /></p>
 
 <ul>
 	<li>Perform a cut on the vertical line 0 with cost 5, current total cost is 5.</li>

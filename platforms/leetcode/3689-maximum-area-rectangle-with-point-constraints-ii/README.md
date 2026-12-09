@@ -20,7 +20,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong class="example"><img alt="Example 1 diagram" src="https://assets.leetcode.com/uploads/2024/11/02/example1.png" style="width: 229px; height: 228px;" /></strong></p>
+<p><strong class="example"><img alt="Example 1 diagram" src="images/3f36b91a12e88a2272fe6a5e3d29aaaf877a448483c3cae9ce0ded0a72421a82.png" style="width: 229px; height: 228px;" /></strong></p>
 
 <p>We can make a rectangle with these 4 points as corners and there is no other point that lies inside or on the border. Hence, the maximum possible area would be 4.</p>
 </div>
@@ -34,7 +34,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong class="example"><img alt="Example 2 diagram" src="https://assets.leetcode.com/uploads/2024/11/02/example2.png" style="width: 229px; height: 228px;" /></strong></p>
+<p><strong class="example"><img alt="Example 2 diagram" src="images/f7174a50146506687e44b0db9e167b20e829b1d888ee011b9e8c1a4e51b5a475.png" style="width: 229px; height: 228px;" /></strong></p>
 
 <p>There is only one rectangle possible is with points <code>[1,1], [1,3], [3,1]</code> and <code>[3,3]</code> but <code>[2,2]</code> will always lie inside it. Hence, returning -1.</p>
 </div>
@@ -48,7 +48,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong class="example"><img alt="Example 3 diagram" src="https://assets.leetcode.com/uploads/2024/11/02/example3.png" style="width: 229px; height: 228px;" /></strong></p>
+<p><strong class="example"><img alt="Example 3 diagram" src="images/c90e3e4a50261e810f10eeff9520b283fd31722b317946812f1e0e721b4b6a04.png" style="width: 229px; height: 228px;" /></strong></p>
 
 <p>The maximum area rectangle is formed by the points <code>[1,3], [1,2], [3,2], [3,3]</code>, which has an area of 2. Additionally, the points <code>[1,1], [1,2], [3,1], [3,2]</code> also form a valid rectangle with the same area.</p>
 </div>

@@ -19,7 +19,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/10/30/test1drawio.png" style="width: 250px; height: 250px;" /></p>
+<p><img alt="" src="images/5a0141606ea71e648ea2532e68ef9ee5e882c026066b5f0c58fef39cdc7b0a7b.png" style="width: 250px; height: 250px;" /></p>
 
 <ul>
 	<li>Node 2 has edges with 3 other nodes. We remove the edge <code>[0, 2, 2]</code>, ensuring that no node has edges with more than <code>k = 2</code> nodes.</li>

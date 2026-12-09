@@ -18,7 +18,7 @@
 
 <h4>In the image below, nodes are colored by their corresponding values in <code>nums</code></h4>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/11/02/tree3.jpeg" style="width: 250px; height: 350px;" /></p>
+<p><img alt="" src="images/07ce48e1b2098b34d8d45eb244a90f94e5b727530c1f1a65af18656ae1497c33.jpg" style="width: 250px; height: 350px;" /></p>
 
 <p>The longest special paths are <code>2 -&gt; 5</code> and <code>0 -&gt; 1 -&gt; 4</code>, both having a length of 6. The minimum number of nodes across all longest special paths is 2.</p>
 </div>
@@ -32,7 +32,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/11/02/tree4.jpeg" style="width: 190px; height: 75px;" /></p>
+<p><img alt="" src="images/c16c8caf5b3d68a8cb476696dd21f977e1ec6615b0bd72cd1f88b5fc37247e2b.jpg" style="width: 190px; height: 75px;" /></p>
 
 <p>The longest special paths are <code>0</code> and <code>1</code>, both having a length of 0. The minimum number of nodes across all longest special paths is 1.</p>
 </div>

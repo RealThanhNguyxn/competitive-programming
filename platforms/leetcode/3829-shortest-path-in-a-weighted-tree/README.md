@@ -19,7 +19,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/13/screenshot-2025-03-13-at-133524.png" style="width: 200px; height: 75px;" /></p>
+<p><img src="images/c4ce082644dafd2610ae40a6890438d04a962d7a8207e3e6fb81870294b338a1.png" style="width: 200px; height: 75px;" /></p>
 
 <ul>
 	<li>Query <code>[2, 2]</code>: The shortest path from root node 1 to node 2 is 7.</li>
@@ -37,7 +37,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/13/screenshot-2025-03-13-at-132247.png" style="width: 180px; height: 141px;" /></p>
+<p><img src="images/529e2ebe09d6114a400322734d22319782cc2f155a6b2c3014c724ad14d82ca3.png" style="width: 180px; height: 141px;" /></p>
 
 <ul>
 	<li>Query <code>[2, 1]</code>: The shortest path from root node 1 to node 1 is 0.</li>
@@ -57,7 +57,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/03/13/screenshot-2025-03-13-at-133306.png" style="width: 400px; height: 85px;" /></p>
+<p><img src="images/12efc92ceb1aaa4f7bd87bd497cd4a60a399fefd3ec9ab811e56d74f88ae621e.png" style="width: 400px; height: 85px;" /></p>
 
 <ul>
 	<li>Query <code>[2, 4]</code>: The shortest path from root node 1 to node 4 consists of edges <code>(1, 2)</code>, <code>(2, 3)</code>, and <code>(3, 4)</code> with weights <code>2 + 1 + 5 = 8</code>.</li>

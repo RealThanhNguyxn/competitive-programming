@@ -36,7 +36,7 @@
 
 <p>The resulting graph is:</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/03/25/screenshot-2025-03-26-at-122249.png" style="width: 300px; height: 170px;" /></p>
+<p><img alt="" src="images/3e9042dd7b6d42f69ba368d8ca38c139744d0f8a51e3a3a78146e360f8bc20cb.png" style="width: 300px; height: 170px;" /></p>
 
 <ul>
 	<li>Query <code>[0,1]</code>: There is no edge between Node 0 and Node 1 because <code>|nums[0] - nums[1]| = |2 - 5| = 3</code>, which is greater than <code>maxDiff</code>.</li>

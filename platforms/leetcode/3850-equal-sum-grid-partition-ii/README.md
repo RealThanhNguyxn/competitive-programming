@@ -20,7 +20,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/03/30/lc.jpeg" style="height: 180px; width: 180px;" /></p>
+<p><img alt="" src="images/5c23be305ac5057c7b417025f29b26baf39381546af1622192f9cc76b60dd0fe.jpg" style="height: 180px; width: 180px;" /></p>
 
 <ul>
 	<li>A horizontal cut after the first row gives sums <code>1 + 4 = 5</code> and <code>2 + 3 = 5</code>, which are equal. Thus, the answer is <code>true</code>.</li>
@@ -36,7 +36,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/04/01/chatgpt-image-apr-1-2025-at-05_28_12-pm.png" style="height: 180px; width: 180px;" /></p>
+<p><img alt="" src="images/4ab4bc37fe9e78c7784ff536a501dc73e8f012df99261af5afa01ebf2ed9da40.png" style="height: 180px; width: 180px;" /></p>
 
 <ul>
 	<li>A vertical cut after the first column gives sums <code>1 + 3 = 4</code> and <code>2 + 4 = 6</code>.</li>
@@ -53,7 +53,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2025/04/01/chatgpt-image-apr-2-2025-at-02_50_29-am.png" style="height: 180px; width: 180px;" /></strong></p>
+<p><strong><img alt="" src="images/e588dfc51632c2f7654199d5f5c36c47dc52413216e623217cd926b435d13617.png" style="height: 180px; width: 180px;" /></strong></p>
 
 <ul>
 	<li>A horizontal cut after the first row gives <code>1 + 2 + 4 = 7</code> and <code>2 + 3 + 5 = 10</code>.</li>

@@ -15,7 +15,7 @@
 <p><strong>Output:</strong> <span class="example-io">7</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/05/26/tree1.png" style="width: 360px; height: 158px;" />
+<img alt="" src="images/2034e84b25ab59059e5c04fd1372b37064d3405a3691351cf147e6daf2464907.png" style="width: 360px; height: 158px;" />
 <p>All of the nodes of the given tree are good.</p>
 </div>
 
@@ -27,7 +27,7 @@
 <p><strong>Output:</strong> <span class="example-io">6</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/06/03/screenshot-2024-06-03-193552.png" style="width: 360px; height: 303px;" />
+<img alt="" src="images/672bc1e12f7a039630674cdfc048b6965a79ccdd5a79361c3e504098d96024a0.png" style="width: 360px; height: 303px;" />
 <p>There are 6 good nodes in the given tree. They are colored in the image above.</p>
 
 <p><strong class="example">Example 3:</strong></p>
@@ -38,7 +38,7 @@
 <p><strong>Output:</strong> <span class="example-io">12</span></p>
 
 <p><strong>Explanation:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2024/08/08/rob.jpg" style="width: 450px; height: 277px;" />
+<img alt="" src="images/a39f84b334ad72fb16e79e3af9003962787490dd7ba38cbede48d3491d32a2be.jpg" style="width: 450px; height: 277px;" />
 <p>All nodes except node 9 are good.</p>
 </div>
 </div>

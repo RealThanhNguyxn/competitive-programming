@@ -16,7 +16,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/01/06/4062example1drawio.png" style="width: 378px; height: 352px;" /></p>
+<p><img alt="" src="images/540f11abdd31bff5e0432e049923199812d384539cbd7703e407bfff2b18d132.png" style="width: 378px; height: 352px;" /></p>
 
 <p>Any horizontal line between <code>y = 1</code> and <code>y = 2</code> will have 1 square unit above it and 1 square unit below it. The lowest option is 1.</p>
 </div>
@@ -30,7 +30,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/01/15/4062example2drawio.png" style="width: 378px; height: 352px;" /></p>
+<p><img alt="" src="images/655afb3d461390d3a5e630edd4148fceb85524d77e7d2bb5feb5175f40faf401.png" style="width: 378px; height: 352px;" /></p>
 
 <p>The areas are:</p>
 

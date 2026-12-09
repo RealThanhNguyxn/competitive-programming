@@ -10,7 +10,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2025/05/12/screenshot-from-2025-05-13-01-27-52.png" style="width: 411px; height: 123px;" />
+<img alt="" src="images/21b0548d359fbdb6f751ec1d9786e168de04357293f1eb79ee17093c0c06024b.png" style="width: 411px; height: 123px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 4, edges =&nbsp;</span>[[0,1],[1,2],[2,3]]</p>
 
@@ -22,7 +22,7 @@
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2025/03/23/graphproblemex2drawio.png" style="width: 220px; height: 255px;" />
+<img alt="" src="images/ebf26351b266723c0743c8658c87e05d3c2112385518dcd07c42c1f43f19b609.png" style="width: 220px; height: 255px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 6, edges = [[0,3],[4,5],[2,0],[1,3],[2,4],[1,5]]</span></p>
 

@@ -16,7 +16,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/04/19/minimizemaximumm.jpg" style="width: 535px; height: 225px;" /></p>
+<p><img alt="" src="images/b55077908a17e4c64c6ef47067a0f0ca1124022d565733c9c255d95d48f51536.jpg" style="width: 535px; height: 225px;" /></p>
 
 <ul>
 	<li data-end="1070" data-start="1021">Remove the edge between nodes 3 and 4 (weight 6).</li>
@@ -33,7 +33,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/04/19/minmax2.jpg" style="width: 315px; height: 55px;" /></p>
+<p><img alt="" src="images/2c7bf9dccf5c29f7a45f0295fc732b8e1e8e8db45d1f2abde7d616a04c1b8abd.jpg" style="width: 315px; height: 55px;" /></p>
 
 <ul>
 	<li data-end="1315" data-start="1251">No edge can be removed, since allowing only one component (<code>k = 1</code>) requires the graph to stay fully connected.</li>

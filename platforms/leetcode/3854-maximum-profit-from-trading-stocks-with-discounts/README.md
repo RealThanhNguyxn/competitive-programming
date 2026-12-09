@@ -30,7 +30,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/04/09/screenshot-2025-04-10-at-053641.png" style="width: 200px; height: 80px;" /></p>
+<p><img src="images/e9d103e816f03d7aeb90d2b0ac3998a6c4f18fe9f68be085076d9bc14db6fd4d.png" style="width: 200px; height: 80px;" /></p>
 
 <ul>
 	<li>Employee 1 buys the stock at price 1 and earns a profit of <code>4 - 1 = 3</code>.</li>
@@ -49,7 +49,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/04/09/screenshot-2025-04-10-at-053641.png" style="width: 200px; height: 80px;" /></p>
+<p><img src="images/e9d103e816f03d7aeb90d2b0ac3998a6c4f18fe9f68be085076d9bc14db6fd4d.png" style="width: 200px; height: 80px;" /></p>
 
 <ul>
 	<li>Employee 2 buys the stock at price 4 and earns a profit of <code>8 - 4 = 4</code>.</li>
@@ -66,7 +66,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/04/09/image.png" style="width: 180px; height: 153px;" /></p>
+<p><img src="images/71b1dbc47d1f8bc3cdbb312f763834f076d14b5e1aedad35e036cc8f8ecc55ef.png" style="width: 180px; height: 153px;" /></p>
 
 <ul>
 	<li>Employee 1 buys the stock at price 4 and earns a profit of <code>7 - 4 = 3</code>.</li>
@@ -84,7 +84,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/04/09/screenshot-2025-04-10-at-054114.png" style="width: 300px; height: 85px;" /></p>
+<p><img src="images/9b96d99bfac7ffcf9d780c3b4c0d22586a3ad5f7c314f561ac5010e10ac58b63.png" style="width: 300px; height: 85px;" /></p>
 
 <ul>
 	<li>Employee 1 buys the stock at price 5 and earns a profit of <code>8 - 5 = 3</code>.</li>

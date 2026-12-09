@@ -14,7 +14,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/08/rooks2.png" style="width: 294px; height: 450px;" /></p>
+<p><img alt="" src="images/db549eb142add9a9cc149cf7823189289762bb584e7f079e39565f4ca58898c8.png" style="width: 294px; height: 450px;" /></p>
 
 <p>We can place the rooks in the cells <code>(0, 2)</code>, <code>(1, 3)</code>, and <code>(2, 1)</code> for a sum of <code>1 + 1 + 2 = 4</code>.</p>
 </div>

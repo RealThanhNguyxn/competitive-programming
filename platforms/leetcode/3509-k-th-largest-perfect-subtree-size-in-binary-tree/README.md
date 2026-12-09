@@ -14,7 +14,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/10/14/tmpresl95rp-1.png" style="width: 400px; height: 173px;" /></p>
+<p><img alt="" src="images/1377a806272b91a2085925213d4d6eb01399ecb217dcff7be16ab1bcddbfcd13.png" style="width: 400px; height: 173px;" /></p>
 
 <p>The roots of the perfect binary subtrees are highlighted in black. Their sizes, in non-increasing order are <code>[3, 3, 1, 1, 1, 1, 1, 1]</code>.<br />
 The <code>2<sup>nd</sup></code> largest size is 3.</p>
@@ -29,7 +29,7 @@ The <code>2<sup>nd</sup></code> largest size is 3.</p>
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/10/14/tmp_s508x9e-1.png" style="width: 300px; height: 189px;" /></p>
+<p><img alt="" src="images/5fbf93a757545eccb0a7b9eb8cc6b267a6f8b368feaab136dec610fcc44914a3.png" style="width: 300px; height: 189px;" /></p>
 
 <p>The sizes of the perfect binary subtrees in non-increasing order are <code>[7, 3, 3, 1, 1, 1, 1]</code>. The size of the largest perfect binary subtree is 7.</p>
 </div>
@@ -43,7 +43,7 @@ The <code>2<sup>nd</sup></code> largest size is 3.</p>
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/10/14/tmp74xnmpj4-1.png" style="width: 250px; height: 225px;" /></p>
+<p><img alt="" src="images/6b6522b280ccdd5bdb5f964ae6a26616bd42645d5310bc189bdbaa3b6118983f.png" style="width: 250px; height: 225px;" /></p>
 
 <p>The sizes of the perfect binary subtrees in non-increasing order are <code>[1, 1]</code>. There are fewer than 3 perfect binary subtrees.</p>
 </div>

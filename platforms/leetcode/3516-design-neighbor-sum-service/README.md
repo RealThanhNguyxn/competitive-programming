@@ -8,7 +8,7 @@
 	<li><code>int diagonalSum(int value)</code> returns the <strong>sum</strong> of elements which are diagonal neighbors of <code>value</code>, that is either to the top-left, top-right, bottom-left, or bottom-right of <code>value</code> in <code>grid</code>.</li>
 </ul>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/24/design.png" style="width: 400px; height: 248px;" /></p>
+<p><img alt="" src="images/a91e4cb8c7f1d64228aea417864911fba80187950d36f017213b73e24d8585e2.png" style="width: 400px; height: 248px;" /></p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
@@ -24,7 +24,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2024/06/24/designexample0.png" style="width: 250px; height: 249px;" /></strong></p>
+<p><strong class="example"><img alt="" src="images/a625f60311e04c52b2c7cd83995eb04ad2f28b27f28ed9f7591f7ee29cbb692d.png" style="width: 250px; height: 249px;" /></strong></p>
 
 <ul>
 	<li>The adjacent neighbors of 1 are 0, 2, and 4.</li>
@@ -47,7 +47,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2024/06/24/designexample2.png" style="width: 300px; height: 300px;" /></strong></p>
+<p><strong class="example"><img alt="" src="images/febda2347c279730561f44e84c34baf1f412417f5fde3d7f4149a67b3bdfb2e5.png" style="width: 300px; height: 300px;" /></strong></p>
 
 <ul>
 	<li>The adjacent neighbors of 15 are 0, 10, 7, and 6.</li>

@@ -16,7 +16,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/06/07/examplems.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 175px; height: 350px;" /></strong></p>
+<p><strong><img alt="" src="images/7942d066f310d9c5a6c17eaee47a36a421fbd2e3fb56d5c203fcbf73fbe4f52b.png" style="padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; width: 175px; height: 350px;" /></strong></p>
 </div>
 
 <p><strong class="example">Example 2:</strong></p>

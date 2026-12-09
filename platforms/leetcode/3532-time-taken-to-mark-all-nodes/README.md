@@ -21,7 +21,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/01/screenshot-2024-06-02-122236.png" style="width: 500px; height: 241px;" /></p>
+<p><img alt="" src="images/66970d655a0f7c9a5307709bbbe2dfcbc2a37da9dd14c37140cfa0b0a6aa9e8b.png" style="width: 500px; height: 241px;" /></p>
 
 <ul>
 	<li>For <code>i = 0</code>:
@@ -52,7 +52,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/01/screenshot-2024-06-02-122249.png" style="width: 500px; height: 257px;" /></p>
+<p><img alt="" src="images/851006ac760dded9bd07ea81391d57733bc109805f3a7f69ae2eae269ab3e4db.png" style="width: 500px; height: 257px;" /></p>
 
 <ul>
 	<li>For <code>i = 0</code>:
@@ -78,7 +78,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/03/screenshot-2024-06-03-210550.png" style="height: 266px; width: 500px;" /></p>
+<p><img alt="" src="images/1ddabd0928401fe2931481ca32668d8a503bc7e2317b13283ecc4562468399e5.png" style="height: 266px; width: 500px;" /></p>
 </div>
 
 <p>&nbsp;</p>

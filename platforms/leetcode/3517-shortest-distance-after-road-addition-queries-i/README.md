@@ -16,15 +16,15 @@
 
 <p><strong>Explanation: </strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/28/image8.jpg" style="width: 350px; height: 60px;" /></p>
+<p><img alt="" src="images/3d2f0049a9ffa73a6bb56adbff4267a6e66a99a6458a37b270bdf6ab930edf50.jpg" style="width: 350px; height: 60px;" /></p>
 
 <p>After the addition of the road from 2 to 4, the length of the shortest path from 0 to 4 is 3.</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/28/image9.jpg" style="width: 350px; height: 60px;" /></p>
+<p><img alt="" src="images/3bbf5ac389b768142776ac6f4b75a39d3e4500559a964aad83689a4d5aadb39e.jpg" style="width: 350px; height: 60px;" /></p>
 
 <p>After the addition of the road from 0 to 2, the length of the shortest path from 0 to 4 is 2.</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/28/image10.jpg" style="width: 350px; height: 96px;" /></p>
+<p><img alt="" src="images/4e376359876fb56af421c6a520e756ec746ba95b2833221724461b6f479e52fc.jpg" style="width: 350px; height: 96px;" /></p>
 
 <p>After the addition of the road from 0 to 4, the length of the shortest path from 0 to 4 is 1.</p>
 </div>
@@ -38,11 +38,11 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/28/image11.jpg" style="width: 300px; height: 70px;" /></p>
+<p><img alt="" src="images/9ca5b5c530f5d51cf63e5b8598062776bf657c9cc2344cedb942314336040f52.jpg" style="width: 300px; height: 70px;" /></p>
 
 <p>After the addition of the road from 0 to 3, the length of the shortest path from 0 to 3 is 1.</p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/06/28/image12.jpg" style="width: 300px; height: 70px;" /></p>
+<p><img alt="" src="images/e72071e164e694d966b087675e0bd08e2a36db7a77c54a9b94fe97eb07acac33.jpg" style="width: 300px; height: 70px;" /></p>
 
 <p>After the addition of the road from 0 to 2, the length of the shortest path remains 1.</p>
 </div>

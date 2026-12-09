@@ -13,7 +13,7 @@
 
 <p>Note that in one <strong>move, </strong>a chess knight has eight possible positions it can move to, as illustrated below. Each move is two cells in a cardinal direction, then one cell in an orthogonal direction.</p>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/08/01/chess_knight.jpg" style="width: 275px; height: 273px;" /></p>
+<p><img src="images/3013c2a8c4a5a7605af09f71ac00bea02ab1974efb6ec58470f042de24b42e3e.jpg" style="width: 275px; height: 273px;" /></p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
@@ -25,7 +25,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/16/gif3.gif" style="width: 275px; height: 275px;" /></p>
+<p><img alt="" src="images/5c8f80bbbe198821085068afc41908ac42735fe42364c4289f1663e42b0e597f.gif" style="width: 275px; height: 275px;" /></p>
 
 <p>The knight takes 4 moves to reach the pawn at <code>(0, 0)</code>.</p>
 </div>
@@ -39,7 +39,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/08/16/gif4.gif" style="width: 320px; height: 320px;" /></strong></p>
+<p><strong><img alt="" src="images/82dc5e1bb75ee6e63d0da47ead9c92a20fd8e6a99e8b5d69bc2196e9403bdf8f.gif" style="width: 320px; height: 320px;" /></strong></p>
 
 <ul>
 	<li>Alice picks the pawn at <code>(2, 2)</code> and captures it in two moves: <code>(0, 2) -&gt; (1, 4) -&gt; (2, 2)</code>.</li>

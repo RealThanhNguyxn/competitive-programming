@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2025/03/06/example1griddrawio-1.png" style="width: 200px; height: 200px;" />
+<img alt="" src="images/39bd65647e4c27fa9a5d8709ee717f4cf382b4f665d9b0e85fdbb170085e0f89.png" style="width: 200px; height: 200px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">grid = [[0,2,1,0,0],[0,5,0,0,5],[0,0,1,0,0],[0,1,4,7,0],[0,2,0,0,8]], k = 5</span></p>
 
@@ -18,7 +18,7 @@
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2025/03/06/example2griddrawio.png" style="width: 200px; height: 150px;" />
+<img alt="" src="images/fc114d60453fe9bde322935b397da36363fd62fc104a47c04830fab6f1269a48.png" style="width: 200px; height: 150px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">grid = [[3,0,3,0], [0,3,0,3], [3,0,3,0]], k = 3</span></p>
 

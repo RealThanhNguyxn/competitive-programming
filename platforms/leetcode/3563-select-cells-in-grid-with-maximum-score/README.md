@@ -21,7 +21,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/07/29/grid1drawio.png" /></p>
+<p><img alt="" src="images/9449dcbfff9833cc62701e11b65255724dcae81d6cc73c023abaef3610c691e6.png" /></p>
 
 <p>We can select the cells with values 1, 3, and 4 that are colored above.</p>
 </div>
@@ -35,7 +35,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/07/29/grid8_8drawio.png" style="width: 170px; height: 114px;" /></p>
+<p><img alt="" src="images/45358f1fe54c36fa48dccdeed0985bb0a8739baeae0fe105aa4c215a88d0512f.png" style="width: 170px; height: 114px;" /></p>
 
 <p>We can select the cells with values 7 and 8 that are colored above.</p>
 </div>

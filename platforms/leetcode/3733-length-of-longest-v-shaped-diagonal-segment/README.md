@@ -26,7 +26,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/12/09/matrix_1-2.jpg" style="width: 201px; height: 192px;" /></p>
+<p><img alt="" src="images/ec2f234b6cd074b908edb244eec704197b0371c69617e2778f40948b9a482b18.jpg" style="width: 201px; height: 192px;" /></p>
 
 <p>The longest V-shaped diagonal segment has a length of 5 and follows these coordinates: <code>(0,2) &rarr; (1,3) &rarr; (2,4)</code>, takes a <strong>90-degree clockwise turn</strong> at <code>(2,4)</code>, and continues as <code>(3,3) &rarr; (4,2)</code>.</p>
 </div>
@@ -40,7 +40,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/12/09/matrix_2.jpg" style="width: 201px; height: 201px;" /></strong></p>
+<p><strong><img alt="" src="images/9b67fa54671ab1b59084216bbac4ac3c2114b1c2590a92e496bbfd03c301cc02.jpg" style="width: 201px; height: 201px;" /></strong></p>
 
 <p>The longest V-shaped diagonal segment has a length of 4 and follows these coordinates: <code>(2,3) &rarr; (3,2)</code>, takes a <strong>90-degree clockwise turn</strong> at <code>(3,2)</code>, and continues as <code>(2,1) &rarr; (1,0)</code>.</p>
 </div>
@@ -54,7 +54,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2024/12/09/matrix_3.jpg" style="width: 201px; height: 201px;" /></strong></p>
+<p><strong><img alt="" src="images/b38656a002185957fa2f3246704946e2ae1045b9c2b963ea43a074f1c790fdbe.jpg" style="width: 201px; height: 201px;" /></strong></p>
 
 <p>The longest V-shaped diagonal segment has a length of 5 and follows these coordinates: <code>(0,0) &rarr; (1,1) &rarr; (2,2) &rarr; (3,3) &rarr; (4,4)</code>.</p>
 </div>

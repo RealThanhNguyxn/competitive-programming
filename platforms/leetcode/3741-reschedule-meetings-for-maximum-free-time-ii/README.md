@@ -20,7 +20,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/12/22/example0_rescheduled.png" style="width: 375px; height: 123px;" /></p>
+<p><img alt="" src="images/dabc401a89091f4409ff716bac09d5c04979529534264e592bd8381c064ea452.png" style="width: 375px; height: 123px;" /></p>
 
 <p>Reschedule the meeting at <code>[1, 2]</code> to <code>[2, 3]</code>, leaving no meetings during the time <code>[0, 2]</code>.</p>
 </div>
@@ -34,7 +34,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/12/22/rescheduled_example0.png" style="width: 375px; height: 125px;" /></p>
+<p><img alt="" src="images/fad99da142ccac86d339fcc8b711c8ba1bdd64c2f3180c1ed0b46057d3add2b9.png" style="width: 375px; height: 125px;" /></p>
 
 <p>Reschedule the meeting at <code>[0, 1]</code> to <code>[8, 9]</code>, leaving no meetings during the time <code>[0, 7]</code>.</p>
 </div>
@@ -48,7 +48,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2025/01/28/image3.png" style="width: 375px; height: 125px;" /></strong></p>
+<p><strong><img alt="" src="images/c0ee77459b192f0c2ea1174b74328dd074670b754cde7040c717154c9aaa8bda.png" style="width: 375px; height: 125px;" /></strong></p>
 
 <p>Reschedule the meeting at <code>[3, 4]</code> to <code>[8, 9]</code>, leaving no meetings during the time <code>[1, 7]</code>.</p>
 </div>

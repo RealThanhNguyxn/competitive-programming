@@ -15,7 +15,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/12/29/4052example1drawio.png" style="width: 461px; height: 181px;" /></p>
+<p><img alt="" src="images/d1268c1e91f36e43b8ff195b49cf75d834f7da978ff7b3f7552726262329b4dc.png" style="width: 461px; height: 181px;" /></p>
 
 <p>The diagonals with a black arrow (bottom-left triangle) should be sorted in non-increasing order:</p>
 
@@ -41,7 +41,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/12/29/4052example2adrawio.png" style="width: 383px; height: 141px;" /></p>
+<p><img alt="" src="images/b4e89094582b12208b58389c8630119870d3c60967c12f55e22c968d5428b6b2.png" style="width: 383px; height: 141px;" /></p>
 
 <p>The diagonals with a black arrow must be non-increasing, so <code>[0, 2]</code> is changed to <code>[2, 0]</code>. The other diagonals are already in the correct order.</p>
 </div>

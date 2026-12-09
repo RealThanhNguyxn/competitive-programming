@@ -18,7 +18,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/01/28/4080_example0_revised.png" style="width: 200px; height: 200px;" /></p>
+<p><img alt="" src="images/dd75d4a4eb388746f3ca6ff571ec3f07cbb61246be5cd0f423ad95167a4705af.png" style="width: 200px; height: 200px;" /></p>
 
 <p>Select all four points.</p>
 </div>
@@ -32,7 +32,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/01/28/4080_example1_revised.png" style="width: 211px; height: 200px;" /></p>
+<p><img alt="" src="images/47085d660265a4d8c92beb5c26a7e8a65dfca736e8f2781251580730c97f4bb5.png" style="width: 211px; height: 200px;" /></p>
 
 <p>Select the points <code>(0, 0)</code>, <code>(2, 0)</code>, <code>(2, 2)</code>, and <code>(2, 1)</code>.</p>
 </div>
@@ -46,7 +46,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/01/28/4080_example2_revised.png" style="width: 200px; height: 200px;" /></p>
+<p><img alt="" src="images/a1085893b7358f2aac9a993e407e806773bd4f21ccb5b6d08bd206fec5a6c085.png" style="width: 200px; height: 200px;" /></p>
 
 <p>Select the points <code>(0, 0)</code>, <code>(0, 1)</code>, <code>(0, 2)</code>, <code>(1, 2)</code>, and <code>(2, 2)</code>.</p>
 </div>

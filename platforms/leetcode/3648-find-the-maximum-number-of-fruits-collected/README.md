@@ -24,7 +24,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/08/07/clideo_editor_d0b446db9ba448e1a3fcdd0eecdb58d0-ezgifcom-crop.gif" style="width: 250px; height: 210px;" /></p>
+<p><img alt="" src="images/09992298a6125cac48951bbea8d7bdd090395302fe3d8b19c0c0ab7f5a408212.gif" style="width: 250px; height: 210px;" /></p>
 
 <p>In this example:</p>
 

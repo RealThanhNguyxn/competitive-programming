@@ -16,7 +16,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2024/08/01/image.png" style="width: 400px; height: 105px;" /></p>
+<p><img src="images/cff829374e46e1c0e51b928b4303785b4f283321f5fc1dcd9eafa39c99f88a34.png" style="width: 400px; height: 105px;" /></p>
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
@@ -28,7 +28,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/07/08/screenshot-from-2024-07-09-01-37-48.png" style="width: 300px; height: 104px;" /></p>
+<p><img alt="" src="images/081b9d13a885c66e289c3e3c6444d2ff661059ac31b0786864199a845a18f5be.png" style="width: 300px; height: 104px;" /></p>
 </div>
 
 <p><strong class="example">Example 3:</strong></p>
@@ -40,7 +40,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2024/08/01/screenshot-from-2024-08-01-23-05-26.png" style="width: 200px; height: 70px;" /></p>
+<p><img alt="" src="images/7509ec839dc62f7d9e6892de9ae5bb0761cf9b17a11e82bf9ac1b4ee1b4fe757.png" style="width: 200px; height: 70px;" /></p>
 </div>
 
 <p>&nbsp;</p>
