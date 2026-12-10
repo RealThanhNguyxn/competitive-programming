@@ -32,7 +32,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2026/05/26/screenshot-2026-05-26-at-61005pm.png" style="width: 200px; height: 95px;" /></p>
+<p><img src="images/5a2a87a00be44213e51a8cca3f8546c47986e128fdce3093e522f34aad495cc0.png" style="width: 200px; height: 95px;" /></p>
 
 <p>The only valid path is: <code>(0,0) &rarr; (0,1) &rarr; (1,1) &rarr; (1,2)</code></p>
 </div>
@@ -46,7 +46,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2026/05/26/screenshot-2026-05-26-at-61129pm.png" style="width: 220px; height: 150px;" /></p>
+<p><img src="images/f050a421030023cde105cdbf4fa0d96f5772129591882ca6419e83717899e7f8.png" style="width: 220px; height: 150px;" /></p>
 
 <p>The only valid path is: <code>(0,0) &rarr; (0,1) &rarr; (1,1) &rarr; (1,2) &rarr; (2,2)</code></p>
 </div>

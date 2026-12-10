@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/12/24/special-grid.jpg" style="width: 244px; height: 245px;" />
+<img alt="" src="images/ab99618b0bb048741e72de7b998ff02ee4405df7bf04fb1a79c253cd52c82e8b.jpg" style="width: 244px; height: 245px;" />
 <pre>
 <strong>Input:</strong> mat = [[1,0,0],[0,1,0],[0,0,1]]
 <strong>Output:</strong> 3

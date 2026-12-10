@@ -6,7 +6,7 @@
 - **Memory limit:** 64 MB
 - **Tags:** Simple Math
 
-![](https://static.dmoj.ca/media/martor/834d1d31-b429-426a-aa1f-dbb185fdf501.jpg)
+![](images/d30f26d675e3ebd07c435106ff5d85d5459276516114f1b4e25446ddb20451cd.jpg)
 
 One day you woke up, finding yourself back in 1992. It would seem that [the gypsy wife of the wizened old monk whose voodoo shop you smash up every day after school](https://xkcd.com/782/) has cast a spell on you.
 

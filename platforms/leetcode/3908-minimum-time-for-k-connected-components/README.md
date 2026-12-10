@@ -18,7 +18,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/05/31/screenshot-2025-06-01-at-022724.png" style="width: 230px; height: 85px;" /></p>
+<p><img src="images/27950effe7051dfb511415d8411b7382445604699ab41adb3d5a60d682f3cded.png" style="width: 230px; height: 85px;" /></p>
 
 <ul>
 	<li>Initially, there is one connected component <code>{0, 1}</code>.</li>
@@ -36,7 +36,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/05/31/screenshot-2025-06-01-at-022812.png" style="width: 180px; height: 164px;" /></p>
+<p><img src="images/8409ab83ac4793b4f9c1f9e91305f1ac59b98d853fc7ef9ee23fd64550498855.png" style="width: 180px; height: 164px;" /></p>
 
 <ul>
 	<li>Initially, there is one connected component <code>{0, 1, 2}</code>.</li>
@@ -54,7 +54,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/05/31/screenshot-2025-06-01-at-022930.png" style="width: 180px; height: 155px;" /></p>
+<p><img src="images/bafd75b01457e143669e3b46a6cf1aea037caec3b31e96d63da9ae1e9b49d293.png" style="width: 180px; height: 155px;" /></p>
 
 <ul>
 	<li>Since there are already <code>k = 2</code> disconnected components <code>{1}</code>, <code>{0, 2}</code>, no edge removal is needed. Thus, the answer is 0.</li>

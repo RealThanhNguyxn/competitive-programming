@@ -14,7 +14,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/04/29/desmos-graph-4.png" style="width: 250px; height: 250px;" /> <img alt="" src="https://assets.leetcode.com/uploads/2025/04/29/desmos-graph-3.png" style="width: 250px; height: 250px;" /></p>
+<p><img alt="" src="images/1db5bc2284686040873bbd981c3bb653c0788479fb91dfdf0cc90929fff1531a.png" style="width: 250px; height: 250px;" /> <img alt="" src="images/48af975caa5e2d9f85ffd84f46179f63ecddb465f4cbd7cf11bb9895121c50c6.png" style="width: 250px; height: 250px;" /></p>
 
 <p>There are two distinct ways to pick four points that form a trapezoid:</p>
 
@@ -33,7 +33,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/04/29/desmos-graph-5.png" style="width: 250px; height: 250px;" /></p>
+<p><img alt="" src="images/34264c3b58ef8fbd7496f980c27d7289ad62c768072b41bf3cb82dfdd472934f.png" style="width: 250px; height: 250px;" /></p>
 
 <p>There is only one trapezoid which can be formed.</p>
 </div>

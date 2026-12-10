@@ -16,7 +16,7 @@
 
 <p><strong>Explanation: </strong></p>
 
-<p><strong><img alt="" src="https://assets.leetcode.com/uploads/2025/05/07/e1drawio.png" style="width: 171px; height: 111px;" /></strong></p>
+<p><strong><img alt="" src="images/68140dceda078d6df8ae10a0c0f7514944d603f044f095ac875cd8afeebaaeda.png" style="width: 171px; height: 111px;" /></strong></p>
 
 <ul>
 	<li>Use the path <code>0 &rarr; 1</code> (cost 3).</li>

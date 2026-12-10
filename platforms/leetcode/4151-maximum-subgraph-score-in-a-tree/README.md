@@ -15,7 +15,7 @@
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 
-<p><img alt="Tree Example 1" src="https://assets.leetcode.com/uploads/2025/11/17/tree1fixed.png" style="width: 271px; height: 51px;" /></p>
+<p><img alt="Tree Example 1" src="images/a5694e8210b970165b89a0ee4a4d9b6174c441f6c1f0d08fb13dea2ed4018fde.png" style="width: 271px; height: 51px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 3, edges = [[0,1],[1,2]], good = [1,0,1]</span></p>
@@ -33,7 +33,7 @@
 
 <p><strong class="example">Example 2:</strong></p>
 
-<p><img alt="Tree Example 2" src="https://assets.leetcode.com/uploads/2025/11/17/tree2.png" style="width: 211px; height: 231px;" /></p>
+<p><img alt="Tree Example 2" src="images/ceedf5fab06fdb51797cf9b79b70459d6b3ecbe2d50ecb442fcefe3ef2ce4377.png" style="width: 211px; height: 231px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 5, edges = [[1,0],[1,2],[1,3],[3,4]], good = [0,1,0,1,1]</span></p>
@@ -51,7 +51,7 @@
 
 <p><strong class="example">Example 3:</strong></p>
 
-<p><img alt="Tree Example 3" src="https://assets.leetcode.com/uploads/2025/11/17/tree3.png" style="width: 161px; height: 51px;" /></p>
+<p><img alt="Tree Example 3" src="images/e5641abed18c3031733f20cb85c2e493ee29c7e379d1bb8c990ac1672b0e1684.png" style="width: 161px; height: 51px;" /></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">n = 2, edges = [[0,1]], good = [0,0]</span></p>

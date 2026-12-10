@@ -15,7 +15,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img src="https://assets.leetcode.com/uploads/2026/05/19/image.png" style="width: 200px; height: 251px;" />​​​​​​​​​​​​​​​​​​​​​
+<img src="images/656558c222893580b9a1ed1aaccfac812d1942cbd380eca94f83d7ccd0be02b1.png" style="width: 200px; height: 251px;" />​​​​​​​​​​​​​​​​​​​​​
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">grid = [[1,2,0,-3],[1,-2,1,0],[-4,2,-1,3],[3,-3,3,-2],[-1,-5,0,1]]</span></p>
 
@@ -41,7 +41,7 @@ The diagram shows one optimal choice of paths.
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
-<img src="https://assets.leetcode.com/uploads/2026/05/19/chatgpt-image-may-19-2026-01_39_39-pm.png" style="width: 200px; height: 200px;" />
+<img src="images/c31626db41f381322766754e14522b6f706400afd247e28c3e6b6f9cc8576007.png" style="width: 200px; height: 200px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">grid = [[4,-2,-3],[-1,-3,-1],[-4,2,-1]]</span></p>
 

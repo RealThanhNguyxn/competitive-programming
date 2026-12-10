@@ -19,7 +19,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><strong class="example"><img alt="" src="https://assets.leetcode.com/uploads/2025/09/24/screenshot-2025-09-24-at-50538-pm.png" style="width: 250px; height: 57px;" /></strong></p>
+<p><strong class="example"><img alt="" src="images/e0819f93003f0a626dbefdf9f73a826332401b411f32f8330b887b11bd61fcce.png" style="width: 250px; height: 57px;" /></strong></p>
 
 <p>All nodes belong to group 1. The interaction costs between the pairs of nodes are:</p>
 
@@ -56,7 +56,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/09/24/screenshot-2025-09-24-at-51312-pm.png" style="width: 200px; height: 146px;" /></p>
+<p><img src="images/cd8882fb944a5e097aa512393378329620e31a69428f206fe6f8f72653045d87.png" style="width: 200px; height: 146px;" /></p>
 
 <p>Nodes belonging to the same groups and their interaction costs are:</p>
 

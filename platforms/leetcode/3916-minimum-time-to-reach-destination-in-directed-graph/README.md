@@ -21,7 +21,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/06/05/screenshot-2025-06-06-at-004535.png" style="width: 150px; height: 141px;" /></p>
+<p><img src="images/afe55f51a48829f6d916de28f4b02b74f9f5d96a74d7c4fa05dc03fbe35028a7.png" style="width: 150px; height: 141px;" /></p>
 
 <p>The optimal path is:</p>
 
@@ -42,7 +42,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/06/05/screenshot-2025-06-06-at-004757.png" style="width: 170px; height: 219px;" /></p>
+<p><img src="images/7fa22b36d9838db10805e064fd7e1289ec3f2f87dc8135a2c1a363593c84d575.png" style="width: 170px; height: 219px;" /></p>
 
 <p>The optimal path is:</p>
 
@@ -63,7 +63,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img src="https://assets.leetcode.com/uploads/2025/06/05/screenshot-2025-06-06-at-004914.png" style="width: 150px; height: 145px;" /></p>
+<p><img src="images/31044030bf6d61d0c94061ddfbb880630e02df53b91a98b7d376d85e46cb0c05.png" style="width: 150px; height: 145px;" /></p>
 
 <ul>
 	<li>Since there is no outgoing edge from node 0, it is impossible to reach node 2. Hence, the output is -1.</li>

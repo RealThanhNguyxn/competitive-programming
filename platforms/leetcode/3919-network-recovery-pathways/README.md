@@ -23,7 +23,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/06/06/graph-10.png" style="width: 239px; height: 267px;" /></p>
+<p><img alt="" src="images/42ffc1bd84289433997ed1d23381222789cf245c975a6526d687cef5844b4d49.png" style="width: 239px; height: 267px;" /></p>
 
 <ul data-end="551" data-start="146">
 	<li data-end="462" data-start="146">
@@ -68,7 +68,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/06/06/graph-11.png" style="width: 343px; height: 194px;" /></p>
+<p><img alt="" src="images/66c0aec762c04d97caa623fb6416986b3bd63840b8f38d7ef14add72af057bfd.png" style="width: 343px; height: 194px;" /></p>
 
 <ul>
 	<li data-end="790" data-start="726">

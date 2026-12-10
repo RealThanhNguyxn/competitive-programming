@@ -41,7 +41,7 @@
 
 <p>Alternating groups:</p>
 
-<p><img alt="" data-darkreader-inline-bgcolor="" data-darkreader-inline-bgimage="" src="images/ba8e6fdb9d0702ee1a0b9eac669ceb7ab1886130c8643bf7a258abef8ff3c20c.png" style="width: 150px; height: 150px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: #181a1b;" /><img alt="" data-darkreader-inline-bgcolor="" data-darkreader-inline-bgimage="" src="https://assets.leetcode.com/uploads/2024/06/19/screenshot-2024-05-28-184240.png" style="width: 150px; height: 150px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: #181a1b;" /></p>
+<p><img alt="" data-darkreader-inline-bgcolor="" data-darkreader-inline-bgimage="" src="images/ba8e6fdb9d0702ee1a0b9eac669ceb7ab1886130c8643bf7a258abef8ff3c20c.png" style="width: 150px; height: 150px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: #181a1b;" /><img alt="" data-darkreader-inline-bgcolor="" data-darkreader-inline-bgimage="" src="images/2fbe87c1220210182c1cdc365bac113dd9f28f1fd6e56e3208333e0f48c8a112.png" style="width: 150px; height: 150px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: #181a1b;" /></p>
 </div>
 
 <p><strong class="example">Example 3:</strong></p>
@@ -53,7 +53,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" data-darkreader-inline-bgcolor="" data-darkreader-inline-bgimage="" src="https://assets.leetcode.com/uploads/2024/06/19/screenshot-2024-05-28-184516.png" style="width: 150px; height: 150px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: #181a1b;" /></p>
+<p><img alt="" data-darkreader-inline-bgcolor="" data-darkreader-inline-bgimage="" src="images/65077aa7ebb03b7400bd6f7c8c53d28aee150c5649acd8f0d665231c0e00f076.png" style="width: 150px; height: 150px; padding: 10px; background: rgb(255, 255, 255); border-radius: 0.5rem; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: #181a1b;" /></p>
 </div>
 
 <p>&nbsp;</p>

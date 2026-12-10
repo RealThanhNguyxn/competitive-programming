@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2025/07/20/gridexmdrawio.png" style="width: 300px; height: 116px;" />
+<img alt="" src="images/f89aac6fc5a92ca3928b69d2ba6e31fe0c50262ba870914b5074fdd284fbe0c7.png" style="width: 300px; height: 116px;" />
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">grid = </span>[[1,2,3,4],[5,6,7,8],[9,10,11,12],[13,14,15,16]]<span class="example-io">, x = 1, y = 0, k = 3</span></p>
 
@@ -20,7 +20,7 @@
 </div>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2025/07/20/gridexm2drawio.png" style="width: 350px; height: 68px;" />​​​​​​​
+<img alt="" src="images/61eb81923cc092c769d6fb276a4ed0524d4c772ac82b17f7513b61bf0e5a9dfb.png" style="width: 350px; height: 68px;" />​​​​​​​
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">grid = [[3,4,2,3],[2,3,4,2]], x = 0, y = 2, k = 2</span></p>
 

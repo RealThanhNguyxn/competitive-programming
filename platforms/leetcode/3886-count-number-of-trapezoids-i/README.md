@@ -16,7 +16,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="images/cab9fc89747003dcd59ee0c657feef7a716276214d0cc4d0ad1f20eaa908fdf5.png" style="width: 250px; height: 250px;" /> <img alt="" src="https://assets.leetcode.com/uploads/2025/05/01/desmos-graph-7.png" style="width: 250px; height: 250px;" /> <img alt="" src="https://assets.leetcode.com/uploads/2025/05/01/desmos-graph-8.png" style="width: 250px; height: 250px;" /></p>
+<p><img alt="" src="images/cab9fc89747003dcd59ee0c657feef7a716276214d0cc4d0ad1f20eaa908fdf5.png" style="width: 250px; height: 250px;" /> <img alt="" src="images/a47c7b55e719646eeeca9f0ab52f77f58173cf9c771137d1785afb4bd7290d31.png" style="width: 250px; height: 250px;" /> <img alt="" src="images/c4bedee2c66b12b84c817237bb8395d2f0ed2db3cb78c2a381957cccaae229f0.png" style="width: 250px; height: 250px;" /></p>
 
 <p>There are three distinct ways to pick four points that form a horizontal trapezoid:</p>
 
@@ -36,7 +36,7 @@
 
 <p><strong>Explanation:</strong></p>
 
-<p><img alt="" src="https://assets.leetcode.com/uploads/2025/04/29/desmos-graph-5.png" style="width: 250px; height: 250px;" /></p>
+<p><img alt="" src="images/34264c3b58ef8fbd7496f980c27d7289ad62c768072b41bf3cb82dfdd472934f.png" style="width: 250px; height: 250px;" /></p>
 
 <p>There is only one horizontal trapezoid that can be formed.</p>
 </div>

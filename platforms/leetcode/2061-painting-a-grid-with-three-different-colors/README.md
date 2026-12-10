@@ -12,7 +12,7 @@
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/06/22/copy-of-colorthegrid.png" style="width: 321px; height: 121px;" />
+<img alt="" src="images/6d3ab9388e5a68059e84533fcf16bdcaddb6a8b218d677d721554593281d48e5.png" style="width: 321px; height: 121px;" />
 <pre>
 <strong>Input:</strong> m = 1, n = 2
 <strong>Output:</strong> 6
