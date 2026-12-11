@@ -45,6 +45,12 @@ The [daily workflow](../.github/workflows/cp-sync.yml) runs **Archive Kattis sub
 
 To preview Kattis, use the existing **Competitive Programming Sync** workflow with **Preview without committing** checked and **Run only CodeChef** unchecked. In the **Archive Kattis submissions** step, look for `Would archive platforms/kattis/...`. A green run with no such lines does not verify source access; check the step warnings. If login fails, verify the username and password belong to the same account, or refresh the cookie.
 
+## Statement image backfill
+
+The layout migration uses `statement_image_limit: unlimited` in [`cp-sync.yml`](../cp-sync.yml) to attempt all eligible existing statement images in one run instead of stopping at the action's default of 100 image requests. This setting requires an updated `cp-sync@v1` that supports `unlimited`. Other sync configurations keep their own limits.
+
+Downloads are paced. The action saves supported raster images and validated SVGs in the problem's `images/` directory. Images the source blocks, or SVGs with scripts, event handlers, foreign objects, or external links, keep their original URLs.
+
 ## First run
 
 1. Open **Actions → Competitive Programming Sync → Run workflow** and leave **Preview without committing** checked.
