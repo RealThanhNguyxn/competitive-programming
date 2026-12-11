@@ -8,7 +8,7 @@ Meera bought a house on Mars, and plans to decorate it with chains of alien flow
 
 The diagram below shows a flower chain of length $10$:
 
-![](https://s3.amazonaws.com/hr-challenge-images/14591/1453204624-d20e72c6a1-ornament.jpg "ornament.jpg")
+![](images/83aaf9025639753160606cfc48d0a20d1e98978ebecd5d3956335af182739c1b.png "ornament.jpg")
 
 In this example, `RR` occurs $2$ times (at positions $0$ and $4$), `RB` occurs $3$ times (at positions $1$, $5$, and $7$), `BB` occurs $1$ time (at position $2$), and `BR` occurs $3$ times (at positions $3$, $6$, and $8$).
 

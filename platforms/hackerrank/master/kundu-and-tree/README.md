@@ -38,7 +38,7 @@ A node is numbered between 1 to *N*.
 **Explanation**
 
 Given tree is something like this.  
-![image](https://s3.amazonaws.com/hr-assets/0/1526563539-7ce683027b-kundu-and-trees.jpg)
+![image](images/92ac665c82a5b3ce1c541b9fb61f7ec7332859e30091b83f81ebc9aa038b13e1.png)
 
 (2,3,4) is one such triplet because on all paths i.e 2 to 3, 3 to 4 and 2 to 4 there is atleast one edge having red color.  
 (2,3,5), (1,3,4) and (1,3,5) are other such triplets.   

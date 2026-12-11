@@ -63,6 +63,6 @@ The number of primes [formula on the original problem](https://www.hackerrank.co
 
 For [formula on the original problem](https://www.hackerrank.com/challenges/red-john-is-back/problem), one of the ways in which we can lay the bricks is
 
-![Red John](https://s3.amazonaws.com/hr-assets/0/1526565411-23a30392d5-brick2.jpg)
+![Red John](images/8ed7c9b838e5f036b15c533f8c9a4d58385ee57ca0e50c67e3b67dbfcebae504.png)
 
 There are [formula on the original problem](https://www.hackerrank.com/challenges/red-john-is-back/problem) ways of arranging the bricks for [formula on the original problem](https://www.hackerrank.com/challenges/red-john-is-back/problem) and there are [formula on the original problem](https://www.hackerrank.com/challenges/red-john-is-back/problem) primes [formula on the original problem](https://www.hackerrank.com/challenges/red-john-is-back/problem).

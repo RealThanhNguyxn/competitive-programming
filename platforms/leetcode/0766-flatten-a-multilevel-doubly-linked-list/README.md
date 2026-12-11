@@ -16,7 +16,7 @@ After flattening the multilevel linked list it becomes:
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/11/09/flatten2.1jpg" style="width: 200px; height: 200px;" />
+<img alt="" src="images/ac5393ce42297e234a9c2cc45b30ef12aed4b9fbbc7aa67355fa2006c4193c42.jpg" style="width: 200px; height: 200px;" />
 <pre>
 <strong>Input:</strong> head = [1,2,null,3]
 <strong>Output:</strong> [1,3,2]

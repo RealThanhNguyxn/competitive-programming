@@ -12,7 +12,7 @@ Single nodes should not be considered in the answer.
 **Example**   
 $bg = [[1, 5],[1, 6], [2, 4]]$
 
-![image](https://s3.amazonaws.com/hr-assets/0/1610643454-3d793cb76a-connectedcomponentsexample.svg)   
+![image](images/3b00852e903cfdcd472ceb92c4f4c9ea00e690a076d0ef8a5f723797cc972cd0.svg)   
 The smaller component contains $2$ nodes and the larger contains $3$. Return the array $[2, 3]$.
 
 **Function Description**   
@@ -56,7 +56,7 @@ STDIN   Function
 
 ## Explanation
 
-![image](https://s3.amazonaws.com/hr-assets/0/1610641145-b423e41655-connectedcomponentssample.svg)
+![image](images/02c893c4cbe852187022d7dd418b1e26d48aafd332d220e2c146fb131f88c145.svg)
 
 Since the component with node [formula on the original problem](https://www.hackerrank.com/challenges/components-in-graph/problem) contains only one node, it is not considered.
 

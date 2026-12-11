@@ -12,7 +12,7 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<strong><img alt="" src="https://assets.leetcode.com/uploads/2024/02/15/south" style="width: 641px; height: 291px;" /> </strong>
+<strong><img alt="" src="images/7dc6faa639585d086cbdb1dfb81099cca13923f8dfaa88a9e6343b99eb18d941.png" style="width: 641px; height: 291px;" /> </strong>
 
 <pre>
 <strong>
