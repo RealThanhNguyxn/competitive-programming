@@ -10,6 +10,7 @@ This repository follows the [Competitive Programming Sync action](https://github
 | DMOJ | `DMOJ_HANDLE`: username from the URL of the DMOJ account whose submissions you want to archive. | `DMOJ_TOKEN`: generate an API token in [Edit Profile](https://dmoj.ca/edit/profile/) and save the value without a `Bearer` prefix. Alternatively set `DMOJ_COOKIE` to the signed-in Cookie header value containing `sessionid`. A token takes precedence. |
 | CodeChef | `CODECHEF_HANDLE`: the username in the submitting account's `https://www.codechef.com/users/<username>` URL. | `CODECHEF_COOKIE`: the full signed-in Cookie request header value from `www.codechef.com`. |
 | Kattis | `KATTIS_HANDLE`: your Open Kattis username from `/users/<handle>`, not your display name. | `KATTIS_PASSWORD`: your Open Kattis password. Alternatively, set `KATTIS_COOKIE` to the signed-in `KattisSiteCookie` value or the full Cookie request header value. The cookie takes precedence. |
+| Kilonova | `KILONOVA_HANDLE`: your username from the Kilonova profile URL (`/profile/<username>`). | `KILONOVA_SESSION`: only the value of the signed-in `kn-sessionid` cookie. |
 | Timus (optional) | `TIMUS_HANDLE`: the numeric author ID in `author.aspx?id=...`, not the display name or full Judge ID. | `TIMUS_JUDGE_ID`: the full Judge ID including its two-letter suffix. `TIMUS_PASSWORD`: the password for that Timus account. No browser cookie is needed. |
 
 See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/v1/docs/judges.md#repository-variables-and-secrets) for steps to retrieve and rotate credentials. Never paste credentials into the configuration, workflow, or logs.
@@ -44,6 +45,15 @@ The `.kattisrc` token can submit solutions but cannot read submission history. I
 The [daily workflow](../.github/workflows/cp-sync.yml) runs **Archive Kattis submissions** only when `KATTIS_HANDLE` is set. [`cp-sync-kattis.yml`](../cp-sync-kattis.yml) enables best Accepted mode and writes statements when available. A problem folder under `platforms/kattis/` contains `solution.<ext>`, a `README.md` when the statement is available, and any downloaded statement images.
 
 To preview Kattis, use the existing **Competitive Programming Sync** workflow with **Preview without committing** checked and **Run only CodeChef** unchecked. In the **Archive Kattis submissions** step, look for `Would archive platforms/kattis/...`. A green run with no such lines does not verify source access; check the step warnings. If login fails, verify the username and password belong to the same account, or refresh the cookie.
+
+### Kilonova
+
+1. Sign in at [kilonova.ro](https://kilonova.ro/) with the account whose submissions you want to archive. In the archive's [Actions variables](https://github.com/RealThanhNguyxn/competitive-programming/settings/variables/actions), set `KILONOVA_HANDLE` to the username from your profile URL (`/profile/<username>`).
+2. While still signed in, open browser DevTools (**Application → Storage → Cookies → https://kilonova.ro** in Chrome or Edge; **Storage → Cookies** in Firefox). Find `kn-sessionid` and copy only its **Value** to the archive's [Actions secret](https://github.com/RealThanhNguyxn/competitive-programming/settings/secrets/actions) named `KILONOVA_SESSION`. Do not include `kn-sessionid=`, a full Cookie header, or the password. Replace the secret if the session expires.
+3. Open [Competitive Programming Sync](https://github.com/RealThanhNguyxn/competitive-programming/actions/workflows/cp-sync.yml) → **Run workflow**, and choose the branch containing the Kilonova step. Leave **Preview without committing** checked and uncheck **Also run the existing archive layout and image backfill**, **Verify the VNOJ session username without writing**, and **Run only CodeChef**.
+4. In **Archive Kilonova submissions**, look for `Would archive platforms/kilonova/...` for a known Accepted submission not yet archived. A green run with no matching paths does not verify source access; check the step warnings and make sure your account has an unarchived Accepted submission. Preview does not commit or push.
+
+[`cp-sync-kilonova.yml`](../cp-sync-kilonova.yml) keeps one best Accepted solution per problem and writes the statement when available.
 
 ## Statement image backfill
 
