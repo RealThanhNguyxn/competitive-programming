@@ -1,6 +1,6 @@
 # Synchronization setup
 
-This repository normally follows the [Competitive Programming Sync action](https://github.com/marketplace/actions/competitive-programming-sync) at `@v1` so compatible patch updates are picked up automatically. The Kilonova step pins a commit with Kilonova support until that support is available at `@v1`. Keep the existing credentials in **Settings → Secrets and variables → Actions** on this repository; a fork does not inherit them. No separate GitHub token is needed.
+This repository follows the [Competitive Programming Sync action](https://github.com/marketplace/actions/competitive-programming-sync) at `@v1` so compatible patch updates are picked up automatically. Keep the existing credentials in **Settings → Secrets and variables → Actions** on this repository; a fork does not inherit them. No separate GitHub token is needed.
 
 | Judge | Repository variable | Repository secrets |
 | --- | --- | --- |

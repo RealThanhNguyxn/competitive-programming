@@ -82,7 +82,7 @@ jobs:
           HR_COOKIE: ${{ secrets.HR_COOKIE }}
       - name: Archive Kilonova submissions
         if: ${{ vars.KILONOVA_HANDLE != '' }}
-        uses: ThanhNguyxnOrg/cp-sync@672e43b252a63a3c25b6cb5e61945de057e48580 # Kilonova support pending v1 release
+        uses: ThanhNguyxnOrg/cp-sync@v1
         with:
           config: cp-sync-kilonova.yml
           dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
