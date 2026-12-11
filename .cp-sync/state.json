@@ -43689,6 +43689,23 @@
         "submitted_at": "2026-12-05T17:07:51+00:00"
       }
     },
+    "[\"kilonova\", \"https://kilonova.ro\", \"thanhnguyxn\", \"best\"]": {
+      "[\"1\"]": {
+        "id": "1231622",
+        "judge": "kilonova",
+        "path": "platforms/kilonova/1-sum/solution.cpp",
+        "problem_id": "1",
+        "rank": [
+          100.0,
+          -0.001,
+          -512.0,
+          1796969049.544978,
+          1231622,
+          "1231622"
+        ],
+        "submitted_at": "2026-12-11T06:04:09.544978+00:00"
+      }
+    },
     "[\"leetcode\", \"https://leetcode.com\", \"thanhnguyxn\", \"all-accepted\"]": {
       "1868929960": {
         "id": "1868929960",
