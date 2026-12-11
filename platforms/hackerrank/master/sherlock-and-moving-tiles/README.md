@@ -10,7 +10,7 @@ At $t=0$, both squares start moving along line $y=x$ (along the positive $x$ and
 
 For each querydetermine the time at which the overlapping area of tiles is equal to the query value, $queries[i]$.
 
-![img](https://s3.amazonaws.com/hr-challenge-images/5519/1422784979-db005a0a44-drawing-3.svg)
+![img](images/3ea04af434ccc073846116ed58693d919a09437aeb914a238074326644da295a.svg)
 
 **Note**: Assume all distances are in meters, time in seconds and velocities in meters per second.
 

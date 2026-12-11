@@ -12,7 +12,7 @@ If a customer wants to be brought from a junction $i$ to another junction $j$, t
 
 Also, there is a unique path between any two junctions.
 
-![](https://s3.amazonaws.com/hr-challenge-images/6367/1431544255-d42b5c89d0-drawing1.svg)
+![](images/abe1307407d7bc120675d7969e153763a249aadf0966fe7c22234451abd9a1c5.svg)
 
 Now he has thoughts about returning the vehicle back to the seller. But he first wants to know, if it's even worth it. That's why he wants to know the number of unordered pairs $(i, j)$ such that it is not possible to drive a customer from junction $i$ to junction $j$.
 

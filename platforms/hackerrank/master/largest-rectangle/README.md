@@ -52,4 +52,4 @@ STDIN       Function
 ## Explanation
 
 An illustration of the test case follows.   
-![image](https://s3.amazonaws.com/hr-challenge-images/8136/1436794554-75e178e325-drawing47.svg)
+![image](images/451a509834d2d55ee0bd1031926a13737212fe329a59ab3fd2291911cfe1047c.svg)
