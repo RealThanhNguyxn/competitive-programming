@@ -6,18 +6,6 @@ on:
       dry_run:
         description: Preview without committing
         type: boolean
-        default: true
-      run_migration:
-        description: Also run the existing archive layout and image backfill
-        type: boolean
-        default: true
-      verify_vnoj_profile:
-        description: Verify the VNOJ session username without writing
-        type: boolean
-        default: false
-      codechef_only:
-        description: Run only CodeChef
-        type: boolean
         default: false
   schedule:
     - cron: '20 0 * * *'
@@ -26,47 +14,18 @@ permissions:
   contents: write
 
 concurrency:
-  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}${{ github.event_name == 'workflow_dispatch' && inputs.codechef_only && inputs.dry_run && '-codechef-preview' || '' }}
+  group: coding-solutions-sync-${{ github.repository }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   archive:
-    if: ${{ github.event_name != 'workflow_dispatch' || !inputs.codechef_only }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
-      - name: Verify VNOJ session username
-        if: ${{ vars.CP_SYNC_SELF_HOSTED != 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.verify_vnoj_profile }}
-        env:
-          VNOJ_COOKIE: ${{ secrets.VNOJ_COOKIE }}
-        run: |
-          python3 - <<'PY'
-          import os
-          import re
-          import urllib.error
-          import urllib.request
-
-          class NoRedirect(urllib.request.HTTPRedirectHandler):
-              def redirect_request(self, req, fp, code, msg, headers, newurl):
-                  return None
-
-          request = urllib.request.Request("https://oj.vnoi.info/user", headers={"Cookie": os.environ["VNOJ_COOKIE"]})
-          try:
-              with urllib.request.build_opener(NoRedirect).open(request, timeout=20) as response:
-                  match = re.search(rb'href="/submissions/user/([a-zA-Z0-9_.-]+)/"', response.read(2_000_000))
-          except urllib.error.HTTPError as error:
-              challenge = error.headers.get("CF-Mitigated") == "challenge"
-              raise SystemExit(f"VNOJ profile returned HTTP {error.code}; Cloudflare challenge: {challenge}") from None
-
-          if not match:
-              raise SystemExit("VNOJ profile did not identify the authenticated username")
-          print("VNOJ authenticated username:", match[1].decode())
-          PY
       - name: Competitive Programming Sync
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.run_migration }}
         uses: ThanhNguyxnOrg/cp-sync@v1
         with:
           config: cp-sync.yml

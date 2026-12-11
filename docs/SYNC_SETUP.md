@@ -20,18 +20,16 @@ See the [judge credential guide](https://github.com/ThanhNguyxnOrg/cp-sync/blob/
 DMOJ runs only in the existing `archive-self-hosted` job, after the GitHub-hosted job succeeds. Cloudflare blocked source downloads on the GitHub-hosted runner, so that job no longer attempts DMOJ. If `CP_SYNC_SELF_HOSTED` is unset or not `true`, DMOJ is skipped even when its credentials are configured.
 
 1. Register an online self-hosted runner with the `cp-sync` label and authorized access to DMOJ, then set the repository Actions variable `CP_SYNC_SELF_HOSTED` to `true`. This also routes SPOJ and VNOJ to the self-hosted job. Self-hosting does not guarantee access to DMOJ.
-2. Set `DMOJ_HANDLE` and `DMOJ_TOKEN` as described above. Run **Competitive Programming Sync** with **Preview without committing** checked and the migration and VNOJ verification inputs unchecked.
+2. Set `DMOJ_HANDLE` and `DMOJ_TOKEN` as described above. Run **Competitive Programming Sync** with **Preview without committing** checked.
 3. Check **Archive DMOJ submissions** in `archive-self-hosted` for the expected DMOJ path before running again with preview unchecked.
 
 ### CodeChef
 
 1. Set the Actions variable `CODECHEF_HANDLE` to enable the CodeChef step in the daily workflow.
 2. Sign in to that same CodeChef account and open one of its accepted submissions. In browser DevTools, reload the page and select the request to `www.codechef.com` under **Network**. Under **Headers → Request Headers**, copy only the full value of `Cookie` (all semicolon-separated `name=value` pairs) into the Actions secret `CODECHEF_COOKIE`. Do not include the `Cookie:` prefix or copy a response's `Set-Cookie` header. No password, API key, or separate cookie name is required.
-3. To preview CodeChef, use the [existing daily workflow](../.github/workflows/cp-sync.yml) on `main` with **Preview without committing** and **Run only CodeChef** checked. Leave backfill and VNOJ verification unchecked. For a complete backfill, confirm the history coverage and that the preview found source for all solutions not already archived before unchecking preview. Keep **Run only CodeChef** checked.
+3. To preview CodeChef, use the [daily workflow](../.github/workflows/cp-sync.yml) on `main` with **Preview without committing** checked, then inspect **Archive CodeChef submissions**. For a complete backfill, confirm the history coverage and that the preview found source for all solutions not already archived before unchecking preview.
 
 The [CodeChef configuration](../cp-sync-codechef.yml) archives one best accepted solution per problem, plus the statement and its images when available. CodeChef may expose only part of the account's history in Recent Activity, so the adapter also checks practice and learning paths linked from the profile. Compare the log's **distinct accepted problems** with the profile's **Total Problems Solved**; candidate records can include multiple submissions for one problem. A preview lists only new or improved solutions with available source, not solutions already archived. If the counts disagree, check the coverage warning before running a write backfill: a profile solve may not have an accessible accepted submission.
-
-The CodeChef-only preview can run independently of other judges. Write runs use the same queue so two jobs do not push to the archive branch at the same time.
 
 ### Kattis
 
@@ -44,26 +42,26 @@ The `.kattisrc` token can submit solutions but cannot read submission history. I
 
 The [daily workflow](../.github/workflows/cp-sync.yml) runs **Archive Kattis submissions** only when `KATTIS_HANDLE` is set. [`cp-sync-kattis.yml`](../cp-sync-kattis.yml) enables best Accepted mode and writes statements when available. A problem folder under `platforms/kattis/` contains `solution.<ext>`, a `README.md` when the statement is available, and any downloaded statement images.
 
-To preview Kattis, use the existing **Competitive Programming Sync** workflow with **Preview without committing** checked and **Run only CodeChef** unchecked. In the **Archive Kattis submissions** step, look for `Would archive platforms/kattis/...`. A green run with no such lines does not verify source access; check the step warnings. If login fails, verify the username and password belong to the same account, or refresh the cookie.
+To preview Kattis, use the existing **Competitive Programming Sync** workflow with **Preview without committing** checked. In the **Archive Kattis submissions** step, look for `Would archive platforms/kattis/...`. A green run with no such lines does not verify source access; check the step warnings. If login fails, verify the username and password belong to the same account, or refresh the cookie.
 
 ### Kilonova
 
 1. Sign in at [kilonova.ro](https://kilonova.ro/) with the account whose submissions you want to archive. In the archive's [Actions variables](https://github.com/RealThanhNguyxn/competitive-programming/settings/variables/actions), set `KILONOVA_HANDLE` to the username from your profile URL (`/profile/<username>`).
 2. While still signed in, open browser DevTools (**Application → Storage → Cookies → https://kilonova.ro** in Chrome or Edge; **Storage → Cookies** in Firefox). Find `kn-sessionid` and copy only its **Value** to the archive's [Actions secret](https://github.com/RealThanhNguyxn/competitive-programming/settings/secrets/actions) named `KILONOVA_SESSION`. Do not include `kn-sessionid=`, a full Cookie header, or the password. Replace the secret if the session expires.
-3. Open [Competitive Programming Sync](https://github.com/RealThanhNguyxn/competitive-programming/actions/workflows/cp-sync.yml) → **Run workflow**, and choose the branch containing the Kilonova step. Leave **Preview without committing** checked and uncheck **Also run the existing archive layout and image backfill**, **Verify the VNOJ session username without writing**, and **Run only CodeChef**.
+3. Open [Competitive Programming Sync](https://github.com/RealThanhNguyxn/competitive-programming/actions/workflows/cp-sync.yml) → **Run workflow**, choose the branch containing the Kilonova step, and check **Preview without committing**.
 4. In **Archive Kilonova submissions**, look for `Would archive platforms/kilonova/...` for a known Accepted submission not yet archived. A green run with no matching paths does not verify source access; check the step warnings and make sure your account has an unarchived Accepted submission. Preview does not commit or push.
 
 [`cp-sync-kilonova.yml`](../cp-sync-kilonova.yml) keeps one best Accepted solution per problem and writes the statement when available.
 
 ## Statement image backfill
 
-The layout migration uses `statement_image_limit: unlimited` in [`cp-sync.yml`](../cp-sync.yml) to attempt all eligible existing statement images in one run instead of stopping at the action's default of 100 image requests. This setting requires an updated `cp-sync@v1` that supports `unlimited`. Other sync configurations keep their own limits.
+The layout migration and image backfill run on both scheduled and manual runs, including previews without committing. The layout migration uses `statement_image_limit: unlimited` in [`cp-sync.yml`](../cp-sync.yml) to attempt all eligible existing statement images in one run instead of stopping at the action's default of 100 image requests. This setting requires an updated `cp-sync@v1` that supports `unlimited`. Other sync configurations keep their own limits.
 
 Downloads are paced. The action saves supported raster images and validated SVGs in the problem's `images/` directory. Images the source blocks, or SVGs with scripts, event handlers, foreign objects, or external links, keep their original URLs.
 
 ## First run
 
-1. Open **Actions → Competitive Programming Sync → Run workflow** and leave **Preview without committing** checked.
+1. Open **Actions → Competitive Programming Sync → Run workflow** and check **Preview without committing** (`dry_run`), the only manual input. It is unchecked by default, so manual runs write unless you enable preview. Preview applies to the whole workflow, not just one judge.
 2. Inspect the relevant judge step (for DMOJ, **Archive DMOJ submissions**) for the expected paths and any authentication or source warnings. A successful run with zero matching submissions does not establish that every credential worked; there may be nothing new to import.
 3. Run again with preview unchecked to enable writes for that run. The workflow also runs daily at **00:20 UTC** on the default branch (without preview). The built-in Actions token needs `contents: write` and must be allowed to push to the selected branch.
 
@@ -112,13 +110,13 @@ The [daily workflow](../.github/workflows/cp-sync.yml) can run these two judges 
 
 For self-hosted scheduling, register an isolated runner with the `cp-sync` label, then set `CP_SYNC_SELF_HOSTED=true` in the archive's repository variables. Configure the handle and secret for each judge you want to enable: `SPOJ_HANDLE` / `SPOJ_COOKIE` or `VNOJ_HANDLE` / `VNOJ_COOKIE`. The self-hosted job waits for the hosted job and replaces its SPOJ/VNOJ steps, so they do not run twice. The current workflow uses these credentials; the upstream [`browser_profile` option](https://github.com/ThanhNguyxnOrg/cp-sync/blob/main/docs/judges.md#optional-browser-profile-for-spoj-and-vnoj-local-or-self-hosted) is opt-in and is not configured in the daily job.
 
-Dispatch **Competitive Programming Sync** with **Preview without committing** checked and both **Also run the existing archive layout and image backfill** and **Verify the VNOJ session username without writing** unchecked. Check for a `Would archive platforms/<judge>/...` line in the self-hosted job before enabling writes. Do not run untrusted workflows on a self-hosted runner for this public repository. If the runner is offline, unset `CP_SYNC_SELF_HOSTED` to avoid queuing that job; if the judge still returns a challenge or HTTP 403, disable recurring sync for that judge and archive manually.
+Dispatch **Competitive Programming Sync** with **Preview without committing** checked. Check for a `Would archive platforms/<judge>/...` line in the self-hosted job before enabling writes. Do not run untrusted workflows on a self-hosted runner for this public repository. If the runner is offline, unset `CP_SYNC_SELF_HOSTED` to avoid queuing that job; if the judge still returns a challenge or HTTP 403, disable recurring sync for that judge and archive manually.
 
 ## Timus
 
 The daily workflow skips **Archive Timus submissions** if `TIMUS_HANDLE` is unset. Keep the full Judge ID in the secret, not in the variable.
 
-To check Timus without writing, run the existing **Competitive Programming Sync** workflow with `dry_run=true` (**Preview without committing**) and `run_migration=false` (uncheck **Also run the existing archive layout and image backfill**). Leave **Run only CodeChef** unchecked. In **Archive Timus submissions**, look for `Would archive platforms/timus/...` before enabling writes. A successful job or a zero count alone does not verify source access.
+To check Timus without writing, run the existing **Competitive Programming Sync** workflow with `dry_run=true` (**Preview without committing**). In **Archive Timus submissions**, look for `Would archive platforms/timus/...` before enabling writes. A successful job or a zero count alone does not verify source access.
 
 - `Timus rejected the Judge ID or password for source access`: check both Timus secrets against the account for the configured author ID.
 - `Timus returned the authentication form after source login`: try opening the same submission's source on Timus; the form alone does not identify a bad password.
