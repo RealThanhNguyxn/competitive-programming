@@ -80,6 +80,15 @@ jobs:
           CF_API_SECRET: ${{ secrets.CF_API_SECRET }}
           HR_USERNAME: ${{ vars.HR_USERNAME }}
           HR_COOKIE: ${{ secrets.HR_COOKIE }}
+      - name: Archive Kilonova submissions
+        if: ${{ vars.KILONOVA_HANDLE != '' }}
+        uses: ThanhNguyxnOrg/cp-sync@672e43b252a63a3c25b6cb5e61945de057e48580 # Kilonova support pending v1 release
+        with:
+          config: cp-sync-kilonova.yml
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        env:
+          KILONOVA_HANDLE: ${{ vars.KILONOVA_HANDLE }}
+          KILONOVA_SESSION: ${{ secrets.KILONOVA_SESSION }}
       - name: Archive AtCoder submissions
         uses: ThanhNguyxnOrg/cp-sync@v1
         with:
